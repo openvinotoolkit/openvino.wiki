@@ -41,4 +41,4 @@
         * [[OpenVINO Plugin functional test]]
     * [[How to measure test coverage?|InferenceEngineTestsCoverage]]
     * [[AddressSanitizer and LeakSanitizer|AddressSanitizer-and-LeakSanitizer]]
-    * [[Operation-Conformance-tests]]
+    * [[Conformance-tests]]
