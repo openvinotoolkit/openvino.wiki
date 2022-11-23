@@ -48,7 +48,7 @@ Run the following commands:
 1. Clone [`Open Model Zoo repo`](https://github.com/openvinotoolkit/open_model_zoo)
 2. Download all possible models using [Downloader tool](https://github.com/openvinotoolkit/open_model_zoo/blob/master/tools/model_tools/downloader.py) from the repo.
 3. Convert downloaded models to IR files using [Converter tool](https://github.com/openvinotoolkit/open_model_zoo/blob/master/tools/model_tools/converter.py) from the repo.
-4. Run [Subgraph dumper](./../subgraphs_dumper/README.md) to collect unique operation set from the models.
+4. Run [Subgraph dumper](https://github.com/openvinotoolkit/openvino/tree/master/src/tests/functional/plugin/conformance/subgraphs_dumper/README.md) to collect unique operation set from the models.
 
 
 
@@ -59,8 +59,8 @@ The target is able to take the following command-line arguments:
 * `--input_folders` specifies the input folders with IRs or '.lst' file contains IRs path. Delimiter is `,` symbol.
 * `--plugin_lib_name` is name of plugin library. The example is `openvino_intel_cpu_plugin`. Use only with unregistered in IE Core devices.
 * `--disable_test_config` allows to ignore all skipped tests with the exception of `DISABLED_` prefix using.
-* `--skip_config_path` allows to specify paths to files contain regular expressions list to skip tests. [Examples](./op_conformance_runner/skip_configs)
-* `--config_path` allows to specify path to file contains plugin config. [Example](./op_conformance_runner/config/config_example.txt)
+* `--skip_config_path` allows to specify paths to files contain regular expressions list to skip tests. [Examples](https://github.com/openvinotoolkit/openvino/tree/master/src/tests/functional/plugin/conformance/test_runner/op_conformance_runner/skip_configs)
+* `--config_path` allows to specify path to file contains plugin config. [Example](https://github.com/openvinotoolkit/openvino/tree/master/src/tests/functional/plugin/conformance/test_runner/op_conformance_runner/config/config_example.txt)
 * `--extend_report` allows not to re-write device results to the report (add results of this run to the existing). Mutually exclusive with --report_unique_name.
 * `--report_unique_name` allows to save report with unique name (report_pid_timestamp.xml). Mutually exclusive with --extend_report.
 * `--save_report_timeout` allows to try to save report in cycle using timeout (in seconds).
@@ -86,7 +86,7 @@ The target is able to take the following command-line arguments:
 > All arguments after `--` symbol is forwarding to `conformanceTests` target.
 > 
 > If you use `--report_unique_name` argument please run
-> [the merge xml script](./../../../../ie_test_utils/functional_test_utils/layer_tests_summary/merge_xmls.py) 
+> [the merge xml script](https://github.com/openvinotoolkit/openvino/tree/master/src/tests/ie_test_utils/functional_test_utils/layer_tests_summary/merge_xmls.py) 
 > to aggregate the results to one xml file. Check command line argument before using (`--help`)!
 > The example of usage is:
 > ```
@@ -94,20 +94,20 @@ The target is able to take the following command-line arguments:
 > ```
 
 ## How to create operation conformance report
-Run [the summarize script](./../../../../ie_test_utils/functional_test_utils/layer_tests_summary/summarize.py) to generate `html` and `csv` report. Check command line argument before using (`--help`)!
+Run [the summarize script](https://github.com/openvinotoolkit/openvino/tree/master/src/tests/ie_test_utils/functional_test_utils/layer_tests_summary/summarize.py) to generate `html` and `csv` report. Check command line argument before using (`--help`)!
 The example of using the script is:
 ```
 python3 summarize.py --xml /opt/repo/infrastructure-master/thirdparty/gtest-parallel/report.xml --out /opt/repo/infrastructure-master/thirdparty/gtest-parallel/
 ```
 > **NOTE**:
 >
-> Please, do not forget to copy [styles folder](./../../../../ie_test_utils/functional_test_utils/layer_tests_summary/template) to the output directory. It 
+> Please, do not forget to copy [styles folder](https://github.com/openvinotoolkit/openvino/tree/master/src/tests/ie_test_utils/functional_test_utils/layer_tests_summary/template) to the output directory. It 
 > helps to provide report with the filters and other usable features.
 
 Report contains statistic based on conformance results and filter fields at the top of the page.
 
 
-# [Simple conformance runner](./../../../../ie_test_utils/functional_test_utils/layer_tests_summary/run_conformance.py)
+# [Simple conformance runner](https://github.com/openvinotoolkit/openvino/tree/master/src/tests/ie_test_utils/functional_test_utils/layer_tests_summary/run_conformance.py)
 There is simple python runner to complete whole conformance pipeline locally. Some steps could be excluded from the pipeline by command-line parameter configuration.
 
 ## The conformance pipeline steps:
