@@ -65,10 +65,13 @@ git clone --recurse-submodules --single-branch --branch=master https://github.co
   ```bash
   cmake -DCMAKE_BUILD_TYPE=Release \
         -DTHREADING=SEQ \
+        -DCMAKE_CXX_FLAGS="-pthread" \
         -DIE_EXTRA_MODULES=<OPENVINO_CONTRIB_PATH>/openvino_contrib/modules/arm_plugin \
         -DARM_COMPUTE_SCONS_JOBS=$(nproc --all) \
   .. && make
   ```
+
+  > **NOTE**: To speedup the build process you could disable the following options: `ENABLE_AUTO`, `ENABLE_MULTI`, `ENABLE_HETERO`, `ENABLE_TEMPLATE`, `ENABLE_INTEL_MYRIAD`, `ENABLE_TESTS`, `ENABLE_OV_ONNX_FRONTEND`, `ENABLE_OV_PADDLE_FRONTEND`, `ENABLE_OV_TF_FRONTEND`.
 
 ### Cross Compilation Using Docker*
 
