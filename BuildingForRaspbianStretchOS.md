@@ -206,9 +206,9 @@ You can use the following additional build options:
   via `pip3`, adding the following options:
    ```sh
    -DENABLE_PYTHON=ON \
-   -DPYTHON_EXECUTABLE=/usr/bin/python3.5 \
-   -DPYTHON_LIBRARY=/usr/lib/arm-linux-gnueabihf/libpython3.5m.so \
-   -DPYTHON_INCLUDE_DIR=/usr/include/python3.5
+   -DPYTHON_EXECUTABLE=/usr/bin/python3.7 \
+   -DPYTHON_LIBRARY=/usr/lib/arm-linux-gnueabihf/libpython3.7m.so \
+   -DPYTHON_INCLUDE_DIR=/usr/include/python3.7
    ```
 
 - nGraph-specific compilation options:
