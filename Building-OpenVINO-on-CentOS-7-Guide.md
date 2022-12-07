@@ -73,6 +73,8 @@ make install
 ```
 ** Please double check the name of your python library and header folder, if has `m` suffix or not. The `m` flag has been removed from the suffix of dynamic library filenames since Python3.8.
 
+** If do not want to use system installed TBB, please use `-DENABLE_SYSTEM_TBB=OFF` during CMake configuration. It will allow to download and use local  TBB library, and the target library is saved in `${INTEL_OPENVINO_DIR}/runtime/3rdparty/tbb/`.
+
 Install built python wheel for OpenVINO runtime and OpenVINO-dev tools
 ```sh
 python3 -m pip install openvino-dev --find-links <openvino_repo>/openvino_dist/tools
