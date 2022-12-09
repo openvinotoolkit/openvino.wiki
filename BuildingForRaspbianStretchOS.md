@@ -71,116 +71,12 @@ git clone --recurse-submodules --single-branch --branch=master https://github.co
   .. && make
   ```
 
-  > **NOTE**: To speedup the build process you could disable the following options: `ENABLE_AUTO`, `ENABLE_MULTI`, `ENABLE_HETERO`, `ENABLE_TEMPLATE`, `ENABLE_INTEL_MYRIAD`, `ENABLE_TESTS`, `ENABLE_OV_ONNX_FRONTEND`, `ENABLE_OV_PADDLE_FRONTEND`, `ENABLE_OV_TF_FRONTEND`.
+  > **NOTE**: By default OpenVINO CMake scripts try to introspect the system and enable all possible functionality based on that. You can look at the CMake output and see warnings, which show that some functionality is turned off and the corresponding reason, guiding what to do to install additionally to enable unavailable functionality. Additionally, you can change CMake options to enable / disable some functionality, add / remove compilation flags, provide custom version of dependencies. Please, read [CMake options for custom compilation](https://github.com/openvinotoolkit/openvino/wiki/CMakeOptionsForCustomCompilation) for this information..
 
 ### Cross Compilation Using Docker*
 
   To cross-compile MYRIAD and ARM CPU plugins using pre-configured `Dockerfile` you can use the following instruction: [Build OpenCV, OpenVINO™ and the plugin using pre- 
-configured Dockerfile](https://github.com/openvinotoolkit/openvino_contrib/wiki/How-to-build-ARM-CPU-plugin#approach-1-build-opencv-openvino-and-the-plugin-using-pre-configured-dockerfile-cross-compiling-the-preferred-way). Otherwise follow the next few steps.
-
-  This compilation was tested on the following configuration:
-
-  * Host: Ubuntu\* 18.04 (64-bit, Intel® Core™ i7-6700K CPU @ 4.00GHz × 8)
-  * Target: Raspbian\* Stretch (32-bit, ARMv7, Raspberry Pi\* 3)
-
-1. Install Docker\*:
-
-  ```bash
-  sudo apt-get install -y docker.io
-  ```
-
-2. Add a current user to `docker` group:
-
-  ```bash
-  sudo usermod -a -G docker $USER
-  ```
-
-  Log out and log in for this to take effect.
-
-3. Create a directory named `ie_cross_armhf` and add a text file named `Dockerfile`
-with the following content:
-
-  ```docker
-  FROM debian:stretch
-
-  USER root
-
-  RUN dpkg --add-architecture armhf && \
-    apt-get update && \
-    apt-get install -y --no-install-recommends -f -o Dpkg::Options::="--force-confnew" \
-        build-essential \
-        libusb-1.0-0-dev:armhf \
-        software-properties-common \
-        crossbuild-essential-armhf \
-        zlib1g-dev \
-        libffi-dev \
-        libssl-dev \
-        chrpath \
-        libssl-dev \
-        libprotobuf-dev \
-        libprotoc-dev \
-        protobuf-compiler \
-        python3-dev \
-        libpython3-dev:armhf \
-        libgtk-3-dev:armhf \
-        libavcodec-dev:armhf \
-        libavformat-dev:armhf \
-        libswscale-dev:armhf \
-        libhwloc-dev:armhf \
-        # For ARM CPU plugin
-        scons
-
-  RUN wget https://www.cmake.org/files/v3.21/cmake-3.21.7.tar.gz && \
-    tar xf cmake-3.21.7.tar.gz && \
-    (cd cmake-3.21.7 && ./bootstrap --parallel=$(nproc --all) && make --jobs=$(nproc --all) && make install) && \
-    rm -rf cmake-3.21.7 cmake-3.21.7.tar.gz
-
-  RUN git config --global user.name "Your Name" && \
-      git config --global user.email "you@example.com"
-  ```
-
-  It uses the Debian\* Stretch (Debian 9) OS for compilation because it is a base of the Raspbian\* Stretch.
-
-4. Build a Docker\* image:
-
-  ```bash
-  docker image build -t ie_cross_armhf ie_cross_armhf
-  ```
-
-5. Run Docker\* container with mounted source code folder from host:
-
-  ```bash
-  docker run -it -v /absolute/path/to/openvino:/openvino ie_cross_armhf -v /absolute/path/to/openvino_contrib:/openvino_contrib ie_cross_armhf ie_cross_armhf /bin/bash
-  ```
-
-6. While in the container:
-
-    1. Go to the cloned `openvino` repository:
-
-      ```bash
-      cd openvino
-      ```
-
-    2. Create a build folder:
-
-      ```bash
-      mkdir build && cd build
-      ```
-
-    3. Build the Inference Engine:
-
-      ```bash
-      cmake -DCMAKE_BUILD_TYPE=Release \
-       -DCMAKE_TOOLCHAIN_FILE="../cmake/arm.toolchain.cmake" \
-       -DTHREADING=SEQ \
-       -DIE_EXTRA_MODULES=/openvino_contrib/modules/arm_plugin \
-       -DTHREADS_PTHREAD_ARG="-pthread" \
-       -DARM_COMPUTE_SCONS_JOBS=$(nproc --all) .. && \
-      make --jobs=$(nproc --all)
-      ```
-
-7. Press **Ctrl+D** to exit from Docker. You can find the resulting binaries
-   in the `openvino/bin/armv7l/` directory.
+configured Dockerfile](https://github.com/openvinotoolkit/openvino_contrib/wiki/How-to-build-ARM-CPU-plugin#approach-1-build-opencv-openvino-and-the-plugin-using-pre-configured-dockerfile-cross-compiling-the-preferred-way).
 
 >**NOTE**: Native applications that link to cross-compiled Inference Engine
 library require an extra compilation flag `-march=armv7-a`.
