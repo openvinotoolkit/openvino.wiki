@@ -1,19 +1,19 @@
 # Google Summer of Code
 
-Spend your summer doing something interesting and valuable for the open-source community and join Google Summer of Code. Read more information about how the program works on [this page](https://summerofcode.withgoogle.com/).
+Spend your summer doing something exciting and valuable for the open-source community, and join Google Summer of Code. Read more about how the program works on [this page](https://summerofcode.withgoogle.com/).
 
-OpenVINO Toolkit is a mentoring organization for 2022!
+OpenVINO Toolkit has been a mentoring organization since 2022!
 
 ## Prerequisite task
 
-We require one new notebook pull request sent to our OpenVINO notebooks repository from each potential GSoC contributor before accepting participation for GSoC. In addition, we would like to see if you know how to code and your coding style. To fulfill this requirement please:
+We require one new notebook pull request sent to our OpenVINO notebooks repository from each potential GSoC contributor before accepting participation for GSoC. In addition, we would like to see if you know how to code and your coding style. To fulfill this requirement, please:
 1. Fork [OpenVINO Notebooks](https://github.com/openvinotoolkit/openvino_notebooks) repository.
 2. Implement a new notebook as a [2xx notebook](https://github.com/openvinotoolkit/openvino_notebooks#model-demos) to demonstrate one of your favorite models from Open Model Zoo ([Intel](https://github.com/openvinotoolkit/open_model_zoo/blob/master/models/intel/index.md) or [public](https://github.com/openvinotoolkit/open_model_zoo/blob/master/models/public/index.md) one) (please don't implement notebooks for models with demos already done or in progress - you can find them [here](https://github.com/openvinotoolkit/openvino_notebooks#model-demos) and [here](https://github.com/openvinotoolkit/openvino_notebooks/pulls)).
-3. The notebook should be consistent with others in the same branch and should fit [the requirements](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/CONTRIBUTING.md) for the contribution.
-4. Your notebook should have descriptions and comments proving you know what you do (similar to descriptions and comments in e.g., [403 notebook](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/notebooks/403-action-recognition-webcam/403-action-recognition-webcam.ipynb)).
+3. The notebook should be consistent with others in the same branch and fit [the requirements](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/CONTRIBUTING.md) for the contribution.
+4. Your notebook should have descriptions and comments proving you know what you do (similar to descriptions and comments in, e.g., [403 notebook](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/notebooks/403-action-recognition-webcam/403-action-recognition-webcam.ipynb)).
 5. Create a pull request. Add the "gsoc" label to your PR.
 
-## Application template
+## Application Template
 
 Your application should consist of the following parts:
 1. About you
@@ -38,31 +38,11 @@ Your application should consist of the following parts:
     1. Screenshot of **running** object detection ([401-object-detection-webcam notebook](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/notebooks/401-object-detection-webcam/401-object-detection.ipynb)) – please take a screenshot for the last code cell
     2. Link to your pull request (for the prerequisite task – the top part of this document), even if it is already merged or closed
 
-Proposal examples can be found [here](https://google.github.io/gsocguides/student/proposal-example-1) and [here](https://google.github.io/gsocguides/student/proposal-example-2). Please contact early to discuss your application with the mentor.
+Proposal examples can be found [here](https://google.github.io/gsocguides/student/proposal-example-1) and [here](https://google.github.io/gsocguides/student/proposal-example-2). Please contact us early to discuss your application with the mentor.
 
 ## Project ideas for 2022
 
-### 1. Object Detection demo application to run AI on ARM-based Android devices
-
-**Short description:**
-ARM CPUs support has been added to Inference Engine via the dedicated [ARM CPU plugin](https://github.com/openvinotoolkit/openvino_contrib/tree/master/modules/arm_plugin). ARM processors are widely used in Android smartphones, so we want to develop an Android demo application that demonstrates plugin possibilities on this platform. The demo should be written in Java and use Java wrappers to reach Inference Engine public [API](https://github.com/openvinotoolkit/openvino_contrib/tree/master/modules/java_api). We suggest reviewing the functionality of OMZ [object detection demo](https://github.com/openvinotoolkit/open_model_zoo/tree/master/demos/object_detection_demo/cpp) and propagating its core functionality to the Android demo. 
-
-**Expected outcomes:**
-Android demo application with object detection functionality. Any model (or several models) from the [list](https://github.com/openvinotoolkit/open_model_zoo/blob/master/demos/object_detection_demo/cpp/models.lst) supported by the plugin could be used. 
-
-**Skills required/preferred:**
-Practical experience with developing Java apps for Android, at least a basic understanding of computer vision and deep learning technologies, enough to run a network and make it run at real-time speed
-
-**Mentors:**
-Junwen Wu
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium
-
-### 2. OpenVINO inference engine WASM build
+### 1. OpenVINO inference engine WASM build
 
 **Short description:**
 OpenVINO Inference Engine is a set of C++ libraries with C and Python bindings providing a common API to deliver high performance deep learning inference solutions on multi-platform including Windows, Linux, and Mac OS. We would like to extend these platforms by providing WASM build for the inference engine to enable the web/JS developers to use OpenVINO inference engine in the web browser.
@@ -84,7 +64,7 @@ Radwan Ibrahim
 **Difficulty:**
 Medium to hard
 
-### 3. Add support of Apple M1 to OpenVINO using BNNS library
+### 2. Add support of Apple M1 to OpenVINO using BNNS library
 
 **Short description:**
 OpenVINO is an open-source product consisting of a set of tools and C++ runtime libraries which allows to perform inference on different hardware including Intel accelerators such as CPU, GPU, GNA, MYRIAD, ARM CPU, NVIDIA GPU, in a unified manner - write an application once using OpenVINO Runtime API and deploy on different OSes/hardware. The goal of this GSOC project is to introduce native support for Apple platforms (M1 and forward) by leveraging AI accelerators via the BNNS library-based plugin for OpenVINO. The work supposes the implementation of the plugin with all details: identify matching between OpenVINO operations and BNNS layers, adding graph transformations to convert between them, creation of BNNS graph, construction of optimal inference pipeline to execute the BNNS graph of operations, and take care of memory management.
@@ -104,7 +84,7 @@ Nico Galoppo
 **Difficulty:**
 Medium to hard
 
-### 4. Add OpenVINO support to Google Mediapipe
+### 3. Add OpenVINO support to Google Mediapipe
 
 **Short description:**
 Mediapipe is a customizable platform for ML solutions for media processing. Intel OpenVINO is a set of C++ libraries with C and Python bindings providing a common API to deliver high-performance deep learning inference solutions. MediaPipe currently supports CNN inference using TensorFlow and TFLite frameworks. We want to add support for OpenVINO inference to MediaPipe. To do it, we need to develop new calculator classes supporting OpenVINO.
@@ -143,47 +123,7 @@ Patrick Foley
 **Difficulty:**
 Medium to hard (depending on chosen scope)
 
-### 5. 3D Jupyter Notebooks and WebGL Integration for OpenVINO
-
-**Short description:**
-The world is 3D but in AI development we often work on flat 2D displays with flat data visualization plots and charts. In machine learning, many of the tasks may be much better understood if we provide a 3D or 4D (space and time) perspective. In this project, we will answer this question by providing the beginner-friendly Jupyter 3D engine for machine learning visualization along with WebGL integration. Our main goal is not only to make 3D or 4D datasets easier to visualize, but also to make machine learning easier to understand in a more humanistic way.
-
-**Expected outcomes:**
-Working 3D support for Jupyter Notebooks running OpenVINO (AI inference). For example, visualizing 3D body pose and characters, visualization 2D-3D mapping, and also providing a clean interface to set up these without a 3D engine or graphics programming background.
-
-**Skills required/preferred:**
-Understanding of graphics pipelines and (GPU programming is a plus), software Engineer background and code releasing, Python, C++
-
-**Mentors:**
-Raymond Lo
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium to hard
-
-### 6. Train a DL model for synthetic data generation for model optimization
-
-**Short description:**
-In most cases, DL model optimization requires the presence of real data that the user should provide for the optimization method (e.g. quantization or pruning). However, it was noticed that such methods can perform quite well on synthetic data which are not even relevant to the use case. In this task, we will create a synthetic GAN or VAE based DL model that is capable of generating synthetic images based on the text hints provided by the user. This data will be used to evaluate the 8-bit post-training quantization method on a wide range of Computer Vision models.
-
-**Expected outcomes:**
-DL model that generates synthetic data based on the text input.
-
-**Skills required/preferred:**
-DL model training, understanding of GAN, VAE architectures
-
-**Mentors:**
-Mansi Sharma
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium
-
-### 7. Showcase performance of PyTorch Image Models (timm) with OpenVINO
+### 4. Showcase performance of PyTorch Image Models (timm) with OpenVINO
 
 **Short description:**
 DL model inference performance is a hop trend of recent years that is aimed at bringing AI into real-world applications. And OpenVINO is a famous DL inference solution that delivers best-in-class performance on Intel Architectures. In this task, we will provide a Jupyter notebook/tutorial (similar to [this one](https://github.com/rwightman/pytorch-image-models/blob/master/notebooks/EffResNetComparison.ipynb)) where we showcase inference performance on the set of popular DL models that come from the PyTorch Image Models project on GitHub (timm). The tutorial will provide details on how to install OpenVINO, convert models to OpenVINO Intermediate Representation, and do the proper benchmarking under the various settings.
@@ -203,7 +143,7 @@ Pradeep Sakhamoori
 **Difficulty:**
 Easy
 
-### 9. New Edge inference use-cases for OpenVINO integration with TensorFlow 
+### 5. New Edge inference use-cases for OpenVINO integration with TensorFlow 
 
 **Short description:**
 [OpenVINO integration with TensorFlow](https://github.com/openvinotoolkit/openvino_tensorflow/) is an open-source product for TensorFlow developers who want to accelerate their inference on a variety of Intel compute devices such as CPU, iGPU, VPU ([NCS2](https://ark.intel.com/content/www/us/en/ark/products/140109/intel-neural-compute-stick-2.html)), etc.  In this project, the developer will create and deploy OpenVINO integration with TensorFlow-based Jupyter notebooks for Vision/NLP (Huggingface etc)  model on Intel devices. The goal is to demonstrate the acceleration of these models as well as ease of adaptation on different Intel devices. It is encouraged to create/extend docker images to deploy this solution on Intel devices in different environments. 
@@ -223,7 +163,7 @@ Chandrakant Khandelwal, Ritesh Rajore
 **Difficulty:**
 Medium
 
-### 10. Multi-channel streaming pipeline with inference application using OpenVINO integration with TensorFlow on Intel device
+### 6. Multi-channel streaming pipeline with inference application using OpenVINO integration with TensorFlow on Intel device
 
 **Short description:**
 [OpenVINO integration with TensorFlow](https://github.com/openvinotoolkit/openvino_tensorflow/) is an open-source product for TensorFlow developers who want to accelerate their inference on a variety of Intel compute devices such as CPU, iGPU, VPU ([NCS2](https://ark.intel.com/content/www/us/en/ark/products/140109/intel-neural-compute-stick-2.html)) etc. In this project, developers are expected to create an end-to-end application that can demonstrate streaming from multiple image/video sources and run OpenVINO integration with TensorFlow-based inference on the same multi-stream input. It is expected to design and implement an application that can effectively use available multi-core Intel CPUs for latency/throughput mode. Task partitioning and scheduling inference applications will be important aspects of this project. It is encouraged to create or use existing docker files/images to demonstrate the scalability of the solution.
@@ -242,6 +182,88 @@ Suryaprakash Shanmugam, Ritesh Rajore
 
 **Difficulty:**
 Medium
+
+## Projects already implemented
+
+The projects below have already been implemented, and they are here just for reference. **Don't select any project below as your application.**
+
+### 1. Train a DL model for synthetic data generation for model optimization
+
+**Short description:**
+In most cases, DL model optimization requires the presence of real data that the user should provide for the optimization method (e.g. quantization or pruning). However, it was noticed that such methods can perform quite well on synthetic data which are not even relevant to the use case. In this task, we will create a synthetic GAN or VAE-based DL model that is capable of generating synthetic images based on the text hints provided by the user. This data will be used to evaluate the 8-bit post-training quantization method on a wide range of Computer Vision models.
+
+**Expected outcomes:**
+DL model that generates synthetic data based on the text input.
+
+**Skills required/preferred:**
+DL model training, understanding of GAN, VAE architectures
+
+**Mentors:**
+Mansi Sharma
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+**Implemented by:**
+[ThanosM97](https://github.com/ThanosM97)
+
+**The result:**
+[Code](https://github.com/ThanosM97/gsoc2022-openvino)
+
+### 2. Object Detection demo application to run AI on ARM-based Android devices
+
+**Short description:**
+ARM CPUs support has been added to Inference Engine via the dedicated [ARM CPU plugin](https://github.com/openvinotoolkit/openvino_contrib/tree/master/modules/arm_plugin). ARM processors are widely used in Android smartphones, so we want to develop an Android demo application that demonstrates plugin possibilities on this platform. The demo should be written in Java and use Java wrappers to reach Inference Engine public [API](https://github.com/openvinotoolkit/openvino_contrib/tree/master/modules/java_api). We suggest reviewing the functionality of OMZ [object detection demo](https://github.com/openvinotoolkit/open_model_zoo/tree/master/demos/object_detection_demo/cpp) and propagating its core functionality to the Android demo. 
+
+**Expected outcomes:**
+Android demo application with object detection functionality. Any model (or several models) from the [list](https://github.com/openvinotoolkit/open_model_zoo/blob/master/demos/object_detection_demo/cpp/models.lst) supported by the plugin could be used. 
+
+**Skills required/preferred:**
+Practical experience with developing Java apps for Android, at least a basic understanding of computer vision and deep learning technologies, enough to run a network and make it run at real-time speed
+
+**Mentors:**
+Junwen Wu
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+**Implemented by:**
+[IRONICBo](https://github.com/IRONICBo)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/openvino_contrib/pull/382)
+
+### 3. 3D Jupyter Notebooks and WebGL Integration for OpenVINO
+
+**Short description:**
+The world is 3D but in AI development we often work on flat 2D displays with flat data visualization plots and charts. In machine learning, many of the tasks may be much better understood if we provide a 3D or 4D (space and time) perspective. In this project, we will answer this question by providing the beginner-friendly Jupyter 3D engine for machine learning visualization along with WebGL integration. Our main goal is not only to make 3D or 4D datasets easier to visualize, but also to make machine learning easier to understand in a more humanistic way.
+
+**Expected outcomes:**
+Working 3D support for Jupyter Notebooks running OpenVINO (AI inference). For example, visualizing 3D body pose and characters, visualization 2D-3D mapping, and also providing a clean interface to set up these without a 3D engine or graphics programming background.
+
+**Skills required/preferred:**
+Understanding of graphics pipelines (GPU programming is a plus), Software Engineer background and code releasing, Python, C++
+
+**Mentors:**
+Raymond Lo
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
+**Implemented by:**
+[spencergotowork](https://github.com/spencergotowork)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/openvino_notebooks/pull/606)
 
 ## Contribution guidelines
 
