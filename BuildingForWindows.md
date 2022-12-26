@@ -1,7 +1,7 @@
 # Build OpenVINO™ Runtime for Windows systems
 
-The software was validated on:
-- Microsoft Windows 10 (64-bit) with Visual Studio 2019
+Supported configurations:
+- Windows 10 or higher (64-bit) with Visual Studio 2019 or higher
 
 ## Table of content:
 
@@ -11,8 +11,8 @@ The software was validated on:
   - [Building Inference Engine with Ninja* Build System](#building-inference-engine-with-ninja-build-system)
 
 ### Software Requirements
-- [CMake]\* 3.14 or higher
-- Microsoft\* Visual Studio 2019, version 16.8 or later
+- [CMake]\* 3.13 or higher
+- Microsoft\* Visual Studio 2019 or higher, version 16.3 or later
 - (Optional) Intel® Graphics Driver for Windows* (30.0) [driver package].
 - Python 3.7 or higher for OpenVINO Runtime Python API
 - [Git for Windows*]
@@ -29,7 +29,7 @@ The software was validated on:
     ```sh
     mkdir build && cd build
     ```
-> **NOTE**: By default, the build enables the Inference Engine GPU plugin to infer models on your Intel® Processor Graphics. This requires you to download and install the Intel® Graphics Driver for Windows (26.20) [driver package] before running the build. If you don't want to use the GPU plugin, use the `-DENABLE_INTEL_GPU=OFF` CMake build option and skip the installation of the Intel® Graphics Driver.
+> **NOTE**: By default, the build enables the OpenVINO Runtime GPU plugin to infer models on your Intel® Processor Graphics. This requires you to download and install the Intel® Graphics Driver for Windows (26.20) [driver package] before running the build. If you don't want to use the GPU plugin, use the `-DENABLE_INTEL_GPU=OFF` CMake build option and skip the installation of the Intel® Graphics Driver.
 
 3. In the `build` directory, run `cmake` to fetch project dependencies and
    generate a Visual Studio solution.
@@ -52,36 +52,13 @@ The software was validated on:
 4. Build generated solution in Visual Studio or run
    `cmake --build . --config Release --verbose -j8` to build from the command line. Note that this process may take some time.
 
-5. Before running the samples, add paths to the Threading Building Blocks (TBB) and OpenCV binaries used for
+5. Before running the samples, add paths to the Threading Building Blocks (TBB) binaries used for
    the build to the `%PATH%` environment variable. By default, TBB binaries are
-   downloaded by the CMake-based script to the `<openvino_repo>/inference-engine/temp/tbb/bin`
-   folder, OpenCV binaries to the `<openvino_repo>/inference-engine/temp/opencv_4.5.0/opencv/bin`
+   downloaded by the CMake-based script to the `<openvino_repo>/temp/tbb/bin`
    folder.
 
-### Additional Build Options
+### Build with Python API
 
-- Internal JIT GEMM implementation is used by default.
-
-- Threading Building Blocks (TBB) is used by default. To build Inference
-  Engine with OpenMP threading, set the `-DTHREADING=OMP` option.
-
-- Required versions of TBB and OpenCV packages are downloaded automatically by
-  the CMake-based script. If you want to use the automatically-downloaded
-  packages but you have already installed TBB or OpenCV packages configured in
-  your environment, you may need to clean the `TBBROOT` and `OpenCV_DIR`
-  environment variables before running the `cmake` command; otherwise they won't
-  be downloaded and the build may fail if incompatible versions were installed.
-
-- If the CMake-based build script can not find and download the OpenCV package
-  that is supported on your platform, or if you want to use a custom build of
-  the OpenCV library, refer to the 
-  [Use Custom OpenCV Builds](https://github.com/openvinotoolkit/openvino/wiki/CMakeOptionsForCustomCompilation#Building-with-custom-OpenCV)
-  section for details.
-
-- To switch off/on the CPU and GPU plugins, use the `cmake` options
-  `-DENABLE_INTEL_CPU=ON/OFF` and `-DENABLE_INTEL_GPU=ON/OFF` respectively.
-
-- To build the OpenVINO Runtime Python API:
    1. First, install all additional packages (e.g., cython and opencv) listed in the
      `src\bindings\python\src\compatibility\openvino\requirements-dev.txt` file:
       ```sh
@@ -105,11 +82,7 @@ The software was validated on:
      pip install <openvino_repo>/build/wheel/openvino-2022.2.0-000-cp37-cp37-win_amd64.whl
      ```
 
-
-- OpenVINO runtime compilation options:
-  `-DENABLE_OV_ONNX_FRONTEND=ON` enables the building of the ONNX importer.
-
-### Building Inference Engine with Ninja* Build System
+### Building OpenVINO with Ninja* Build System
 
 ```sh
 call "C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\VC\Auxiliary\Build\vcvars64.bat"
