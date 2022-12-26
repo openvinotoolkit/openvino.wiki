@@ -38,7 +38,8 @@ The open source version of Inference Engine includes the following plugins:
 
   - [[Windows* systems|BuildingForWindows]]
   - [[Linux* Systems|BuildingForLinux]]
-  - [[macOS* Systems|BuildingForMacOS]]
+  - [[macOS* Systems with Intel CPU|BuildingForMacOS_x86_64]]
+  - [[macOS* Systems with Apple Silicon|BuildingForMacOS_arm64]]
   - [[Android* Systems|BuildingForAndroid]]
   - [[Raspbian Stretch* OS|BuildingForRaspbianStretchOS]]
 
