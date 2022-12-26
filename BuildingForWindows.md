@@ -7,7 +7,7 @@ Supported configurations:
 
   - [Software Requirements](#software-requirements)
   - [Build Steps](#build-steps)
-  - [Additional Build Options](#additional-build-options)
+  - [Build with Python API](#build-with-python-api)
   - [Building Inference Engine with Ninja* Build System](#building-inference-engine-with-ninja-build-system)
 
 ### Software Requirements
