@@ -58,15 +58,12 @@ git clone --recurse-submodules --single-branch --branch=master https://github.co
 * for MYRIAD support only:
   ```bash
   cmake -DCMAKE_BUILD_TYPE=Release \
-        -DTHREADING=SEQ \
   .. && make
   ```
 * for both MYRIAD and ARM CPU plugins support:
   ```bash
   cmake -DCMAKE_BUILD_TYPE=Release \
-        -DTHREADING=SEQ \
-        -DCMAKE_CXX_FLAGS="-pthread" \
-        -DIE_EXTRA_MODULES=<OPENVINO_CONTRIB_PATH>/openvino_contrib/modules/arm_plugin \
+        -DOPENVINO_EXTRA_MODULES=<OPENVINO_CONTRIB_PATH>/openvino_contrib/modules/arm_plugin \
         -DARM_COMPUTE_SCONS_JOBS=$(nproc --all) \
   .. && make
   ```
@@ -78,26 +75,9 @@ git clone --recurse-submodules --single-branch --branch=master https://github.co
   To cross-compile MYRIAD and ARM CPU plugins using pre-configured `Dockerfile` you can use the following instruction: [Build OpenCV, OpenVINO™ and the plugin using pre- 
 configured Dockerfile](https://github.com/openvinotoolkit/openvino_contrib/wiki/How-to-build-ARM-CPU-plugin#approach-1-build-opencv-openvino-and-the-plugin-using-pre-configured-dockerfile-cross-compiling-the-preferred-way).
 
->**NOTE**: Native applications that link to cross-compiled Inference Engine
-library require an extra compilation flag `-march=armv7-a`.
-
 ### Additional Build Options
 
-You can use the following additional build options:
-
-- Required versions of OpenCV packages are downloaded automatically by the
-  CMake-based script. If you want to use the automatically downloaded packages
-  but you have already installed OpenCV packages configured in your environment,
-  you may need to clean the `OpenCV_DIR` environment variable before running
-  the `cmake` command; otherwise they won't be downloaded and the build may
-  fail if incompatible versions were installed.
-
-- If the CMake-based build script cannot find and download the OpenCV package
-  that is supported on your platform, or if you want to use a custom build of
-  the OpenCV library, see how to 
-  [Use Custom OpenCV Builds](https://github.com/openvinotoolkit/openvino/wiki/CMakeOptionsForCustomCompilation#Building-with-custom-OpenCV).
-
-- To build Python API wrapper, install `libpython3-dev:armhf` and `python3-pip`
+- To build Python API, install `libpython3-dev:armhf` and `python3-pip`
   packages using `apt-get`; then install `numpy` and `cython` python modules
   via `pip3`, adding the following options:
    ```sh
@@ -106,10 +86,6 @@ You can use the following additional build options:
    -DPYTHON_LIBRARY=/usr/lib/arm-linux-gnueabihf/libpython3.7m.so \
    -DPYTHON_INCLUDE_DIR=/usr/include/python3.7
    ```
-
-- nGraph-specific compilation options:
-  `-DNGRAPH_ONNX_IMPORT_ENABLE=ON` enables the building of the nGraph ONNX importer.
-  `-DNGRAPH_DEBUG_ENABLE=ON` enables additional debug prints.
 
 ### (Optional) Additional Installation Steps for the Intel® Neural Compute Stick 2
 
