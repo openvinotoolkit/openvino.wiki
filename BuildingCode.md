@@ -1,4 +1,4 @@
-# Build OpenVINO™ Inference Engine
+# Build OpenVINO™ Runtime
 
 ## Contents
 
@@ -21,7 +21,7 @@
 
 The OpenVINO Runtime can infer models in different formats with various input and output formats.
 
-The open source version of Inference Engine includes the following plugins:
+The open source version of OpenVINO Runtime includes the following plugins:
 
 | PLUGIN               | DEVICE TYPES |
 | ---------------------| -------------|
@@ -306,38 +306,6 @@ target_link_libraries(ov_c_app PRIVATE openvino::runtime::c)
 </p>
 </details>
 
-
-
-## Use Custom OpenCV Builds
-
-> **NOTE**: The recommended and tested version of OpenCV is 4.4.0.
-
-The required versions of OpenCV packages are downloaded automatically when
-building the Inference Engine library. If the build script can not find and download
-the OpenCV package that is supported on your platform, you can use one of the
-following options:
-
-* Download the most suitable version from the list of available pre-build
-  packages from [https://download.01.org/opencv/2020/openvinotoolkit] from the
-  `<release_version>/inference_engine` directory.
-
-* Use a system-provided OpenCV package (e.g with running the
-  `apt install libopencv-dev` command). The following modules must be enabled:
-  `imgcodecs`, `videoio`, `highgui`.
-
-* Get the OpenCV package using a package manager: pip, conda, conan etc. The
-  package must have the development components included (header files and CMake
-  scripts).
-
-* Build OpenCV from source using the [build instructions](https://docs.opencv.org/master/df/d65/tutorial_table_of_content_introduction.html) on the OpenCV site.
-
-After you get the built OpenCV library, perform the following preparation steps
-before running the Inference Engine build:
-
-1. Set the `OpenCV_DIR` environment variable to the directory where the
-   `OpenCVConfig.cmake` file of you custom OpenCV build is located.
-2. Disable automatic downloading of the package, using the `-DENABLE_OPENCV=OFF`
-   option for CMake-based build script for Inference Engine.
 
 ## Building in a Docker image
 You can also build Intel® Distribution of OpenVINO™ toolkit in a Docker image by following this [guide](https://github.com/openvinotoolkit/docker_ci/tree/master/dockerfiles/ubuntu18/build_custom). 
