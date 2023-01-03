@@ -211,7 +211,7 @@ Medium
 [ThanosM97](https://github.com/ThanosM97)
 
 **The result:**
-[Code](https://github.com/ThanosM97/gsoc2022-openvino)
+[Code](https://github.com/ThanosM97/gsoc2022-openvino) | [Article 1](https://medium.com/openvino-toolkit/train-a-dl-model-for-synthetic-data-generation-for-model-optimization-with-openvino-part-1-314252de7148) | [Article 2](https://medium.com/openvino-toolkit/train-a-dl-model-for-synthetic-data-generation-for-model-optimization-with-openvino-part-2-fe1e0fb68400)
 
 ### 2. Object Detection demo application to run AI on ARM-based Android devices
 
@@ -237,12 +237,12 @@ Medium
 [IRONICBo](https://github.com/IRONICBo)
 
 **The result:**
-[Code](https://github.com/openvinotoolkit/openvino_contrib/pull/382)
+[Code](https://github.com/openvinotoolkit/openvino_contrib/pull/382) | [Article](https://medium.com/openvino-toolkit/object-detection-demo-on-coco-dataset-using-openvino-toolkit-java-api-2-0-with-arm-plugin-28ce1f44bb80)
 
 ### 3. 3D Jupyter Notebooks and WebGL Integration for OpenVINO
 
 **Short description:**
-The world is 3D but in AI development we often work on flat 2D displays with flat data visualization plots and charts. In machine learning, many of the tasks may be much better understood if we provide a 3D or 4D (space and time) perspective. In this project, we will answer this question by providing the beginner-friendly Jupyter 3D engine for machine learning visualization along with WebGL integration. Our main goal is not only to make 3D or 4D datasets easier to visualize, but also to make machine learning easier to understand in a more humanistic way.
+The world is 3D, but in AI development, we often work on flat 2D displays with flat data visualization plots and charts. In machine learning, many of the tasks may be much better understood if we provide a 3D or 4D (space and time) perspective. In this project, we will answer this question by providing the beginner-friendly Jupyter 3D engine for machine learning visualization along with WebGL integration. Our main goal is not only to make 3D or 4D datasets easier to visualize, but also to make machine learning easier to understand in a more humanistic way.
 
 **Expected outcomes:**
 Working 3D support for Jupyter Notebooks running OpenVINO (AI inference). For example, visualizing 3D body pose and characters, visualization 2D-3D mapping, and also providing a clean interface to set up these without a 3D engine or graphics programming background.
@@ -263,7 +263,7 @@ Medium to hard
 [spencergotowork](https://github.com/spencergotowork)
 
 **The result:**
-[Code](https://github.com/openvinotoolkit/openvino_notebooks/pull/606)
+[Code](https://github.com/openvinotoolkit/openvino_notebooks/pull/606) | [Article](https://medium.com/openvino-toolkit/3d-jupyter-notebooks-and-webgl-integration-for-openvino-85653c0d6bb)
 
 ## Contribution guidelines
 
