@@ -9,15 +9,19 @@
 
 ## Introduction
 
-Conditional compilation can significantly reduce OpenVINO™ binaries size
-by excluding unnecessary components for particular models inference.
-The following components can be excluded from the build:
+Conditional compilation can significantly reduce the size of OpenVINO™ 
+binaries by excluding unnecessary components for inference of particular models. 
+The components are:
+
 * layers and graph transformations in nGraph and plugins
 * nGraph operations
 * jit kernels in a CPU plugin
 * arbitrary code that is not used for particular model inference
 
-However, conditional compilation has a significant drawback - **the resulting OpenVINO runtime will work only with a limited set of models and devices.**
+However, conditional compilation has a significant drawback - the resulting 
+OpenVINO runtime will properly infer only using the models and devices for which 
+it was compiled. If just one model is used to collect statistics for compilation, 
+only this particular model is guaranteed to work with the resulting OpenVINO runtime.
 
 To take advantage of conditional compilation, install the following tools:
 * [[Python|https://www.python.org]]
