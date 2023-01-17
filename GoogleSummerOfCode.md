@@ -6,7 +6,7 @@ OpenVINO Toolkit has been a mentoring organization since 2022!
 
 ## Prerequisite task
 
-We require one new notebook pull request sent to our OpenVINO notebooks repository from each potential GSoC contributor before accepting participation for GSoC. In addition, we would like to see if you know how to code and your coding style. To fulfill this requirement, please:
+We require one new notebook pull request sent to our OpenVINO notebooks repository from each potential GSoC contributor before accepting participation for GSoC. Also, we would like to see if you know how to code and your coding style. To fulfill this requirement, please:
 1. Fork [OpenVINO Notebooks](https://github.com/openvinotoolkit/openvino_notebooks) repository.
 2. Implement a new notebook as a [2xx notebook](https://github.com/openvinotoolkit/openvino_notebooks#model-demos) to demonstrate one of your favorite models from Open Model Zoo ([Intel](https://github.com/openvinotoolkit/open_model_zoo/blob/master/models/intel/index.md) or [public](https://github.com/openvinotoolkit/open_model_zoo/blob/master/models/public/index.md) one) (please don't implement notebooks for models with demos already done or in progress - you can find them [here](https://github.com/openvinotoolkit/openvino_notebooks#model-demos) and [here](https://github.com/openvinotoolkit/openvino_notebooks/pulls)).
 3. The notebook should be consistent with others in the same branch and fit [the requirements](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/CONTRIBUTING.md) for the contribution.
@@ -38,53 +38,11 @@ Your application should consist of the following parts:
     1. Screenshot of **running** object detection ([401-object-detection-webcam notebook](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/notebooks/401-object-detection-webcam/401-object-detection.ipynb)) – please take a screenshot for the last code cell
     2. Link to your pull request (for the prerequisite task – the top part of this document), even if it is already merged or closed
 
-Proposal examples can be found [here](https://google.github.io/gsocguides/student/proposal-example-1) and [here](https://google.github.io/gsocguides/student/proposal-example-2). Please contact us early to discuss your application with the mentor.
+Proposal examples can be found [here](https://google.github.io/gsocguides/student/proposal-example-1) and [here](https://google.github.io/gsocguides/student/proposal-example-2). Please get in touch with us early to discuss your application with the mentor.
 
 ## Project ideas for 2022
 
-### 1. OpenVINO inference engine WASM build
-
-**Short description:**
-OpenVINO Inference Engine is a set of C++ libraries with C and Python bindings providing a common API to deliver high performance deep learning inference solutions on multi-platform including Windows, Linux, and Mac OS. We would like to extend these platforms by providing WASM build for the inference engine to enable the web/JS developers to use OpenVINO inference engine in the web browser.
-
-**Expected outcomes:**
-* WASM build of OpenVINO inference engine
-* JavaScript and TypeScript friendly API for running inference in the browser using OpenVINO WASM build
-* Sample Projects and documentation
-
-**Skills required/preferred:**
-C++, JS, WASM and Emscripten
-
-**Mentors:**
-Radwan Ibrahim
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium to hard
-
-### 2. Add support of Apple M1 to OpenVINO using BNNS library
-
-**Short description:**
-OpenVINO is an open-source product consisting of a set of tools and C++ runtime libraries which allows to perform inference on different hardware including Intel accelerators such as CPU, GPU, GNA, MYRIAD, ARM CPU, NVIDIA GPU, in a unified manner - write an application once using OpenVINO Runtime API and deploy on different OSes/hardware. The goal of this GSOC project is to introduce native support for Apple platforms (M1 and forward) by leveraging AI accelerators via the BNNS library-based plugin for OpenVINO. The work supposes the implementation of the plugin with all details: identify matching between OpenVINO operations and BNNS layers, adding graph transformations to convert between them, creation of BNNS graph, construction of optimal inference pipeline to execute the BNNS graph of operations, and take care of memory management.
-
-**Expected outcomes:**
-Minimal working OpenVINO plugin which is able to perform inference via BNNS backend to offload heavy operations to Apple M1 accelerator, the plugin should demonstrate performance comparable to direct usage of Apple software, provide accurate results, have scalable architecture.  
-
-**Skills required/preferred:**
-C++, objective-c/swift, the interaction of C++ and objective-c/swift, system programming, deep learning frameworks, graph optimizations, multi-threading programming, gtest, cross-platform make
-
-**Mentors:**
-Nico Galoppo
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium to hard
-
-### 3. Add OpenVINO support to Google Mediapipe
+### 1. Add OpenVINO support to Google Mediapipe
 
 **Short description:**
 Mediapipe is a customizable platform for ML solutions for media processing. Intel OpenVINO is a set of C++ libraries with C and Python bindings providing a common API to deliver high-performance deep learning inference solutions. MediaPipe currently supports CNN inference using TensorFlow and TFLite frameworks. We want to add support for OpenVINO inference to MediaPipe. To do it, we need to develop new calculator classes supporting OpenVINO.
@@ -112,10 +70,10 @@ Inference calculators should be created using the ModelAPI framework (part of Op
 Working examples for Object detection and BERT question answering working with OpenVINO-based calculators.
 
 **Skills required/preferred:**
-C++ knowledge, basic knowledge of OpenVINO framework, experience with Google MediaPipe is a plus
+C++ knowledge, basic knowledge of OpenVINO framework, and experience with Google MediaPipe is a plus
 
 **Mentors:**
-Patrick Foley
+Nico Galoppo
 
 **Size of project:**
 350 hours
@@ -123,10 +81,10 @@ Patrick Foley
 **Difficulty:**
 Medium to hard (depending on chosen scope)
 
-### 4. Showcase performance of PyTorch Image Models (timm) with OpenVINO
+### 2. Showcase performance of PyTorch Image Models (timm) with OpenVINO
 
 **Short description:**
-DL model inference performance is a hop trend of recent years that is aimed at bringing AI into real-world applications. And OpenVINO is a famous DL inference solution that delivers best-in-class performance on Intel Architectures. In this task, we will provide a Jupyter notebook/tutorial (similar to [this one](https://github.com/rwightman/pytorch-image-models/blob/master/notebooks/EffResNetComparison.ipynb)) where we showcase inference performance on the set of popular DL models that come from the PyTorch Image Models project on GitHub (timm). The tutorial will provide details on how to install OpenVINO, convert models to OpenVINO Intermediate Representation, and do the proper benchmarking under the various settings.
+DL model inference performance is a hop trend of recent years aimed at bringing AI into real-world applications. And OpenVINO is a famous DL inference solution that delivers best-in-class performance on Intel Architectures. In this task, we will provide a Jupyter notebook/tutorial (similar to [this one](https://github.com/rwightman/pytorch-image-models/blob/master/notebooks/EffResNetComparison.ipynb)) where we showcase inference performance on the set of popular DL models that come from the PyTorch Image Models project on GitHub (timm). The tutorial will provide details on installing OpenVINO, converting models to OpenVINO Intermediate Representation, and properly benchmarking under the various settings.
 
 **Expected outcomes:**
 Pull-request with the tutorial into PyTorch Image Models.
@@ -135,7 +93,7 @@ Pull-request with the tutorial into PyTorch Image Models.
 DL basics, understanding of ML model optimization 
 
 **Mentors:**
-Pradeep Sakhamoori
+Alexander Kozlov, Liubov Talamanova
 
 **Size of project:**
 175 hours
@@ -143,45 +101,27 @@ Pradeep Sakhamoori
 **Difficulty:**
 Easy
 
-### 5. New Edge inference use-cases for OpenVINO integration with TensorFlow 
+### 3. OpenVINO inference engine WASM build
 
 **Short description:**
-[OpenVINO integration with TensorFlow](https://github.com/openvinotoolkit/openvino_tensorflow/) is an open-source product for TensorFlow developers who want to accelerate their inference on a variety of Intel compute devices such as CPU, iGPU, VPU ([NCS2](https://ark.intel.com/content/www/us/en/ark/products/140109/intel-neural-compute-stick-2.html)), etc.  In this project, the developer will create and deploy OpenVINO integration with TensorFlow-based Jupyter notebooks for Vision/NLP (Huggingface etc)  model on Intel devices. The goal is to demonstrate the acceleration of these models as well as ease of adaptation on different Intel devices. It is encouraged to create/extend docker images to deploy this solution on Intel devices in different environments. 
+OpenVINO Inference Engine is a set of C++ libraries with C and Python bindings providing a common API to deliver high performance deep learning inference solutions on multi-platform including Windows, Linux, and Mac OS. We would like to extend these platforms by providing WASM build for the inference engine to enable the web/JS developers to use OpenVINO inference engine in the web browser.
 
 **Expected outcomes:**
-Jupyter notebook containing inference scripts for selected Vision/NLP models. Docker files/images which are used to demonstrate model inference using OpenVINO integration with TensorFlow. 
+* WASM build of OpenVINO inference engine
+* JavaScript and TypeScript friendly API for running inference in the browser using OpenVINO WASM build
+* Sample Projects and documentation
 
 **Skills required/preferred:**
-Basic DL concepts, TensorFlow DL model inference, C++ and Python Programming knowledge
+C++, JS, WASM and Emscripten
 
 **Mentors:**
-Chandrakant Khandelwal, Ritesh Rajore
+Radwan Ibrahim
 
 **Size of project:**
-175 hours
+350 hours
 
 **Difficulty:**
-Medium
-
-### 6. Multi-channel streaming pipeline with inference application using OpenVINO integration with TensorFlow on Intel device
-
-**Short description:**
-[OpenVINO integration with TensorFlow](https://github.com/openvinotoolkit/openvino_tensorflow/) is an open-source product for TensorFlow developers who want to accelerate their inference on a variety of Intel compute devices such as CPU, iGPU, VPU ([NCS2](https://ark.intel.com/content/www/us/en/ark/products/140109/intel-neural-compute-stick-2.html)) etc. In this project, developers are expected to create an end-to-end application that can demonstrate streaming from multiple image/video sources and run OpenVINO integration with TensorFlow-based inference on the same multi-stream input. It is expected to design and implement an application that can effectively use available multi-core Intel CPUs for latency/throughput mode. Task partitioning and scheduling inference applications will be important aspects of this project. It is encouraged to create or use existing docker files/images to demonstrate the scalability of the solution.
-
-**Expected outcomes:**
-Python application  for streaming from camera/video-files, a python script that can launch multiple inference instances, performance data collection, docket file/images
-
-**Skills required/preferred:**
-DL basics, TensorFlow DL model inference, C++ and Python Programming knowledge
-
-**Mentors:**
-Suryaprakash Shanmugam, Ritesh Rajore
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Medium
+Medium to hard
 
 ## Projects already implemented
 
