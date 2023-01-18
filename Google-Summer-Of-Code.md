@@ -1,5 +1,3 @@
-# Google Summer of Code
-
 Spend your summer doing something exciting and valuable for the open-source community, and join Google Summer of Code. Read more about how the program works on [this page](https://summerofcode.withgoogle.com/).
 
 OpenVINO Toolkit has been a mentoring organization since 2022!
