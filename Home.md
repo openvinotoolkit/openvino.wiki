@@ -4,7 +4,7 @@
 
 * [[Getting started|GettingStarted]]
 * [[Contribute|Contribute]]
-  * [[Google Summer of Code|GoogleSummerofCode]]
+  * [[Google Summer of Code|Google-Summer-Of-Code]]
 
 ## How to build
 
