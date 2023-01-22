@@ -31,8 +31,8 @@ The software was validated on:
   ```sh
   % # let's have a look what python versions are available in brew
   % brew search python
-  % # select preferred version of python based on available ones, e.g. 3.10
-  % brew install python@3.10
+  % # select preferred version of python based on available ones, e.g. 3.11
+  % brew install python@3.11
   ```
   - **arm64** Select universal2 installer from [Python releases] download page and install `python-3.X.Y-macos11.pkg` image. This allows to have universal python libraries and build x86_64 OpenVINO Python API and Development tools.
 
@@ -45,10 +45,6 @@ The software was validated on:
   In order to build OpenVINO Python API and Development tools as wheel packages, additionally install requirements (after OpenVINO repo clone):
   ```sh
   % python3 -m pip install -r <openvino source tree>/src/bindings/python/wheel/requirements-dev.txt
-  ```
-- (native compilation only) libusb library for MYRIAD device and `pkg-config` which is used to find `libusb` files:
-  ```sh
-  % brew install pkg-config libusb
   ```
 - (Optional; native compilation only) Latest version of TBB library. By default, OpenVINO downloads prebuilt version of TBB 2020.4 library, but if you want to use latest (add `-DENABLE_SYSTEM_TBB=ON` additionally to cmake configuration step):
   ```sh
