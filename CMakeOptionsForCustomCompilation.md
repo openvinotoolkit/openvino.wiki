@@ -20,11 +20,6 @@ This document provides description and default values for CMake options that can
         * `ON` is default for x86 platforms; not available, otherwise.
     * `ENABLE_INTEL_GNA` enables GNA plugin compilation:
         * `ON` is default for x86 platforms; not available, otherwise.
-    * `ENABLE_INTEL_MYRIAD_COMMON` enables Myriad (Myriad and HDDL only) common components build:
-        * `ON` is default.
-    * `ENABLE_INTEL_MYRIAD` enables Myriad plugin components build:
-        * `ON` is default.
-        * Depends on `ENABLE_INTEL_MYRIAD_COMMON`.
     * `ENABLE_HETERO` enables HETERO plugin build:
         * `ON` is default.
     * `ENABLE_MULTI` enables MULTI plugin build:
@@ -42,11 +37,15 @@ This document provides description and default values for CMake options that can
         * `ON` is default.
     * `ENABLE_OV_TF_FRONTEND` enables [TensorFlow] frontend plugin for OpenVINO Runtime:
         * `ON` is default.
+    * `ENABLE_OV_TF_LITE_FRONTEND` enables [TensorFlow Lite] frontend plugin for OpenVINO Runtime:
+        * `ON` is default.
+    * `ENABLE_OV_PYTORCH_FRONTEND` enables [PyTorch] frontend plugin for OpenVINO Runtime:
+        * `ON` is default.
     * `ENABLE_OV_IR_FRONTEND` enables OpenVINO Intermediate Representation frontend plugin for OpenVINO Runtime:
         * `ON` is default.
 * `ENABLE_GAPI_PREPROCESSING` enables G-API preprocessing:
     * `ON` is default.
-* `IE_EXTRA_MODULES` specifies path to add extra OpenVINO modules to the build.
+* `OPENVINO_EXTRA_MODULES` specifies path to add extra OpenVINO modules to the build.
     * See [OpenVINO Contrib] to add extra modules from.
 * `ENABLE_SAMPLES` enables OpenVINO Runtime samples build:
     * `ON` is default.
@@ -59,15 +58,15 @@ This document provides description and default values for CMake options that can
 * `ENABLE_IR_V7_READER` enables IR v7 reader:
     * `ON` is default.
     **Note:** must be turned `OFF` when building OpenVINO runtime as static
-* `ENABLE_OV_CORE_UNIT_TEST` enables ngraph unit tests:
-    * The value is the same as for the `ENABLE_TESTS` option.
 * `ENABLE_DOCS` enables building the OpenVINO documentation:
     * `OFF` is on Debian (Ubuntu) OSes
     * `OFF` is in other cases.
 * `ENABLE_SYSTEM_PUGIXML` builds with system version of [pugixml] if it is available on the system.
     * `ON` is default.
     * [OpenVINO thirdparty pugixml] is used by default.
-* `ENABLE_SYSTEM_PROTOBUF` use [protobuf] installed on the system:
+* `ENABLE_SYSTEM_PROTOBUF` use [protobuf] installed on the system (used by ONNX, PaddlePaddle and TensorFlow frontends):
+    * `OFF` is default.
+* `ENABLE_SYSTEM_FLATBUFFERS` use [FlatBuffers] installed on the system (used by Tensorflow Lite frontend):
     * `OFF` is default.
 * `ENABLE_SYSTEM_TBB` use TBB installed on the system:
     * `ON` is on Debian (Ubuntu) OSes.
@@ -178,4 +177,7 @@ In this case OpenVINO CMake scripts take `TBBROOT` environment variable into acc
 [OpenVINO Runtime Introduction]:https://docs.openvino.ai/latest/openvino_docs_OV_UG_Integrate_OV_with_your_application.html
 [PDPD]:https://github.com/PaddlePaddle/Paddle
 [TensorFlow]:https://www.tensorflow.org/
+[TensorFlow Lite]:https://www.tensorflow.org/lite
+[PyTorch]:https://www.tensorflow.org/lite
+[FlatBuffers]:https://google.github.io/flatbuffers/
 [oneTBB]:https://github.com/oneapi-src/oneTBB
