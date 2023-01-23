@@ -124,31 +124,10 @@ Ekaterina Aidova
 **Difficulty:**
 Medium
 
-### 5. OpenVINO inference engine WASM build
-
-**Short description:**
-OpenVINO Inference Engine is a set of C++ libraries with C and Python bindings providing a common API to deliver high performance deep learning inference solutions on multi-platform including Windows, Linux, and Mac OS. We would like to extend these platforms by providing WASM build for the inference engine to enable the web/JS developers to use OpenVINO inference engine in the web browser.
-
-**Expected outcomes:**
-* WASM build of OpenVINO inference engine
-* JavaScript and TypeScript friendly API for running inference in the browser using OpenVINO WASM build
-* Sample Projects and documentation
-
-**Skills required/preferred:**
-C++, JS, WASM and Emscripten
-
-**Mentors:**
-Radwan Ibrahim
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium to hard
 
 ## Projects already implemented
 
-The projects below have already been implemented, and they are here just for reference. **Don't select any project below as your application.**
+The projects below have already been implemented and are here just for reference. **Don't select any project below as your application.**
 
 ### 1. Train a DL model for synthetic data generation for model optimization
 
