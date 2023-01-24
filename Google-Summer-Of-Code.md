@@ -116,10 +116,10 @@ The demo application for audio and video analysis. The demo capabilities can be 
 Python programming, additionally knowledge of popular frameworks for DL - PyTorch or/and TensorFlow, audio processing will be preferred
 
 **Mentors:**
-Ekaterina Aidova
+Ekaterina Aidova, Andrei Kochin
 
 **Size of project:**
-
+350 hours
 
 **Difficulty:**
 Medium
