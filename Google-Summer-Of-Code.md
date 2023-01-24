@@ -124,6 +124,29 @@ Ekaterina Aidova
 **Difficulty:**
 Medium
 
+### 5. Add OpenVINO support to John Snow Labs Spark NLP
+
+**Short description:**
+Spark NLP is an open-source NLP library in production that offers state-of-the-art transformers at scale by extending Apache Spark natively. It supports Python, R as well as JVM ecosystems (Java, Scala, and Kotlin). It is available on [PyPI](https://pypi.org/project/spark-nlp), [Conda](https://anaconda.org/JohnSnowLabs/spark-nlp), and [Maven](https://mvnrepository.com/artifact/com.johnsnowlabs.nlp) and ships with many NLP features, pre-trained models and pipelines. Currently, CPU optimization is realized via Intel Optimized Tensorflow. The goal of this project is to add support for OpenVINO in Spark NLP, such that users can create and deploy optimized NLP models on Intel hardware through OpenVINO. The project will involve the following tasks:
+1. Explore OpenVINO for Java solution and use JNI to load and infer OpenVINO IR models in Java. Identify additional ops and configs or additional engineering work that is needed for this JNI implementation.
+2. Benchmarking on some representative pre-trained models.
+This project would benefit the Spark-NLP developers to take advantage of OpenVINO's optimization capabilities on Intel hardware. It would also benefit Intel and the OpenVINO community by expanding the reach of OpenVINO to a wider range of use cases and developers.
+
+**Expected outcomes:**
+
+
+**Skills required/preferred:**
+Java knowledge, basic knowledge of OpenVINO framework, basic knowledge of Spark. Experience with NLP deep learning models, such as BERT etc.
+
+**Mentors:**
+Junwen Wu, Ravi Panchumarthy
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
 
 ## Projects already implemented
 
