@@ -134,7 +134,9 @@ Spark NLP is an open-source NLP library in production that offers state-of-the-a
 This project would benefit the Spark-NLP developers to take advantage of OpenVINO's optimization capabilities on Intel hardware. It would also benefit Intel and the OpenVINO community by expanding the reach of OpenVINO to a wider range of use cases and developers.
 
 **Expected outcomes:**
-
+1. Pull-request to the Spark-NLP repo for OpenVINO integration
+2. Documentation and sample scripts to demonstrate how to use OpenVINO with Spark-NLP
+3. Summary on model/operator coverages for Spark-NLP OpenVINO integration (optional)
 
 **Skills required/preferred:**
 Java knowledge, basic knowledge of OpenVINO framework, basic knowledge of Spark. Experience with NLP deep learning models, such as BERT etc.
