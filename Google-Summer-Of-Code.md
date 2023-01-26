@@ -161,7 +161,7 @@ Anomalib currently supports fundamental OpenVINO features, including the export 
 Note that a portion of the workload may overlap with another project, as both require implementing the async inference capabilities of OpenVINO. This would be a great opportunity to learn how to collaborate with other developers and resolve git merge conflicts, which are common in everyday software development.
 
 **Expected outcomes:**
-
+An export module in anomalib that converts anomalib models into OpenVINO via POT, MO, or NNCF, OpenVINO async inference interface using OpenVINO’s new Python API.
 
 **Skills required/preferred:**
 Python, OpenVINO (intermediate)
@@ -185,7 +185,7 @@ Currently, Anomalib has a Gradio inference interface. However only image infer
 Note that a portion of the workload may overlap with another project, as both require implementing the async inference capabilities of OpenVINO. This would be a great opportunity to learn how to collaborate with other developers and resolve git merge conflicts, which are common in everyday software development. 
 
 **Expected outcomes:**
-
+A new Gradio inference UI that accepts both image and video inputs and performs async OpenVINO inference based on a video anomaly detection model that is optionally added by the applicant.
 
 **Skills required/preferred:**
 DL (Elementary), Python Refactoring (Intermediate), Gradio (Elementary), PyTorch Lightning (Elementary)
@@ -208,7 +208,7 @@ Anomalib currently only contains visual anomaly detection algorithms that operat
 * Metrics and visualization utilities for qualitative and quantitative evaluation of the model’s performance. 
 
 **Expected outcomes:**
-
+Time-series data adapters, 1D anomaly detection model, metrics and visualization utilities 
 
 **Skills required/preferred:**
 Basic ML knowledge, Signal processing basics, Python 
@@ -228,7 +228,7 @@ Medium
 Detecting small defects in high-resolution images can be a challenging task for anomaly detection models. Anomalib currently has a tiling mechanism in place to improve the detection capabilities for such datasets, which involves dividing the input images into a grid of tiles which are then processed separately by the model. A limitation of the tiling mechanism is that a single model is trained on all tile locations combined, leaving the approach ineffective for locally-aware models that require a fixed position and orientation of the objects in the images. For such models, an ensemble approach would be required. The idea is to train separate models for each of the tile locations and combine the predictions of the models in the post-processing stage. This project involves adding such an ensemble approach to tiling to the Anomalib library. 
 
 **Expected outcomes:**
-
+Data-to-prediction pipeline incorporating ensemble-based tiling 
 
 **Skills required/preferred:**
 ML basics, Python 
