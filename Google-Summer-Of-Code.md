@@ -134,7 +134,7 @@ Spark NLP is an open-source NLP library in production that offers state-of-the-a
 This project would benefit the Spark-NLP developers to take advantage of OpenVINO's optimization capabilities on Intel hardware. It would also benefit Intel and the OpenVINO community by expanding the reach of OpenVINO to a wider range of use cases and developers.
 
 **Expected outcomes:**
-1. Pull-request to the Spark-NLP repo for OpenVINO integration
+1. Pull request to the Spark-NLP repo for OpenVINO integration
 2. Documentation and sample scripts to demonstrate how to use OpenVINO with Spark-NLP
 3. Summary on model/operator coverages for Spark-NLP OpenVINO integration (optional)
 
@@ -150,6 +150,97 @@ Junwen Wu, Ravi Panchumarthy
 **Difficulty:**
 Medium
 
+### 6. Enabling full OpenVINO support in Anomalib 
+
+**Short description:**
+Anomalib currently supports fundamental OpenVINO features, including the export of trained models to OpenVINO Intermediate Representation (IR). This project would expand the OpenVINO export capabilities of Anomalib. In general, the milestones would have the following structure: 
+* Create an export module with multiple CLI arguments that configure the type of optimization. (e.g., POT, MO, and NNCF, as well as advanced settings for each)  
+* Enable sync and async inference modes for OpenVINO in anomalib. 
+* Integrate OpenVINO's new Python API with Anomalib's OpenVINO interface, which currently utilizes the inference engine, to be deprecated in future releases. 
+
+Note that a portion of the workload may overlap with another project, as both require implementing the async inference capabilities of OpenVINO. This would be a great opportunity to learn how to collaborate with other developers and resolve git merge conflicts, which are common in everyday software development.
+
+**Expected outcomes:**
+
+
+**Skills required/preferred:**
+Python, OpenVINO (intermediate)
+
+**Mentors:**
+Samet Akcay, Ashwin Vaidya
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+### 7. Add Video Anomaly Detection Inference to Gradio 
+
+**Short description:**
+Currently, Anomalib has a Gradio inference interface. However only image inference is supported. This project would add video support to Anomalib's Gradio inference. The following is an overview of the project at a high level: 
+* Enable OpenVINO's asynchronous inference mode in anomalib to accelerate video prediction inference. 
+* Modify Anomalib's Gradio inference interface to support OpenVINO's async inference mode for video prediction. 
+* [OPTIONAL] Add a new algorithm for detecting video anomalies to Anomalib. 
+Note that a portion of the workload may overlap with another project, as both require implementing the async inference capabilities of OpenVINO. This would be a great opportunity to learn how to collaborate with other developers and resolve git merge conflicts, which are common in everyday software development. 
+
+**Expected outcomes:**
+
+
+**Skills required/preferred:**
+DL (Elementary), Python Refactoring (Intermediate), Gradio (Elementary), PyTorch Lightning (Elementary)
+
+**Mentors:**
+Samet Akcay, Dick Ameln
+
+**Size of project:**
+175 or 350 hours (depending on working on the optional step)
+
+**Difficulty:**
+Medium/Hard (depending on choosing the optional step)
+
+### 8. Add time-series anomaly detection support to Anomalib
+
+**Short description:**
+Anomalib currently only contains visual anomaly detection algorithms that operate in the image- and video domain. However, the principles of anomaly detection can be applied to other domains, such as audio, as well. The goal of this project is to add support for anomaly detection in 1D (time-series) data, such as audio signals. The following components would need to be added/modified to achieve time-series anomaly detection support: 
+* Pytorch-Lightning compatible dataset adapters for reading 1D-data 
+* At least 1 fully functional time-series anomaly detection model 
+* Metrics and visualization utilities for qualitative and quantitative evaluation of the model’s performance. 
+
+**Expected outcomes:**
+
+
+**Skills required/preferred:**
+Basic ML knowledge, Signal processing basics, Python 
+
+**Mentors:**
+Dick Ameln, Samet Akcay
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+### 9. Add ensembling methods for tiling to Anomalib 
+
+**Short description:**
+Detecting small defects in high-resolution images can be a challenging task for anomaly detection models. Anomalib currently has a tiling mechanism in place to improve the detection capabilities for such datasets, which involves dividing the input images into a grid of tiles which are then processed separately by the model. A limitation of the tiling mechanism is that a single model is trained on all tile locations combined, leaving the approach ineffective for locally-aware models that require a fixed position and orientation of the objects in the images. For such models, an ensemble approach would be required. The idea is to train separate models for each of the tile locations and combine the predictions of the models in the post-processing stage. This project involves adding such an ensemble approach to tiling to the Anomalib library. 
+
+**Expected outcomes:**
+
+
+**Skills required/preferred:**
+ML basics, Python 
+
+**Mentors:**
+Dick Ameln, Samet Akcay
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
 
 ## Projects already implemented
 
