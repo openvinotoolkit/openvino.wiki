@@ -242,6 +242,28 @@ Dick Ameln, Samet Akcay
 **Difficulty:**
 Medium
 
+### 10. OpenVINO inference engine WASM build
+
+**Short description:**
+OpenVINO is expanding to the JavaScript platform to engage new developers familiar with JavaScript and Node.JS. This is a cutting-edge field with many exciting opportunities. We propose you participate in this activity and implement a project that utilizes OpenVINO JS to execute models in a JavaScript environment. This project will be an excellent opportunity to explore the latest advancements in the field while working with a mentor.
+
+**Expected outcomes:**
+* The project uses a neural model to solve the task
+* JavaScript and TypeScript-friendly API for running inference in the JavaScript environment using OpenVINO JS 
+* Sample Projects and documentation
+
+**Skills required/preferred:**
+C++, JS, WASM and Emscripten
+
+**Mentors:**
+Nikolai Vishniakov
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below as your application.**
