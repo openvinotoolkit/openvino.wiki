@@ -27,8 +27,7 @@ With the static OpenVINO Runtime, all these modules should be linked into a fina
 
 For example, to enable only IR v11 reading and CPU inference capabilities without G-API preprocessing, use:
 ```sh
-cmake -DENABLE_INTEL_MYRIAD_COMMON=OFF \
-      -DENABLE_INTEL_GPU=OFF \
+cmake -DENABLE_INTEL_GPU=OFF \
       -DENABLE_INTEL_GNA=OFF \
       -DENABLE_TEMPLATE=OFF \
       -DENABLE_HETERO=OFF \
@@ -38,13 +37,15 @@ cmake -DENABLE_INTEL_MYRIAD_COMMON=OFF \
       -DENABLE_OV_ONNX_FRONTEND=OFF \
       -DENABLE_OV_PADDLE_FRONTEND=OFF \
       -DENABLE_OV_TF_FRONTEND=OFF \
+      -DENABLE_OV_TF_LITE_FRONTEND=OFF \
+      -DENABLE_OV_PYTORCH_FRONTEND=OFF \
       -DENABLE_IR_V7_READER=OFF \
       -DENABLE_GAPI_PREPROCESSING=OFF \
       -DENABLE_INTEL_CPU=ON \
       -DENABLE_OV_IR_FRONTEND=ON
 ```
 
-**Note:** Inference backends located in external repositories can also be used in a static build. Use `-DIE_EXTRA_MODULES=<path to external plugin root>` to enable them. `OpenVINODeveloperPackage.cmake` must not be used to build external plugins, only `IE_EXTRA_MODULES` is a working solution.
+**Note:** Inference backends located in external repositories can also be used in a static build. Use `-DOPENVINO_EXTRA_MODULES=<path to external plugin root>` to enable them. `OpenVINODeveloperPackage.cmake` must not be used to build external plugins, only `OPENVINO_EXTRA_MODULES` is a working solution.
 
 **Note:** The `ENABLE_LTO` CMake option can also be passed to enable link time optimizations to reduce the binary size. But such property should also be enabled on the target which links with static OpenVINO libraries via `
 set_target_properties(<target_name> PROPERTIES INTERPROCEDURAL_OPTIMIZATION_RELEASE ON)`
