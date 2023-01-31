@@ -67,10 +67,12 @@ This document provides description and default values for CMake options that can
 * `ENABLE_SYSTEM_PROTOBUF` use [protobuf] installed on the system (used by ONNX, PaddlePaddle and TensorFlow frontends):
     * `OFF` is default.
 * `ENABLE_SYSTEM_FLATBUFFERS` use [FlatBuffers] installed on the system (used by Tensorflow Lite frontend):
-    * `OFF` is default.
+    * `ON` is default.
 * `ENABLE_SYSTEM_TBB` use TBB installed on the system:
     * `ON` is on Debian (Ubuntu) OSes.
     * `OFF` is in other cases.
+* `ENABLE_SYSTEM_OPENCL` use OpenCL installed on the system:
+    * `ON` is default.
 
 ## Options affecting binary size
 
