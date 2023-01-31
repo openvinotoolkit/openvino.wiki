@@ -13,8 +13,8 @@ Conditional compilation can significantly reduce the size of OpenVINO™
 binaries by excluding unnecessary components for inference of particular models. 
 The components are:
 
-* layers and graph transformations in nGraph and plugins
-* nGraph operations
+* layers and graph transformations in OpenVINO Runtime and plugins
+* OpenVINO Runtime operations
 * jit kernels in a CPU plugin
 * arbitrary code that is not used for particular model inference
 
@@ -55,5 +55,3 @@ The differences are only in the code usage analysis step. The analysis step shou
 ## Limitations
 
 * Currently, Ninja build system is not supported for the conditional compilation build.
-
-
