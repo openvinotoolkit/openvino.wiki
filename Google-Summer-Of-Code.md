@@ -347,7 +347,7 @@ Contribution guidelines can be found [here](https://github.com/openvinotoolkit/o
 
 ## Contact us
 
-1. **Subscribe** to our GSoC [mailing list](https://lists.linuxfoundation.org/mailman/listinfo/openvino-gsoc) (please note if you don't subscribe your email won't be published)
-2. Start a new thread by sending an e-mail to [openvino-gsoc@lists.linuxfoundation.org](mailto:openvino-gsoc@lists.linuxfoundation.org)
+1. Subscribe to our GSoC [mailing list](https://lists.linuxfoundation.org/mailman/listinfo/openvino-gsoc) (note if you don't subscribe, your email won't be published)
+2. Start a new thread by sending an e-mail to [openvino-gsoc@lists.linuxfoundation.org](mailto:openvino-gsoc@lists.linuxfoundation.org) (remember that anything you send will be publicly available to anyone)
 
 Please contact us early to discuss your application with the mentor.
