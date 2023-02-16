@@ -1,1 +1,1 @@
-DRAFT
+For information on OpenVINO™ AUTO Plugin, visit [this page](https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/auto/README.md).
