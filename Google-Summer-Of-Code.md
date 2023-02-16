@@ -12,7 +12,7 @@ We require one new notebook pull request sent to our OpenVINO notebooks reposito
 4. The notebook should be consistent with others and fit [the requirements](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/CONTRIBUTING.md) for the contribution.
 5. Create a pull request with the title starting with "[GSoC]". The "gsoc" label will be added to your PR.
 
-Please note the above task is mandatory. However, we reserve the right to review and merge only the selected PRs. Not merging or closing your PR doesn't change your chances of being accepted for GSoC. Even if we decide to review and merge your PR, it may take many weeks to get it done.
+Please note the above task is mandatory. However, we reserve the right to review and merge only the selected PRs. Not merging or closing your PR doesn't change your chances of being accepted for GSoC. Please be patient, due to the expected large number of requests, the review process can be delayed by several weeks.
 
 ## Application Template
 
