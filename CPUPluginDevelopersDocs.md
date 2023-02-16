@@ -1,9 +1,4 @@
-# CPU plugin developers docs
+This page was moved.
 
-- [[Debug capabilities|CPUPluginDebugCapabilities]]
-- [[Performance analysis using ITT counters|PerformanceAnalysisUsingITTcounters]]
-- [[Intel Software Development Emulator (CPU emulation)|CPUPluginIntelSoftwareDevelopmentEmulator]]
-- [[Runtime parameters cache|CPURuntimeParametersCache]]
-- [[Internal CPU Plugin Optimizations|Internal CPU Plugin Optimizations]]
-
+For information on CPU Plugin, visit [this page](https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/intel_cpu/README.md).
 
