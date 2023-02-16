@@ -44,14 +44,14 @@ Supported configurations:
 3. In the `build` directory, run `cmake` to fetch project dependencies and
    generate a Visual Studio solution.
 
-   For Microsoft\* Visual Studio 2019 x64 architecture:
+   On Windows x86 64-bits:
     ```sh
-    cmake -G "Visual Studio 16 2019" -A x64 -DCMAKE_BUILD_TYPE=Release <openvino>
+    cmake -G "Visual Studio 16 2019" -DCMAKE_BUILD_TYPE=Release <openvino>
     ```
 
-   For Microsoft\* Visual Studio 2019 ARM64 architecture:
+   On Windows on ARM for ARM64 architecture:
     ```sh
-    cmake -G "Visual Studio 16 2019" -A ARM64 -DOPENVINO_EXTRA_MODULES=<openvino_contrib>/modules/arm_plugin -DCMAKE_BUILD_TYPE=Release <openvino>
+    cmake -G "Visual Studio 16 2019" -DOPENVINO_EXTRA_MODULES=<openvino_contrib>/modules/arm_plugin -DCMAKE_BUILD_TYPE=Release <openvino>
     ```
 
 4. Build generated solution in Visual Studio or run
