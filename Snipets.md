@@ -1,4 +1,3 @@
-# SnippetS developers documentation
+This page was moved.
 
-* [[SnippetS design guide|SnippetS]]
-* [[CPU target for SnippetS code generator|cpuTarget]]
+For information on SnippetS, visit [this page](https://github.com/openvinotoolkit/openvino/blob/master/src/common/snippets/README.md).
