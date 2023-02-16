@@ -37,6 +37,5 @@
 
 ### Tests
 
-* [[Inference Engine tests infrastructure|InferenceEngineTestsInfrastructure]]
 * [[How to measure test coverage?|InferenceEngineTestsCoverage]]
 * [[Operation-Conformance-tests|Conformance-tests]]
