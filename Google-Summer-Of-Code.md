@@ -4,7 +4,15 @@ OpenVINO Toolkit has been a mentoring organization since 2022!
 
 ## Prerequisite task
 
-Please wait for a prerequisite task until we are announced as an organization for 2023. The prerequisite task from last year is no longer relevant!
+We require one new notebook pull request sent to our OpenVINO notebooks repository from each potential GSoC contributor before accepting participation for GSoC. Also, we would like to see if you know how to code and your coding style. To fulfill this requirement, please:
+
+1. Fork [OpenVINO Notebooks](https://github.com/openvinotoolkit/openvino_notebooks) repository.
+2. Implement a new notebook for one of the models listed [here](https://github.com/openvinotoolkit/openvino_notebooks/issues/832). All checked models are already reserved. Select a free model and remember to assign it to you by adding a comment with the model name. Please don't implement notebooks for already reserved or implemented models (you can find them [here](https://github.com/openvinotoolkit/openvino_notebooks#model-demos)).
+3. Your notebook should have a full guideline on how to convert, run and possibly optimize the model using OpenVINO (similar to, e.g., [226 YOLOv7 notebook](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks/226-yolov7-optimization)).
+4. The notebook should be consistent with others and fit [the requirements](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/CONTRIBUTING.md) for the contribution.
+5. Create a pull request with the title starting with "[GSoC]". The "gsoc" label will be added to your PR.
+
+Please note the above task is mandatory. However, we reserve the right to review and merge only the selected PRs. Not merging or closing your PR doesn't change your chances of being accepted for GSoC. Even if we decide to review and merge your PR, it may take many weeks to get it done.
 
 ## Application Template
 
