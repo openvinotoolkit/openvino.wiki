@@ -347,7 +347,9 @@ Contribution guidelines can be found [here](https://github.com/openvinotoolkit/o
 
 ## Contact us
 
-1. Subscribe to our GSoC [mailing list](https://lists.linuxfoundation.org/mailman/listinfo/openvino-gsoc) (note if you don't subscribe, your email won't be published)
-2. Start a new thread by sending an e-mail to [openvino-gsoc@lists.linuxfoundation.org](mailto:openvino-gsoc@lists.linuxfoundation.org) (remember that anything you send will be publicly available to anyone)
+1. Open OpenVINO [discussions tab](https://github.com/openvinotoolkit/openvino/discussions)
+2. Start a new discussion by pushing the green button (if you cannot see the button, it means you're not logged in)
+3. Select a category (for most cases, "general" should be the right category) and add the "gsoc" label
+4. Ask your question (please be aware everything you post there is publicly available)
 
-Please contact us early to discuss your application with the mentor.
+Please get in touch with us early to discuss your application with the mentor.
