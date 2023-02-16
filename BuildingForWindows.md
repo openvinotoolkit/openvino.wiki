@@ -1,21 +1,27 @@
 # Build OpenVINO™ Runtime for Windows systems
 
+OpenVINO can be compiled for different architectures on Windows: X64 or ARM64. But in order to build for ARM64 architecture, the machine with Windows on ARM is required, because only native compilation is supported (see [similar documents](https://www.linaro.org/blog/how-to-set-up-windows-on-arm-for-llvm-development/#:~:text=Install%20the%20Latest%20LLVM%20for,PATH%20yourself%2C%20as%20described%20above.) for details).
+
 Supported configurations:
-- Windows 10 or higher (64-bit) with Visual Studio 2019 or higher
+- Windows 10 x86 64-bit or higher with Visual Studio 2019 or higher build for X64 architecture.
+- Windows on ARM (shortly WoA) to build for ARM64 architecture. OpenVINO was validated on [Windows DevKit 2023](https://developer.qualcomm.com/hardware/windows-on-snapdragon/windows-dev-kit-2023)
 
 ## Table of content:
 
   - [Software Requirements](#software-requirements)
   - [Build Steps](#build-steps)
   - [Build with Python API](#build-with-python-api)
-  - [Building Inference Engine with Ninja* Build System](#building-inference-engine-with-ninja-build-system)
+  - [Building OpenVINO with Ninja* Build System](#building-inference-engine-with-ninja-build-system)
 
 ### Software Requirements
 - [CMake]\* 3.13 or higher
 - Microsoft\* Visual Studio 2019 or higher, version 16.3 or later
-- (Optional) Intel® Graphics Driver for Windows* (30.0) [driver package].
+  > **NOTE**: Native Microsoft\* Visual Studio for WoA is available since 2022. 
 - Python 3.7 or higher for OpenVINO Runtime Python API
+  > **NOTE**: Python for ARM64 is available since [3.11](https://www.python.org/downloads/windows/) version. 
 - [Git for Windows*]
+- (Windows on ARM only) [LLVM for Windows on ARM (WoA)](https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.6/LLVM-15.0.6-woa64.exe)
+  > **NOTE**: After installation, make sure `clang-cl` compiler is available from `PATH`. 
 
 ### Build Steps
 
@@ -25,28 +31,27 @@ Supported configurations:
     cd openvino
     git submodule update --init --recursive
     ```
+   (Extra for WoA) To build on Windows on ARM with ARM plugin:
+    ```sh
+    git clone https://github.com/openvinotoolkit/openvino_contrib.git
+    cd openvino_contrib
+    git submodule update --init --recursive
+    ```
 2. Create build directory:
     ```sh
     mkdir build && cd build
     ```
-> **NOTE**: By default, the build enables the OpenVINO Runtime GPU plugin to infer models on your Intel® Processor Graphics. This requires you to download and install the Intel® Graphics Driver for Windows (26.20) [driver package] before running the build. If you don't want to use the GPU plugin, use the `-DENABLE_INTEL_GPU=OFF` CMake build option and skip the installation of the Intel® Graphics Driver.
-
 3. In the `build` directory, run `cmake` to fetch project dependencies and
    generate a Visual Studio solution.
 
    For Microsoft\* Visual Studio 2019 x64 architecture:
     ```sh
-    cmake -G "Visual Studio 16 2019" -A x64 -DCMAKE_BUILD_TYPE=Release ..
-    ```
-
-   For Microsoft\* Visual Studio 2019 ARM architecture:
-    ```sh
-    cmake -G "Visual Studio 16 2019" -A ARM -DCMAKE_BUILD_TYPE=Release ..
+    cmake -G "Visual Studio 16 2019" -A x64 -DCMAKE_BUILD_TYPE=Release <openvino>
     ```
 
    For Microsoft\* Visual Studio 2019 ARM64 architecture:
     ```sh
-    cmake -G "Visual Studio 16 2019" -A ARM64 -DCMAKE_BUILD_TYPE=Release ..
+    cmake -G "Visual Studio 16 2019" -A ARM64 -DOPENVINO_EXTRA_MODULES=<openvino_contrib>/modules/arm_plugin -DCMAKE_BUILD_TYPE=Release <openvino>
     ```
 
 4. Build generated solution in Visual Studio or run
@@ -54,32 +59,32 @@ Supported configurations:
 
 5. Before running the samples, add paths to the Threading Building Blocks (TBB) binaries used for
    the build to the `%PATH%` environment variable. By default, TBB binaries are
-   downloaded by the CMake-based script to the `<openvino_repo>/temp/tbb/bin`
+   downloaded by the CMake-based script to the `<openvino>/temp/tbb/bin`
    folder.
 
 ### Build with Python API
 
    1. First, install all additional packages (e.g., cython and opencv) listed in the
-     `src\bindings\python\src\compatibility\openvino\requirements-dev.txt` file:
+     `<openvino>\src\bindings\python\src\compatibility\openvino\requirements-dev.txt` file:
       ```sh
       pip install -r requirements-dev.txt
       ```
   2. Second, enable the `-DENABLE_PYTHON=ON` in the CMake (Step #4) option above. To
   specify an exact Python version, use the following options:
      ```sh
-     -DPYTHON_EXECUTABLE="C:\Program Files\Python37\python.exe" ^
-     -DPYTHON_LIBRARY="C:\Program Files\Python37\libs\python37.lib" ^
-     -DPYTHON_INCLUDE_DIR="C:\Program Files\Python37\include"
+     -DPYTHON_EXECUTABLE="C:\Program Files\Python11\python.exe" ^
+     -DPYTHON_LIBRARY="C:\Program Files\Python11\libs\python11.lib" ^
+     -DPYTHON_INCLUDE_DIR="C:\Program Files\Python11\include"
      ```
   3. To build a wheel package (.whl), enable the `-DENABLE_WHEEL=ON` option in the CMake step above (Step 4):
   4. After the build process finishes, export the newly built Python libraries to the user environment variables:
      ```
-     set PYTHONPATH=<openvino_repo>/bin/intel64/Release/python_api/python3.7;%PYTHONPATH%
-     set OPENVINO_LIB_PATH=<openvino_repo>/bin/intel64/Release;%OPENVINO_LIB_PATH%
+     set PYTHONPATH=<openvino_repo>/bin/<arch>/Release/python_api/python3.11;%PYTHONPATH%
+     set OPENVINO_LIB_PATH=<openvino_repo>/bin/<arch>/Release;%OPENVINO_LIB_PATH%
      ```
      or install the wheel with pip:
      ```
-     pip install <openvino_repo>/build/wheel/openvino-2022.2.0-000-cp37-cp37-win_amd64.whl
+     pip install build/wheel/openvino-2023.0.0-9612-cp11-cp11-win_arm64.whl
      ```
 
 ### Building OpenVINO with Ninja* Build System
@@ -89,7 +94,6 @@ call "C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\VC\Auxili
 cmake -G Ninja -Wno-dev -DCMAKE_BUILD_TYPE=Release ..
 cmake --build . --config Release
 ```
-
 
 [CMake]:https://cmake.org/download/
 [MKL-DNN repository for Windows]:(https://github.com/intel/mkl-dnn/releases/download/v0.19/mklml_win_2019.0.5.20190502.zip)
