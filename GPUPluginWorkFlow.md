@@ -1,5 +1,3 @@
-# GPU plugin workflow
+This page was moved.
 
-The simplified workflow in the GPU plugin is shown on the picture below (click on image for higher resolution):
-
-[ ![](images/ov_intel_gpu_plugin_diagram.png) ](images/ov_intel_gpu_plugin_diagram.png)
+For information on GPU plugin workflow, visit [this page](https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/intel_gpu/docs/simplified_workflow.md).
