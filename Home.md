@@ -15,6 +15,7 @@
   * [[macOS* Systems for Apple Silicon|BuildingForMacOS_arm64]]
   * [[Android* Systems|BuildingForAndroid]]
   * [[Raspbian Stretch* OS|BuildingForRaspbianStretchOS]]
+  * [[WebAssembly|BuildingForWebAssembly]]
 * [[Building in a Docker image|BuildingCode#building-in-a-docker-image]]
 * [[Installing|BuildingCode#installing]]
 * [[Building documentation|BuildingDocumentation]]
