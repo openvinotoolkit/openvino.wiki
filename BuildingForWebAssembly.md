@@ -8,7 +8,6 @@ The approach is validated on Linux, Windows and macOS operation systems.
 
   - [Software Requirements](#software-requirements)
   - [Build Steps](#build-steps)
-  - [Cross-compilation](#cross-compilation)
 
 ### Software Requirements
 
@@ -24,7 +23,8 @@ $ git submodule update --init
 ```
 2. Run docker image and mount a volume with OpenVINO source code:
 ```sh
-$  docker run -it --rm -v `pwd`:/openvino emscripten/emsdk
+$ docker pull emscripten/emsdk
+$ docker run -it --rm -v `pwd`:/openvino emscripten/emsdk
 ```
 3. (CMake configure) Run cmake configure step using helper emscripten command:
 ```sh
