@@ -18,8 +18,6 @@
     * [[Sample for IE C++/C/Python API|SampleContribute]]
     * [[Proxy plugin (Concept)|Proxy-plugin-(concept)]]
 * [[Tests|https://github.com/openvinotoolkit/openvino/wiki#tests]]
-    * [[Inference Engine tests infrastructure|InferenceEngineTestsInfrastructure]]
-        * [[OpenVINO Plugin functional test]]
     * [[How to measure test coverage?|InferenceEngineTestsCoverage]]
     * [[AddressSanitizer and LeakSanitizer|AddressSanitizer-and-LeakSanitizer]]
     * [[Conformance-tests]]
