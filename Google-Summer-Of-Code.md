@@ -259,7 +259,7 @@ OpenVINO is expanding to the JavaScript platform to engage new developers famili
 C++, JS, WASM and Emscripten
 
 **Mentors:**
-Nikolai Vishniakov
+Nikolai Vishniakov, Radwan Ibrahim
 
 **Size of project:**
 350 hours
