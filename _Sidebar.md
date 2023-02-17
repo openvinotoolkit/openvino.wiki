@@ -11,12 +11,12 @@
     * [[Building static libraries|StaticLibraries]]
 * [[Developer documentation|https://github.com/openvinotoolkit/openvino/wiki#developer-documentation]]
     * Inference Engine architecture
-    * [[CPU plugin|CPUPluginDevelopersDocs]]
-    * [[GPU plugin|GPUPluginDevelopersDocs]]
-    * [[HETERO plugin architecture|HeteroPluginArchitecture]]
-    * [[Snippets|Snipets]]
-    * [[Sample for IE C++/C/Python API|SampleContribute]]
-    * [[Proxy plugin (Concept)|Proxy-plugin-(concept)]]
+    * CPU plugin
+    * GPU plugin
+    * HETERO plugin architecture
+    * Snippets
+    * Sample for IE C++/C/Python API
+    * Proxy plugin (Concept)
 * [[Tests|https://github.com/openvinotoolkit/openvino/wiki#tests]]
     * [[How to measure test coverage?|InferenceEngineTestsCoverage]]
     * [[AddressSanitizer and LeakSanitizer|AddressSanitizer-and-LeakSanitizer]]
