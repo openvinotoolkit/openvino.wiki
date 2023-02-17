@@ -60,7 +60,7 @@ This project would benefit developers who want to use MediaPipe for their multim
 
 **Skills required/preferred**: C++ knowledge, basic knowledge of OpenVINO framework. Experience with Google MediaPipe is a plus.
 
-**Mentors**: Nico Galoppo, Ibrahim Radwan
+**Mentors**: Nico Galoppo, Radwan Ibrahim
 
 **Size of protect**: 350 hours
 
