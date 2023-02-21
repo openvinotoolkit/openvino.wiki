@@ -33,7 +33,7 @@ $ emcmake cmake -DCMAKE_BUILD_TYPE=Release /openvino
 ```
 4. (CMake build) Build OpenVINO project:
 ```sh
-$ emmake make $(nproc)
+$ emmake make -j$(nproc)
 ```
 `openvino.wasm` and `openvino.js` files are located in:
 - `<openvino_source_dir>/bin/ia32/Release/` on host machine file system.
