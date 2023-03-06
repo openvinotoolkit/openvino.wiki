@@ -88,7 +88,7 @@ You can use the following additional build options:
      ```
      or install the wheel with pip:
      ```
-     pip install <openvino_repo>/build/wheel/openvino-2022.2.0-000-cp37-cp37-manylinux_2_35_x86_64.whl
+     pip install <openvino_repo>/build/wheels/openvino-2022.2.0-000-cp37-cp37-manylinux_2_35_x86_64.whl
      ```
 
 [CMake]:https://cmake.org/download/
