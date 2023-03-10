@@ -8,35 +8,35 @@
 
 ## How to build
 
-* Building for different OSes
-  * Windows systems
-  * Linux Systems
-  * macOS Systems for Intel CPU
-  * macOS Systems for Apple Silicon
-  * Android Systems
-  * Raspbian Stretch OS
-  * WebAssembly
-* Building in a Docker image
-* Installing
-* Building documentation
-* CMake options for custom compilation
-* Conditional compilation for particular models
-* Building static libraries
+* [Building for different OSes](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/build.md)
+  * [Windows systems](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/build-windows.md)
+  * [Linux Systems](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/build-linux.md)
+  * [macOS Systems for Intel CPU](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/build-mac-intel-cpu.md)
+  * [macOS Systems for Apple Silicon](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/build-mac-arm.md)
+  * [Android Systems](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/build-android.md)
+  * [Raspbian Stretch OS](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/build-raspbian.md)
+  * [WebAssembly](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/build-webassembly.md)
+* [Building in a Docker image](https://github.com/openvinotoolkit/docker_ci/tree/master/dockerfiles/ubuntu18/build_custom)
+* [Installing](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/installing.md)
+* [Building documentation](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/building_documentation.md)
+* [CMake options for custom compilation](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/cmake_options_for_custom_comiplation.md)
+* [Conditional compilation for particular models](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/conditional_compilation.md)
+* [Building static libraries](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/static_libaries.md)
 
 ## Developer documentation
 
 * Inference Engine architecture
-* CPU plugin
-* GPU plugin
-* HETERO plugin architecture
-* MULTI plugin architecture
-* AUTO plugin architecture
-* Snippets
-    * SnippetS design guide
-    * CPU target for SnippetS code generator
-* Proxy plugin (Concept)
+* [CPU plugin](https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/intel_cpu/README.md)
+* [GPU plugin](https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/intel_gpu/README.md)
+* [HETERO plugin architecture](https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/hetero/README.md)
+* [[MULTI plugin architecture|Multi-Arch]]
+* [AUTO plugin architecture](https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/auto/README.md)
+* [Snippets](https://github.com/openvinotoolkit/openvino/blob/master/src/common/snippets/README.md)
+    * [SnippetS design guide](https://github.com/openvinotoolkit/openvino/blob/master/src/common/snippets/docs/snippets_design_guide.md)
+    * [CPU target for SnippetS code generator](https://github.com/openvinotoolkit/openvino/blob/master/src/common/snippets/docs/snippets_cpu_target.md)
+* [[Proxy plugin (Concept)|Proxy-plugin-(concept)]]
 
 ### Tests
 
-* [[How to measure test coverage?|InferenceEngineTestsCoverage]]
-* [[Operation-Conformance-tests|Conformance-tests]]
+* [How to measure test coverage?](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/test_coverage.md)
+* [Operation-Conformance-tests](https://github.com/openvinotoolkit/openvino/blob/master/src/tests/functional/plugin/conformance/test_runner/README.md)
