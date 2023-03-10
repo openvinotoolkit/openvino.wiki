@@ -8,20 +8,20 @@
 
 ## How to build
 
-* [[Building for different OSes|BuildingCode]]:
-  * [[Windows systems|BuildingForWindows]]
-  * [[Linux Systems|BuildingForLinux]]
-  * [[macOS Systems for Intel CPU|BuildingForMacOS_x86_64]]
-  * [[macOS Systems for Apple Silicon|BuildingForMacOS_arm64]]
-  * [[Android Systems|BuildingForAndroid]]
-  * [[Raspbian Stretch OS|BuildingForRaspbianStretchOS]]
-  * [[WebAssembly|BuildingForWebAssembly]]
-* [[Building in a Docker image|BuildingCode#building-in-a-docker-image]]
-* [[Installing|BuildingCode#installing]]
-* [[Building documentation|BuildingDocumentation]]
-* [[CMake options for custom compilation|CMakeOptionsForCustomCompilation]]
-* [[Conditional compilation for particular models|ConditionalCompilation]]
-* [[Building static libraries|StaticLibraries]]
+* Building for different OSes
+  * Windows systems
+  * Linux Systems
+  * macOS Systems for Intel CPU
+  * macOS Systems for Apple Silicon
+  * Android Systems
+  * Raspbian Stretch OS
+  * WebAssembly
+* Building in a Docker image
+* Installing
+* Building documentation
+* CMake options for custom compilation
+* Conditional compilation for particular models
+* Building static libraries
 
 ## Developer documentation
 
