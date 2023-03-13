@@ -381,7 +381,7 @@ Contribution guidelines can be found [here](https://github.com/openvinotoolkit/o
 
 1. Open OpenVINO [discussions tab](https://github.com/openvinotoolkit/openvino/discussions)
 2. Start [a new discussion](https://github.com/openvinotoolkit/openvino/discussions/new/choose) by pushing the green button (if you cannot see the button, it means you're not logged in)
-3. Select a category (for most cases, "general" should be the right category) and add the "gsoc" label
+3. Select a "GSoC 2023" category and add the "gsoc" label
 4. Ask your question (please be aware everything you post there is publicly available)
 
 Please get in touch with us early to discuss your application with the mentor.
