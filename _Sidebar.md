@@ -12,11 +12,11 @@
 * [[Developer documentation|https://github.com/openvinotoolkit/openvino/wiki#developer-documentation]]
     * Inference Engine architecture
     * [[CPU plugin|https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/intel_cpu/README.md]]
-    * GPU plugin
-    * HETERO plugin architecture
-    * Snippets
+    * [[GPU plugin|https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/intel_gpu/README.md]]
+    * [[HETERO plugin architecture|https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/hetero/README.md]]
+    * [[Snippets|https://github.com/openvinotoolkit/openvino/blob/master/src/common/snippets/README.md]]
     * Sample for IE C++/C/Python API
-    * Proxy plugin (Concept)
+    * [[Proxy plugin (Concept)|https://github.com/openvinotoolkit/openvino/wiki/Proxy-plugin-concept]]
 * [[Tests|https://github.com/openvinotoolkit/openvino/wiki#tests]]
     * [[How to measure test coverage?|InferenceEngineTestsCoverage]]
     * [[AddressSanitizer and LeakSanitizer|AddressSanitizer-and-LeakSanitizer]]
