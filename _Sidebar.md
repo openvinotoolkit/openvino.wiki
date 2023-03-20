@@ -11,7 +11,7 @@
     * [[Building static libraries|StaticLibraries]]
 * [[Developer documentation|https://github.com/openvinotoolkit/openvino/wiki#developer-documentation]]
     * Inference Engine architecture
-    * CPU plugin
+    * [[CPU plugin|https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/intel_cpu/README.md]]
     * GPU plugin
     * HETERO plugin architecture
     * Snippets
