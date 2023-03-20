@@ -16,7 +16,7 @@
     * [[HETERO plugin architecture|https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/hetero/README.md]]
     * [[Snippets|https://github.com/openvinotoolkit/openvino/blob/master/src/common/snippets/README.md]]
     * Sample for IE C++/C/Python API
-    * [[Proxy plugin (Concept)|https://github.com/openvinotoolkit/openvino/wiki/Proxy-plugin-concept]]
+    * [[Proxy plugin (Concept)|https://github.com/openvinotoolkit/openvino/wiki/Proxy-plugin-%28concept%29]]
 * [[Tests|https://github.com/openvinotoolkit/openvino/wiki#tests]]
     * [[How to measure test coverage?|InferenceEngineTestsCoverage]]
     * [[AddressSanitizer and LeakSanitizer|AddressSanitizer-and-LeakSanitizer]]
