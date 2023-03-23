@@ -2,6 +2,10 @@ Spend your summer doing something exciting and valuable for the open-source comm
 
 OpenVINO Toolkit has been [a mentoring organization](https://www.youtube.com/watch?v=XEYysqPhX3s) since 2022!
 
+## Announcements
+
+Please check [this discussion](https://github.com/openvinotoolkit/openvino/discussions/16512) regularly for the important announcements. 
+
 ## Prerequisite task
 
 We require one new notebook pull request sent to our OpenVINO notebooks repository from each potential GSoC contributor before accepting participation for GSoC. Also, we would like to see if you know how to code and your coding style. To fulfill this requirement, please:
