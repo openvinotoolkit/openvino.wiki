@@ -26,9 +26,10 @@ Your application should consist of the following parts:
 1. About you
     1. Your full name
     2. Your university/current enrollment
-    3. Short bio
-    4. Your experience in programming (especially C++ and Python)
-    5. Your experience in ML and DL
+    3. The timezone you live in
+    4. Short bio
+    5. Your experience in programming (especially C++ and Python)
+    6. Your experience in ML and DL
 2. About the project
     1. What is your choice?
     2. Why did you choose this specific idea?
