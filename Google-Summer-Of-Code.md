@@ -388,4 +388,4 @@ Contribution guidelines can be found [here](https://github.com/openvinotoolkit/o
 3. Select a "GSoC 2023" category and add the "gsoc" label
 4. Ask your question (please be aware everything you post there is publicly available)
 
-Please get in touch with us early to discuss your application with the mentor.
+Please get in touch with us early to discuss your application with the mentor. Mentors will do their best to reply to all contributors, but due to a large contributor interest this year, they may not be able to respond to all inquiries
