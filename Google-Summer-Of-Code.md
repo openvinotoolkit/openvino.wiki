@@ -324,7 +324,7 @@ Medium
 [ThanosM97](https://github.com/ThanosM97)
 
 **The result:**
-[Code](https://github.com/ThanosM97/gsoc2022-openvino) | [Article 1](https://medium.com/openvino-toolkit/train-a-dl-model-for-synthetic-data-generation-for-model-optimization-with-openvino-part-1-314252de7148) | [Article 2](https://medium.com/openvino-toolkit/train-a-dl-model-for-synthetic-data-generation-for-model-optimization-with-openvino-part-2-fe1e0fb68400)
+[Code](https://github.com/ThanosM97/gsoc2022-openvino) | [Article 1](https://medium.com/openvino-toolkit/train-a-dl-model-for-synthetic-data-generation-for-model-optimization-with-openvino-part-1-314252de7148) | [Article 2](https://medium.com/openvino-toolkit/train-a-dl-model-for-synthetic-data-generation-for-model-optimization-with-openvino-part-2-fe1e0fb68400) | [Technical report](https://arxiv.org/abs/2305.06052)
 
 ### 2. Object Detection demo application to run AI on ARM-based Android devices
 
