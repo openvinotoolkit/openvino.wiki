@@ -19,7 +19,7 @@
 * [Building in a Docker image](https://github.com/openvinotoolkit/docker_ci/tree/master/dockerfiles/ubuntu18/build_custom)
 * [Installing](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/installing.md)
 * [Building documentation](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/building_documentation.md)
-* [CMake options for custom compilation](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/cmake_options_for_custom_comiplation.md)
+* [CMake options for custom compilation](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/cmake_options_for_custom_compilation.md)
 * [Conditional compilation for particular models](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/conditional_compilation.md)
 * [Building static libraries](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/static_libaries.md)
 
