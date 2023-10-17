@@ -73,27 +73,7 @@ This project would benefit developers who want to use MediaPipe for their multim
 
 **Difficulty**: Medium to hard (depending on chosen scope)
 
-### 2. Showcase performance of PyTorch Image Models (timm) with OpenVINO
-
-**Short description:**
-DL model inference performance has been a hop trend in recent years aimed at bringing AI into real-world applications. And OpenVINO is a famous DL inference solution that delivers best-in-class performance on Intel Architectures. In this task, we will provide a Jupyter notebook/tutorial where we showcase inference performance on the set of popular DL models that come from the PyTorch Image Models project on GitHub (timm). The tutorial will provide details on installing OpenVINO, converting models to OpenVINO Intermediate Representation, and properly benchmarking under the various settings.
-
-**Expected outcomes:**
-Pull-request with the tutorial into PyTorch Image Models.
-
-**Skills required/preferred:**
-DL basics, understanding of ML model optimization 
-
-**Mentors:**
-Alexander Kozlov, Liubov Talamanova
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Easy
-
-### 3. Optimize operations to improve network inference performance
+### 2. Optimize operations to improve network inference performance
 
 **Short description:**
 ARM CPUs support has been added to OpenVINO via the dedicated ARM CPU plugin. The plugin supports hundreds of topologies. However, the performance of some topologies could be relatively low because of non-optimized operations usage. Implementation of ConvolutionBackpropData (colorization-siggraph, text-image-super-resolution-0001, unet-camvid-onnx-0001), MVN (gpt-2), and some others is based on scalar code instead of NEON optimized kernels.
@@ -114,53 +94,29 @@ Aleksandr Voron, Alexander Nesterov
 **Difficulty:**
 Easy (if 3rd party kernel is used) or hard (if the kernel is written from scratch) 
 
-### 4. Smart meeting notes
+### 3. OpenVINO inference engine WASM build
 
 **Short description:**
-Artificial intelligence has incredible power for solving a lot of tasks, from creating works of art to helping to diagnose diseases. In this task, the candidate will explore how deep learning models can be used to process audio and video to create the meeting note-taking application using OpenVINO.
+OpenVINO is expanding to the JavaScript platform to engage new developers familiar with JavaScript and Node.JS. This is a cutting-edge field with many exciting opportunities. We propose you participate in this activity and implement a project that utilizes OpenVINO JS to execute models in a JavaScript environment. This project will be an excellent opportunity to explore the latest advancements in the field while working with a mentor.
 
 **Expected outcomes:**
-The demo application for audio and video analysis. The demo capabilities can be but are not limited to: speech recognition and separation, speaker and actions recognition, text summarization, and translation. The result should cover contributions to Open Model Zoo demos and can be represented as a notebook as well.
+* The project uses a neural model to solve the task
+* JavaScript and TypeScript-friendly API for running inference in the JavaScript environment using OpenVINO JS 
+* Sample Projects and documentation
 
 **Skills required/preferred:**
-Python programming, additionally knowledge of popular frameworks for DL - PyTorch or/and TensorFlow, audio processing will be preferred
+C++, JS, WASM and Emscripten
 
 **Mentors:**
-Ekaterina Aidova, Andrei Kochin
+Nikolai Vishniakov, Radwan Ibrahim
 
 **Size of project:**
 350 hours
 
 **Difficulty:**
-Medium
+Medium to hard
 
-### 5. Add OpenVINO support to John Snow Labs Spark NLP
-
-**Short description:**
-Spark NLP is an open-source NLP library in production that offers state-of-the-art transformers at scale by extending Apache Spark natively. It supports Python, R as well as JVM ecosystems (Java, Scala, and Kotlin). It is available on [PyPI](https://pypi.org/project/spark-nlp), [Conda](https://anaconda.org/JohnSnowLabs/spark-nlp), and [Maven](https://mvnrepository.com/artifact/com.johnsnowlabs.nlp) and ships with many NLP features, pre-trained models and pipelines. Currently, CPU optimization is realized via Intel Optimized Tensorflow. The goal of this project is to add support for OpenVINO in Spark NLP, such that users can create and deploy optimized NLP models on Intel hardware through OpenVINO. The project will involve the following tasks:
-1. Explore OpenVINO for Java solution and use JNI to load and infer OpenVINO IR models in Java. Identify additional ops and configs or additional engineering work that is needed for this JNI implementation.
-2. Benchmarking on some representative pre-trained models.
-
-This project would benefit the Spark-NLP developers to take advantage of OpenVINO's optimization capabilities on Intel hardware. It would also benefit Intel and the OpenVINO community by expanding the reach of OpenVINO to a wider range of use cases and developers.
-
-**Expected outcomes:**
-1. Pull request to the Spark-NLP repo for OpenVINO integration
-2. Documentation and sample scripts to demonstrate how to use OpenVINO with Spark-NLP
-3. Summary on model/operator coverages for Spark-NLP OpenVINO integration (optional)
-
-**Skills required/preferred:**
-Java knowledge, basic knowledge of OpenVINO framework, basic knowledge of Spark. Experience with NLP deep learning models, such as BERT etc.
-
-**Mentors:**
-Junwen Wu, Ravi Panchumarthy
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium
-
-### 6. Enabling full OpenVINO support in Anomalib 
+### 4. Enabling full OpenVINO support in Anomalib 
 
 **Short description:**
 Anomalib currently supports fundamental OpenVINO features, including the export of trained models to OpenVINO Intermediate Representation (IR). This project would expand the OpenVINO export capabilities of Anomalib. In general, the milestones would have the following structure: 
@@ -185,7 +141,7 @@ Samet Akcay, Ashwin Vaidya
 **Difficulty:**
 Medium
 
-### 7. Add Video Anomaly Detection Inference to Gradio 
+### 5. Add Video Anomaly Detection Inference to Gradio 
 
 **Short description:**
 Currently, Anomalib has a Gradio inference interface. However only image inference is supported. This project would add video support to Anomalib's Gradio inference. The following is an overview of the project at a high level: 
@@ -209,7 +165,7 @@ Samet Akcay, Dick Ameln
 **Difficulty:**
 Medium/Hard (depending on choosing the optional step)
 
-### 8. Add time-series anomaly detection support to Anomalib
+### 6. Add time-series anomaly detection support to Anomalib
 
 **Short description:**
 Anomalib currently only contains visual anomaly detection algorithms that operate in the image- and video domain. However, the principles of anomaly detection can be applied to other domains, such as audio, as well. The goal of this project is to add support for anomaly detection in 1D (time-series) data, such as audio signals. The following components would need to be added/modified to achieve time-series anomaly detection support: 
@@ -228,70 +184,6 @@ Dick Ameln, Samet Akcay
 
 **Size of project:**
 175 hours
-
-**Difficulty:**
-Medium
-
-### 9. Add ensembling methods for tiling to Anomalib 
-
-**Short description:**
-Detecting small defects in high-resolution images can be a challenging task for anomaly detection models. Anomalib currently has a tiling mechanism in place to improve the detection capabilities for such datasets, which involves dividing the input images into a grid of tiles which are then processed separately by the model. A limitation of the tiling mechanism is that a single model is trained on all tile locations combined, leaving the approach ineffective for locally-aware models that require a fixed position and orientation of the objects in the images. For such models, an ensemble approach would be required. The idea is to train separate models for each of the tile locations and combine the predictions of the models in the post-processing stage. This project involves adding such an ensemble approach to tiling to the Anomalib library. 
-
-**Expected outcomes:**
-Data-to-prediction pipeline incorporating ensemble-based tiling 
-
-**Skills required/preferred:**
-ML basics, Python 
-
-**Mentors:**
-Dick Ameln, Samet Akcay
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Medium
-
-### 10. OpenVINO inference engine WASM build
-
-**Short description:**
-OpenVINO is expanding to the JavaScript platform to engage new developers familiar with JavaScript and Node.JS. This is a cutting-edge field with many exciting opportunities. We propose you participate in this activity and implement a project that utilizes OpenVINO JS to execute models in a JavaScript environment. This project will be an excellent opportunity to explore the latest advancements in the field while working with a mentor.
-
-**Expected outcomes:**
-* The project uses a neural model to solve the task
-* JavaScript and TypeScript-friendly API for running inference in the JavaScript environment using OpenVINO JS 
-* Sample Projects and documentation
-
-**Skills required/preferred:**
-C++, JS, WASM and Emscripten
-
-**Mentors:**
-Nikolai Vishniakov, Radwan Ibrahim
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium to hard
-
-### 11. Industrial meter reading with OpenVINO
-
-**Short description:**
-Automatic industrial meter reading could help utility providers (such as gas or electricity providers) and manufacturers monitor the real-time status data from industrial meters and enable further diagnosis of possible anomalies without periodic trips to each physical location to read a meter. We have provided code examples of automatic meter reading using the PaddlePaddle DL framework for [analog](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks/203-meter-reader) and [digital](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks/405-paddle-ocr-webcam) meters. To extend the automatic meter reading solutions, we’d like to see solutions using the DL framework on TensorFlow or PyTorch and supporting multi-task input with GUI. The solution pipeline could follow our code examples on the [OpenVINO Notebooks](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks) repository.
-
-**Expected outcomes:**
-In the first stage, we expect a demo repository including testing datasets, demo codes, and test results for metering reading with OpenVINO, using DL models from TensorFlow or PyTorch frameworks. The result should cover contributions to Open Model Zoo demos and can be represented as a notebook as well. We can follow the workflow and reuse the functions in [203-meter-reader](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks/203-meter-reader) and [405-paddle-ocr-webcam](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks/405-paddle-ocr-webcam), and combine the new work with these notebooks. 
-
-In the second stage, this demo can be refined to support multiple camera inputs with GUI, making it more like a real solution for the industry. In this case, the features of OpenVINO, like async API and performance hints, can help improve multi-task workload performance. With GUI, we can demonstrate a live demo with some web/IP cameras for a better user experience. Tools like Flask, HTML, or Java Script can help us quickly create an interactive user interface.
-
-**Skills required/preferred:**
-Python programming, knowledge of popular frameworks for DL - PyTorch or/and TensorFlow, Flask, HTML, Java Script
-
-**Mentors:**
-Ethan Yang, Zhuo Wu
-
-**Size of project:**
-350 hours
 
 **Difficulty:**
 Medium
@@ -320,6 +212,9 @@ Mansi Sharma
 **Difficulty:**
 Medium
 
+**Year:**
+2022
+
 **Implemented by:**
 [ThanosM97](https://github.com/ThanosM97)
 
@@ -345,6 +240,9 @@ Junwen Wu
 
 **Difficulty:**
 Medium
+
+**Year:**
+2022
 
 **Implemented by:**
 [IRONICBo](https://github.com/IRONICBo)
@@ -372,11 +270,168 @@ Raymond Lo
 **Difficulty:**
 Medium to hard
 
+**Year:**
+2022
+
 **Implemented by:**
 [spencergotowork](https://github.com/spencergotowork)
 
 **The result:**
 [Code](https://github.com/openvinotoolkit/openvino_notebooks/pull/606) | [Article](https://medium.com/openvino-toolkit/3d-jupyter-notebooks-and-webgl-integration-for-openvino-85653c0d6bb)
+
+### 4. Showcase performance of PyTorch Image Models (timm) with OpenVINO
+
+**Short description:**
+DL model inference performance has been a hop trend in recent years aimed at bringing AI into real-world applications. And OpenVINO is a famous DL inference solution that delivers best-in-class performance on Intel Architectures. In this task, we will provide a Jupyter notebook/tutorial where we showcase inference performance on the set of popular DL models that come from the PyTorch Image Models project on GitHub (timm). The tutorial will provide details on installing OpenVINO, converting models to OpenVINO Intermediate Representation, and properly benchmarking under the various settings.
+
+**Expected outcomes:**
+Pull-request with the tutorial into PyTorch Image Models.
+
+**Skills required/preferred:**
+DL basics, understanding of ML model optimization 
+
+**Mentors:**
+Alexander Kozlov, Liubov Talamanova
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Easy
+
+**Year:**
+2023
+
+**Implemented by:**
+[sawradip](https://github.com/sawradip)
+
+**The result:**
+[Code](https://github.com/huggingface/optimum-intel/pull/404) | [Article](https://medium.com/openvino-toolkit/1100-timm-models-integration-to-openvino-google-summer-of-code-2023-experience-c5bbd351c789)
+
+### 5. Add OpenVINO support to John Snow Labs Spark NLP
+
+**Short description:**
+Spark NLP is an open-source NLP library in production that offers state-of-the-art transformers at scale by extending Apache Spark natively. It supports Python, R as well as JVM ecosystems (Java, Scala, and Kotlin). It is available on [PyPI](https://pypi.org/project/spark-nlp), [Conda](https://anaconda.org/JohnSnowLabs/spark-nlp), and [Maven](https://mvnrepository.com/artifact/com.johnsnowlabs.nlp) and ships with many NLP features, pre-trained models and pipelines. Currently, CPU optimization is realized via Intel Optimized Tensorflow. The goal of this project is to add support for OpenVINO in Spark NLP, such that users can create and deploy optimized NLP models on Intel hardware through OpenVINO. The project will involve the following tasks:
+1. Explore OpenVINO for Java solution and use JNI to load and infer OpenVINO IR models in Java. Identify additional ops and configs or additional engineering work that is needed for this JNI implementation.
+2. Benchmarking on some representative pre-trained models.
+
+This project would benefit the Spark-NLP developers to take advantage of OpenVINO's optimization capabilities on Intel hardware. It would also benefit Intel and the OpenVINO community by expanding the reach of OpenVINO to a wider range of use cases and developers.
+
+**Expected outcomes:**
+1. Pull request to the Spark-NLP repo for OpenVINO integration
+2. Documentation and sample scripts to demonstrate how to use OpenVINO with Spark-NLP
+3. Summary on model/operator coverages for Spark-NLP OpenVINO integration (optional)
+
+**Skills required/preferred:**
+Java knowledge, basic knowledge of OpenVINO framework, basic knowledge of Spark. Experience with NLP deep learning models, such as BERT etc.
+
+**Mentors:**
+Junwen Wu, Ravi Panchumarthy
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2023
+
+**Implemented by:**
+[rajatkrishna](https://github.com/rajatkrishna)
+
+**The result:**
+[Code](https://github.com/rajatkrishna/google-summer-of-code/tree/main) | [Article](https://medium.com/openvino-toolkit/deep-learning-inference-in-java-with-openvino-runtime-2ed8fe0b4897)
+
+### 6. Industrial meter reading with OpenVINO
+
+**Short description:**
+Automatic industrial meter reading could help utility providers (such as gas or electricity providers) and manufacturers monitor the real-time status data from industrial meters and enable further diagnosis of possible anomalies without periodic trips to each physical location to read a meter. We have provided code examples of automatic meter reading using the PaddlePaddle DL framework for [analog](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks/203-meter-reader) and [digital](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks/405-paddle-ocr-webcam) meters. To extend the automatic meter reading solutions, we’d like to see solutions using the DL framework on TensorFlow or PyTorch and supporting multi-task input with GUI. The solution pipeline could follow our code examples on the [OpenVINO Notebooks](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks) repository.
+
+**Expected outcomes:**
+In the first stage, we expect a demo repository including testing datasets, demo codes, and test results for metering reading with OpenVINO, using DL models from TensorFlow or PyTorch frameworks. The result should cover contributions to Open Model Zoo demos and can be represented as a notebook as well. We can follow the workflow and reuse the functions in [203-meter-reader](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks/203-meter-reader) and [405-paddle-ocr-webcam](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks/405-paddle-ocr-webcam), and combine the new work with these notebooks. 
+
+In the second stage, this demo can be refined to support multiple camera inputs with GUI, making it more like a real solution for the industry. In this case, the features of OpenVINO, like async API and performance hints, can help improve multi-task workload performance. With GUI, we can demonstrate a live demo with some web/IP cameras for a better user experience. Tools like Flask, HTML, or Java Script can help us quickly create an interactive user interface.
+
+**Skills required/preferred:**
+Python programming, knowledge of popular frameworks for DL - PyTorch or/and TensorFlow, Flask, HTML, Java Script
+
+**Mentors:**
+Ethan Yang, Zhuo Wu
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2023
+
+**Implemented by:**
+[ashish-2005](https://github.com/ashish-2005)
+
+**The result:**
+[Report](https://gist.github.com/ashish-2005/36d27cf400ecd3468a5b6eb8434e59e5) | [Code](https://github.com/ashish-2005/GSoC23-OpenVINO) | [Article](https://medium.com/openvino-toolkit/reading-industrial-meters-with-openvino-3af48000b2df)
+
+### 7. Add ensembling methods for tiling to Anomalib 
+
+**Short description:**
+Detecting small defects in high-resolution images can be a challenging task for anomaly detection models. Anomalib currently has a tiling mechanism in place to improve the detection capabilities for such datasets, which involves dividing the input images into a grid of tiles which are then processed separately by the model. A limitation of the tiling mechanism is that a single model is trained on all tile locations combined, leaving the approach ineffective for locally-aware models that require a fixed position and orientation of the objects in the images. For such models, an ensemble approach would be required. The idea is to train separate models for each of the tile locations and combine the predictions of the models in the post-processing stage. This project involves adding such an ensemble approach to tiling to the Anomalib library. 
+
+**Expected outcomes:**
+Data-to-prediction pipeline incorporating ensemble-based tiling 
+
+**Skills required/preferred:**
+ML basics, Python 
+
+**Mentors:**
+Dick Ameln, Samet Akcay
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2023
+
+**Implemented by:**
+[blaz-r](https://gist.github.com/blaz-r)
+
+**The result:**
+[Report](https://gist.github.com/blaz-r/cfaa95ff33708635fefade1d12b7a8a7) | [Code](https://github.com/openvinotoolkit/anomalib/pull/1226)
+
+### 8. Anomaly Segmentation Metrics for anomalib 
+
+**Short description:**
+This project proposes novel evaluation metrics for anomaly segmentation in computer vision, taking into account pixel-level and spatial information. The aim is to provide a more comprehensive evaluation of anomaly segmentation algorithms, aiding researchers and practitioners in selecting and fine-tuning models. The first proposed metric is the False Positive Blob Relative Volume (FP-BRV), which accounts for the visual nuisance of false positive pixels, complementing the Per-Region Overlap (PRO). The proposed metric will be evaluated on popular anomaly segmentation public datasets and visually validated. Milestones: prototype implementation, testing and validation on public datasets, production implementation, optimization/unit testing/documentation, and research paper writing. See "Section 5 Detailed project proposal" in the PDF for details and a timeline.
+
+**Expected outcomes:**
+A new metric for segmentation prediction 
+
+**Skills required/preferred:**
+ML basics, Python 
+
+**Mentors:**
+Samet Akcay, Dick Ameln
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2023
+
+**Implemented by:**
+[jpcbertoldo](https://gist.github.com/jpcbertoldo)
+
+**The result:**
+[Report](https://gist.github.com/jpcbertoldo/12553b7eaa97cfbf3e55bfd7d1cafe88) | [Demo](https://gist.github.com/jpcbertoldo/91c9d5bd83ac9cf6cb42ad872ca40306)
+
 
 ## Contribution guidelines
 
