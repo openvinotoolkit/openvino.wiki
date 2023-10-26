@@ -1,3 +1,11 @@
+***
+
+**!Google Summer of Code 2023 is over!**
+
+If you want to join the OpenVINO project development right now and increase your chances of being selected for the next edition of Google Summer of Code, please visit our [easy-to-start issues board](https://github.com/orgs/openvinotoolkit/projects/3) and start contributing.
+
+***
+
 Spend your summer doing something exciting and valuable for the open-source community, and join Google Summer of Code. Read more about how the program works on [this page](https://summerofcode.withgoogle.com/).
 
 OpenVINO Toolkit has been [a mentoring organization](https://www.youtube.com/watch?v=XEYysqPhX3s) since 2022!
