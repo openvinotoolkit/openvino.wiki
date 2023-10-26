@@ -2,7 +2,7 @@
 
 **!Google Summer of Code 2023 is over!**
 
-If you want to join the OpenVINO project development right now and increase your chances of being selected for the next edition of Google Summer of Code, please visit our [easy-to-start issues board](https://github.com/orgs/openvinotoolkit/projects/3) and start contributing.
+But if you want to join the OpenVINO project development right now and increase your chances of being selected for the next edition of Google Summer of Code, please visit our [easy-to-start issues board](https://github.com/orgs/openvinotoolkit/projects/3) and start contributing.
 
 ***
 
