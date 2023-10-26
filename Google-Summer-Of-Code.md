@@ -47,9 +47,10 @@ Your application should consist of the following parts:
 3. Answer the questions:
     1. How do you know OpenVINO?
     2. What do you know about OpenVINO? 
-    3. How could you apply it to your professional development?
-    4. Describe any other career development plan you have for the summer in addition to GSoC.
-    5. Why should we pick you?
+    3. Have you already contributed to the OpenVINO project? (please include links)
+    4. How could you apply it to your professional development?
+    5. Describe any other career development plan you have for the summer in addition to GSoC.
+    6. Why should we pick you?
 4. Tasks
     1. Screenshot of **running** object detection ([401-object-detection-webcam notebook](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/notebooks/401-object-detection-webcam/401-object-detection.ipynb)) – please take a screenshot for the last code cell
     2. Link to your pull request (for the prerequisite task – the top part of this document), even if it is already merged or closed
