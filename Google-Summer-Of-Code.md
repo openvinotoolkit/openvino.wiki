@@ -410,7 +410,7 @@ Medium
 [blaz-r](https://gist.github.com/blaz-r)
 
 **The result:**
-[Report](https://gist.github.com/blaz-r/cfaa95ff33708635fefade1d12b7a8a7) | [Code](https://github.com/openvinotoolkit/anomalib/pull/1226)
+[Report](https://gist.github.com/blaz-r/cfaa95ff33708635fefade1d12b7a8a7) | [Code](https://github.com/openvinotoolkit/anomalib/pull/1226) | [Article](https://medium.com/openvino-toolkit/how-do-we-efficiently-handle-anomaly-detection-in-large-images-29bd44c945fe)
 
 ### 8. Anomaly Segmentation Metrics for anomalib 
 
