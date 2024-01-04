@@ -350,7 +350,7 @@ Medium
 [rajatkrishna](https://github.com/rajatkrishna)
 
 **The result:**
-[Code](https://github.com/rajatkrishna/google-summer-of-code/tree/main) | [Article](https://medium.com/openvino-toolkit/deep-learning-inference-in-java-with-openvino-runtime-2ed8fe0b4897)
+[Code](https://github.com/rajatkrishna/google-summer-of-code/tree/main) | [Article 1](https://medium.com/openvino-toolkit/deep-learning-inference-in-java-with-openvino-runtime-2ed8fe0b4897) | [Article 2](https://medium.com/openvino-toolkit/the-need-for-speed-accelerating-nlp-inferencing-in-spark-nlp-with-openvino-runtime-327638fcec80) | [Article 3](https://medium.com/openvino-toolkit/supercharged-embeddings-unlocking-faster-bert-inference-at-scale-with-spark-nlp-and-openvino-6f67e7c7d67d)
 
 ### 6. Industrial meter reading with OpenVINO
 
@@ -450,7 +450,7 @@ Contribution guidelines can be found [here](https://github.com/openvinotoolkit/o
 
 1. Open OpenVINO [discussions tab](https://github.com/openvinotoolkit/openvino/discussions)
 2. Start [a new discussion](https://github.com/openvinotoolkit/openvino/discussions/new/choose) by pushing the green button (if you cannot see the button, it means you're not logged in)
-3. Select a "GSoC 2023" category and add the "gsoc" label
+3. Select a "Google Summer of Code" category and add the "gsoc" label
 4. Ask your question (please be aware everything you post there is publicly available)
 
 Please get in touch with us early to discuss your application with the mentor. Mentors will do their best to reply to all contributors, but due to a large contributor interest this year, they may not be able to respond to all inquiries
