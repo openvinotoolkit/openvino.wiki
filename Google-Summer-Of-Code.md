@@ -12,7 +12,7 @@ OpenVINO Toolkit has been [a mentoring organization](https://www.youtube.com/wat
 
 ## Announcements
 
-Please subscribe [this discussion](https://github.com/openvinotoolkit/openvino/discussions/16512) and check it regularly for important announcements. 
+Please subscribe [this discussion](https://github.com/openvinotoolkit/openvino/discussions/21963) and check it regularly for important announcements. 
 
 ## Prerequisite task
 
@@ -26,7 +26,7 @@ We require one new notebook pull request sent to our OpenVINO notebooks reposito
 
 Please note the above task is mandatory. However, we reserve the right to review and merge only the selected PRs. Not merging or closing your PR doesn't change your chances of being accepted for GSoC. Due to the expected large number of requests, the review process can be delayed by several weeks, so please be patient.
 
-If you're unfamiliar with git and GitHub, check out this [blog](https://medium.com/openvino-toolkit/how-to-contribute-to-an-ai-open-source-project-c741f48e009e). The blog is about contributing to OpenVINO itself, but the workflow is same.
+If you're unfamiliar with git and GitHub, check out this [blog](https://medium.com/openvino-toolkit/how-to-contribute-to-an-ai-open-source-project-c741f48e009e). The blog is about contributing to OpenVINO core project, but the workflow is same for all projects.
 
 ## Application Template
 
@@ -125,32 +125,7 @@ Nikolai Vishniakov, Radwan Ibrahim
 **Difficulty:**
 Medium to hard
 
-### 4. Enabling full OpenVINO support in Anomalib 
-
-**Short description:**
-Anomalib currently supports fundamental OpenVINO features, including the export of trained models to OpenVINO Intermediate Representation (IR). This project would expand the OpenVINO export capabilities of Anomalib. In general, the milestones would have the following structure: 
-* Create an export module with multiple CLI arguments that configure the type of optimization. (e.g., POT, MO, and NNCF, as well as advanced settings for each)  
-* Enable sync and async inference modes for OpenVINO in anomalib. 
-* Integrate OpenVINO's new Python API with Anomalib's OpenVINO interface, which currently utilizes the inference engine, to be deprecated in future releases. 
-
-Note that a portion of the workload may overlap with another project, as both require implementing the async inference capabilities of OpenVINO. This would be a great opportunity to learn how to collaborate with other developers and resolve git merge conflicts, which are common in everyday software development.
-
-**Expected outcomes:**
-An export module in anomalib that converts anomalib models into OpenVINO via POT, MO, or NNCF, OpenVINO async inference interface using OpenVINO’s new Python API.
-
-**Skills required/preferred:**
-Python, OpenVINO (intermediate)
-
-**Mentors:**
-Samet Akcay, Ashwin Vaidya
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium
-
-### 5. Add Video Anomaly Detection Inference to Gradio 
+### 4. Add Video Anomaly Detection Inference to Gradio 
 
 **Short description:**
 Currently, Anomalib has a Gradio inference interface. However only image inference is supported. This project would add video support to Anomalib's Gradio inference. The following is an overview of the project at a high level: 
@@ -174,7 +149,7 @@ Samet Akcay, Dick Ameln
 **Difficulty:**
 Medium/Hard (depending on choosing the optional step)
 
-### 6. Add time-series anomaly detection support to Anomalib
+### 5. Add time-series anomaly detection support to Anomalib
 
 **Short description:**
 Anomalib currently only contains visual anomaly detection algorithms that operate in the image- and video domain. However, the principles of anomaly detection can be applied to other domains, such as audio, as well. The goal of this project is to add support for anomaly detection in 1D (time-series) data, such as audio signals. The following components would need to be added/modified to achieve time-series anomaly detection support: 
