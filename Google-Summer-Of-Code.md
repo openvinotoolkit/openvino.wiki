@@ -1,11 +1,3 @@
-***
-
-**!Google Summer of Code 2023 is over!**
-
-Join the OpenVINO project development right now and increase your chances of being selected for the next edition of Google Summer of Code. Please visit our [easy-to-start issues board](https://github.com/orgs/openvinotoolkit/projects/3) to start contributing.
-
-***
-
 Spend your summer doing something exciting and valuable for the open-source community, and join Google Summer of Code. Read more about how the program works on [this page](https://summerofcode.withgoogle.com/).
 
 OpenVINO Toolkit has been [a mentoring organization](https://www.youtube.com/watch?v=XEYysqPhX3s) since 2022!
@@ -16,15 +8,17 @@ Please subscribe [this discussion](https://github.com/openvinotoolkit/openvino/d
 
 ## Prerequisite task
 
-We require one new notebook pull request sent to our OpenVINO notebooks repository from each potential GSoC contributor before accepting participation for GSoC. Also, we would like to see if you know how to code and your coding style. To fulfill this requirement, please:
+We require one pull request sent to our OpenVINO repository from each potential GSoC contributor before accepting participation for GSoC. We would like to see if you know how to code, use git and GitHub, and your coding style. To fulfill this requirement, please:
 
-1. Fork [OpenVINO Notebooks](https://github.com/openvinotoolkit/openvino_notebooks) repository.
-2. Implement a new notebook for one of the models listed [here](https://github.com/openvinotoolkit/openvino_notebooks/issues/832). All checked models are already reserved. Select a free model and remember to assign it to you by adding a comment with the model name. Please don't implement notebooks for already reserved or implemented models (you can find them [here](https://github.com/openvinotoolkit/openvino_notebooks#model-demos)).
-3. Your notebook should have a full guideline on how to convert, run and possibly optimize the model using OpenVINO (similar to, e.g., [226 YOLOv7 notebook](https://github.com/openvinotoolkit/openvino_notebooks/tree/main/notebooks/226-yolov7-optimization)).
-4. The notebook should be consistent with others and fit [the requirements](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/CONTRIBUTING.md) for the contribution.
-5. Create a pull request with the title starting with "[GSoC]". The "gsoc" label will be added to your PR.
+1. Visit the [Good First Issues board](https://github.com/orgs/openvinotoolkit/projects/3).
+2. Select one of the unassigned tickets ("Contributors Needed" column) and ask for the assignment.
+3. Discuss the solution with the OpenVINO developers.
+4. Implement it according to the [contribution guide](https://github.com/openvinotoolkit/openvino/blob/master/CONTRIBUTING.md).
+5. If you encounter any issues talk to our developers on [Discord](https://discord.gg/wPuqAujS).
+5. Create a new pull request with your work.
+6. Wait for the review and eventual merge.
 
-Please note the above task is mandatory. However, we reserve the right to review and merge only the selected PRs. Not merging or closing your PR doesn't change your chances of being accepted for GSoC. Due to the expected large number of requests, the review process can be delayed by several weeks, so please be patient.
+Please note the above task is mandatory. However, we reserve the right to review and merge only the selected PRs. Not merging or closing your PR doesn't change your chances of being accepted for GSoC. Due to the expected large number of requests, the review process can be delayed, so please be patient.
 
 If you're unfamiliar with git and GitHub, check out this [blog](https://medium.com/openvino-toolkit/how-to-contribute-to-an-ai-open-source-project-c741f48e009e). The blog is about contributing to OpenVINO core project, but the workflow is same for all projects.
 
