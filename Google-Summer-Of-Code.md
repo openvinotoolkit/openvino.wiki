@@ -53,29 +53,6 @@ Proposal examples can be found [here](https://google.github.io/gsocguides/studen
 
 ## Project ideas for 2023
 
-### 1. Add OpenVINO support to Google Mediapipe
-
-**Short description**: 
-MediaPipe is a powerful cross-platform framework for building multimodal applied ML pipelines. However, it currently does not support OpenVINO, a toolkit developed by Intel that optimizes deep learning models for Intel hardware.
-
-The goal of this project is to add support for OpenVINO in MediaPipe, allowing developers to easily create and deploy optimized deep learning models for a wide range of multimodal applications on Intel hardware. The project will involve the following tasks:
-
-1. Add support for MediaPipe-based pipelines with OpenVINO processing by creating a new set of MediaPipe calculators. This will involve creating new calculators that take advantage of OpenVINO's high-level [C++ Model API](https://github.com/openvinotoolkit/open_model_zoo/tree/master/demos/common/cpp/models/include/models).
-2. Developing an OpenVINO-optimized version of a few of MediaPipe's pre-existing machine learning models: at a minimum, this will include Object Detection and Pose Estimation.
-3. Testing and evaluating the performance of the OpenVINO-optimized models and pipelines: This will involve benchmarking the performance of the optimized models and pipelines against the unoptimized versions and evaluating the improvements obtained through the use of OpenVINO.
-4. Documenting the process and providing tutorials on how to use the new OpenVINO support in MediaPipe.
-5. (optional) Developing a tool to generate MediaPipe pipelines automatically from pipelines that are exported from other multimodal media processing tools such as DeepStream and DLStreamer.
-
-This project would benefit developers who want to use MediaPipe for their multimodal projects and want to take advantage of OpenVINO's optimization capabilities on Intel hardware. It would also benefit Intel and the OpenVINO community by expanding the reach of OpenVINO to a wider range of use cases and developers.
-
-**Skills required/preferred**: C++ knowledge, basic knowledge of OpenVINO framework. Experience with Google MediaPipe is a plus.
-
-**Mentors**: Nico Galoppo, Radwan Ibrahim
-
-**Size of protect**: 350 hours
-
-**Difficulty**: Medium to hard (depending on chosen scope)
-
 ### 3. OpenVINO inference engine WASM build
 
 **Short description:**
