@@ -76,27 +76,6 @@ This project would benefit developers who want to use MediaPipe for their multim
 
 **Difficulty**: Medium to hard (depending on chosen scope)
 
-### 2. Optimize operations to improve network inference performance
-
-**Short description:**
-ARM CPUs support has been added to OpenVINO via the dedicated ARM CPU plugin. The plugin supports hundreds of topologies. However, the performance of some topologies could be relatively low because of non-optimized operations usage. Implementation of ConvolutionBackpropData (colorization-siggraph, text-image-super-resolution-0001, unet-camvid-onnx-0001), MVN (gpt-2), and some others is based on scalar code instead of NEON optimized kernels.
-We suggest reviewing [the list of non-optimized operations](https://github.com/openvinotoolkit/openvino_contrib/wiki/ARM-plugin-operation-set-specification) and optimizing one of them by NEON kernel integration. The kernel could be taken from another open-source project (if its license allows doing that) or be written from scratch. The result should be demonstrated via selected network speedup.
-
-**Expected outcomes:**
-NEON kernel integrated into ARM CPU plugin
-
-**Skills required/preferred:**
-NEON optimization 
-
-**Mentors:**
-Aleksandr Voron, Alexander Nesterov 
-
-**Size of project:**
-175 hours (if 3rd party kernel is used) or 350 hours (if the kernel is written from scratch)
-
-**Difficulty:**
-Easy (if 3rd party kernel is used) or hard (if the kernel is written from scratch) 
-
 ### 3. OpenVINO inference engine WASM build
 
 **Short description:**
