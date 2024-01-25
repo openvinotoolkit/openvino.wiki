@@ -51,76 +51,34 @@ Your application should consist of the following parts:
 
 Proposal examples can be found [here](https://google.github.io/gsocguides/student/proposal-example-1) and [here](https://google.github.io/gsocguides/student/proposal-example-2). Please get in touch with us early to discuss your application with the mentor.
 
-## Project ideas for 2023
+## Project ideas for 2024
 
-### 3. OpenVINO inference engine WASM build
+### 1. OpenVINO Extension for Automatic1111 Stable Diffusion WebUI
 
 **Short description:**
-OpenVINO is expanding to the JavaScript platform to engage new developers familiar with JavaScript and Node.JS. This is a cutting-edge field with many exciting opportunities. We propose you participate in this activity and implement a project that utilizes OpenVINO JS to execute models in a JavaScript environment. This project will be an excellent opportunity to explore the latest advancements in the field while working with a mentor.
+[Automatic1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) is a powerful web user interface based on Gradio library specifically designed for Stable Diffusion. It’s most popular open-source Stable Diffusion WebUI on GitHub with 119K+ stars, which supports a lot of features like text-to-image, image-to-image, inpainting, Lora models, custom models from model hubs like civitai.com and huggingface etc. [OpenVINO support for Automatic1111](https://github.com/openvinotoolkit/stable-diffusion-webui) enables Stable Diffusion run on Intel CPUs and GPUs, this solution is currently supported using a custom script. Implementing OpenVINO through the Automatic1111 extension will provide an easier way to use OpenVINO. This project will also aim to provide support for more AUTOMATIC111 features with OpenVINO.
+Task Description:
+- Develop a built-in extension for Automatic1111 SD WebUI based on the existing OpenVINO custom script leveraging Diffusers library.
+- Support some of the new features like Hires upscalers, new samplers, tiling, face restoration etc. Develop test scripts to evaluate these features.
+- Evaluate with different Stable Diffusion variants (V1.5, V2.1, XL, LCM etc.) on Intel CPUs and GPUs.
+- Optional: Evaluate compatibility with other extensions like ControlNet.
 
 **Expected outcomes:**
-* The project uses a neural model to solve the task
-* JavaScript and TypeScript-friendly API for running inference in the JavaScript environment using OpenVINO JS 
-* Sample Projects and documentation
+- Raise a PR with all the contributions to the OpenVINO fork and eventually to the mainstream Automatic1111 repo.
+- Documentation with clear description of features in the extension and demo videos.
+- Medium/OpenVINO blogs.
 
 **Skills required/preferred:**
-C++, JS, WASM and Emscripten
+Python, good understanding of Stable diffusion architectures, experience with Hugging Face and Diffusers libraries, experience with PyTorch (OpenVINO is a plus), Git.
 
 **Mentors:**
-Nikolai Vishniakov, Radwan Ibrahim
+Anna Likholat, Mustafa Cavus
 
 **Size of project:**
 350 hours
 
 **Difficulty:**
 Medium to hard
-
-### 4. Add Video Anomaly Detection Inference to Gradio 
-
-**Short description:**
-Currently, Anomalib has a Gradio inference interface. However only image inference is supported. This project would add video support to Anomalib's Gradio inference. The following is an overview of the project at a high level: 
-* Enable OpenVINO's asynchronous inference mode in anomalib to accelerate video prediction inference. 
-* Modify Anomalib's Gradio inference interface to support OpenVINO's async inference mode for video prediction. 
-* [OPTIONAL] Add a new algorithm for detecting video anomalies to Anomalib. 
-Note that a portion of the workload may overlap with another project, as both require implementing the async inference capabilities of OpenVINO. This would be a great opportunity to learn how to collaborate with other developers and resolve git merge conflicts, which are common in everyday software development. 
-
-**Expected outcomes:**
-A new Gradio inference UI that accepts both image and video inputs and performs async OpenVINO inference based on a video anomaly detection model that is optionally added by the applicant.
-
-**Skills required/preferred:**
-DL (Elementary), Python Refactoring (Intermediate), Gradio (Elementary), PyTorch Lightning (Elementary)
-
-**Mentors:**
-Samet Akcay, Dick Ameln
-
-**Size of project:**
-175 or 350 hours (depending on working on the optional step)
-
-**Difficulty:**
-Medium/Hard (depending on choosing the optional step)
-
-### 5. Add time-series anomaly detection support to Anomalib
-
-**Short description:**
-Anomalib currently only contains visual anomaly detection algorithms that operate in the image- and video domain. However, the principles of anomaly detection can be applied to other domains, such as audio, as well. The goal of this project is to add support for anomaly detection in 1D (time-series) data, such as audio signals. The following components would need to be added/modified to achieve time-series anomaly detection support: 
-* Pytorch-Lightning compatible dataset adapters for reading 1D-data 
-* At least 1 fully functional time-series anomaly detection model 
-* Metrics and visualization utilities for qualitative and quantitative evaluation of the model’s performance. 
-
-**Expected outcomes:**
-Time-series data adapters, 1D anomaly detection model, metrics and visualization utilities 
-
-**Skills required/preferred:**
-Basic ML knowledge, Signal processing basics, Python 
-
-**Mentors:**
-Dick Ameln, Samet Akcay
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Medium
 
 ## Projects already implemented
 
