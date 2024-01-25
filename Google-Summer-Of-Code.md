@@ -80,6 +80,50 @@ Anna Likholat, Mustafa Cavus
 **Difficulty:**
 Medium to hard
 
+### 2. Inference of Neural model in Node.js environment using OpenVINO
+
+**Short description:**
+There is a new OpenVINO NPM package. You can work with a neural model directly from your Node.js application now. We propose to rework existing samples that use Python API to Node.js API, or even implement new examples using OpenVINO JS API.
+
+**Expected outcomes:**
+- Several reworked samples from documentation
+- Project uses a neural model to solve the task
+- Project uses OpenVINO in Node.js environment
+
+**Skills required/preferred:**
+JavaScript, Node.js, Python
+
+**Mentors:**
+Nikolai Vishniakov, Alicja Miłoszewska
+
+**Size of project:**
+90 hours
+
+**Difficulty:**
+Easy to medium
+
+### 3. Desktop Chat-Bot application
+
+**Short description:**
+Neural Language Model can work locally without the internet. You will write your own Chatbot desktop cross-platform application using OpenVINO and Electron (or analogs). The Chatbot may be general or crafted to your needs (subject to the NLP model).
+
+**Expected outcomes:**
+- Desktop Chat-Bot application works without the internet
+- Project uses an NLP model
+- Project uses OpenVINO in Electron environment
+
+**Skills required/preferred:**
+JavaScript, Electron
+
+**Mentors:**
+Nikolai Vishniakov, Alicja Miłoszewska
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below as your application.**
