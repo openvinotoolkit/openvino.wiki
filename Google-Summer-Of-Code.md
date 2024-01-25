@@ -46,8 +46,7 @@ Your application should consist of the following parts:
     5. Describe any other career development plan you have for the summer in addition to GSoC.
     6. Why should we pick you?
 4. Tasks
-    1. Screenshot of **running** object detection ([401-object-detection-webcam notebook](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/notebooks/401-object-detection-webcam/401-object-detection.ipynb)) – please take a screenshot for the last code cell
-    2. Link to your pull request (for the prerequisite task – the top part of this document), even if it is already merged or closed
+    1. Link to your pull request (for the prerequisite task – the top part of this document), even if it is already merged or closed
 
 Proposal examples can be found [here](https://google.github.io/gsocguides/student/proposal-example-1) and [here](https://google.github.io/gsocguides/student/proposal-example-2). Please get in touch with us early to discuss your application with the mentor.
 
@@ -126,7 +125,7 @@ Medium
 
 ## Projects already implemented
 
-The projects below have already been implemented and are here just for reference. **Don't select any project below as your application.**
+The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
 
 ### 1. Train a DL model for synthetic data generation for model optimization
 
