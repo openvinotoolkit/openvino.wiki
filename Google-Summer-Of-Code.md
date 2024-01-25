@@ -38,7 +38,7 @@ Your application should consist of the following parts:
     3. How much time do you plan to invest in the project? 
     4. Provide an abstract of the solution
     5. Provide a detailed timeline of how you want to implement the project (include the main points you want to cover and dates)
-3. Answer the questions:
+3. General questions
     1. How do you know OpenVINO?
     2. What do you know about OpenVINO? 
     3. Have you already contributed to the OpenVINO project? (please include links)
