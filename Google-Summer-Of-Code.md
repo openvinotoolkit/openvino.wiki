@@ -123,6 +123,27 @@ Nikolai Vishniakov, Alicja Miłoszewska
 **Difficulty:**
 Medium
 
+### 4. Add Image-to-Image and Image-to-Text generation with GUI support for OpenVINO GenAI
+
+**Short description:**
+Currently, [openvino.genai](https://github.com/openvinotoolkit/openvino.genai) has C++ image generation pipeline with Stable Diffusion and LCM, but only Text-to-Image is supported. This project would add Image-to-Image generation and Image-to-Text generation support with C++ cross platform GUI.
+
+**Expected outcomes:**
+- Enable Image-to-Image Generation with ControlNet Conditioning(Canny edge or OpenPose), based on the python [OpenVINO notebook](https://github.com/openvinotoolkit/openvino_notebooks/tree/b139f75ef4824064fced7c7784a447f0751c774b/notebooks/235-controlnet-stable-diffusion) and [C++ Text-to-Image pipeline](https://github.com/openvinotoolkit/openvino.genai/tree/master/image_generation). 
+- Enable Image-to-Text generation pipeline, based on the Python [CLIP image classification OpenVINO notebook](https://github.com/openvinotoolkit/openvino_notebooks/tree/b139f75ef4824064fced7c7784a447f0751c774b/notebooks/228-clip-zero-shot-image-classification).
+
+**Skills required/preferred:**
+C++ programming, knowledge of PyTorch and Qt Creator
+
+**Mentors:**
+Su Yang, Fiona Zhao
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
