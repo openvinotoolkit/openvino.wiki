@@ -150,7 +150,8 @@ Medium
 OpenVINO has supported WASM build, but there are hundreds of thousands of CPU plugin functional test cases that cannot run based on WASM build due to there are many native issues that need to be resolved, such as multi-threads, local file access, dynamic libraries, memory sharing. We propose talents to participate in this activity to enable more WASM tests of the OpenVINO CPU plugin.
 
 **Expected outcomes:**
-Enable more than 80% CPU plugin functional tests based on WASM
+- Learn to build and apply OpenVINO WASM libraries with a C/C++ project 
+- Enable more than 80% CPU plugin C++ functional tests based on WASM
 
 **Skills required/preferred:**
 C++, JS, WASM and Emscripten
@@ -167,10 +168,11 @@ Medium to hard
 ### 6. OpenVINO Conditional Compilation improvement
 
 **Short description:**
-OpenVINO adopts conditional compilation to optimize package binaries size, which has achieved considerable binarie size reduction. But conditional compilation has a limitation - it is device dependent, that to say the conditional compilation packages generated in one CPU platform cannot always run on another different CPU platform. We encourage talents to research a solution to support device agnostic condition compilation(permit slight binaries size increase), which can support the conditional compilation packages generated in one CPU platform and can run on other all intel CPU platforms.
+OpenVINO adopts conditional compilation to optimize package binaries size, which has achieved considerable binaries size reduction. But conditional compilation has a limitation - it is device dependent, that to say the conditional compilation packages generated in one CPU platform cannot always run on another different CPU platform. We encourage talents to  research a solution to support device agnostic condition compilation(permit slightly binaries size increasing), which can support the conditional compilation packages generated in one CPU platform can run on other all intel CPU platform.
 
 **Expected outcomes:**
-Enable device agnostic conditional compilation with binaries size increasing < 5%
+- Learn conditional compilation and provide more improvement as possible
+- Enable device agnostic conditional compilation with binaries size increasing < 5%
 
 **Skills required/preferred:**
 C++
