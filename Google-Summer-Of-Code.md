@@ -197,7 +197,7 @@ OpenVINO adapters' goal is to provide a lightweight layer of Python code that en
 - Creating the first adapter for PyTorch
 
 **Skills required/preferred:**
-Python, PyTorch knowledege
+Python, PyTorch knowledge
 
 **Mentors:**
 Jan Iwaszkiewicz, Anastasia Kuporosova
