@@ -178,7 +178,7 @@ OpenVINO adopts conditional compilation to optimize package binaries size, which
 C++
 
 **Mentors:**
-River Li
+River Li, Xuejun Zhai
 
 **Size of project:**
 175 hours
