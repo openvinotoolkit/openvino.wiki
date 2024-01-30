@@ -184,6 +184,28 @@ River Li
 **Difficulty:**
 Medium
 
+### 7. OpenVINO adapters - PyTorch adapter
+
+**Short description:**
+OpenVINO adapters' goal is to provide a lightweight layer of Python code that enables easy switching between already used framework (PyTorch) and OpenVINO - targeting inference purposes. The goal is to showcase the potential performance benefits of using OV. The change on the user side should look like `import torch --> import openvino_adapters.torch` and... that's it! (maybe some minor changes like excluding `cuda()` calls:)) The project includes the whole development cycle: creating POC, productization of the solution, adding tests, making an installable package, and creating documentation.
+
+**Expected outcomes:**
+- `openvino_adapters` package that might be the full fledge open-sourced solution
+- Learning OpenVINO and PyTorch frameworks and creating translations between different APIs
+- Creating the first adapter for PyTorch
+
+**Skills required/preferred:**
+Python, PyTorch knowledege
+
+**Mentors:**
+Jan Iwaszkiewicz
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium to hard
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
