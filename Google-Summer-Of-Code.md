@@ -168,7 +168,7 @@ Medium to hard
 ### 6. OpenVINO Conditional Compilation improvement
 
 **Short description:**
-OpenVINO adopts conditional compilation to optimize package binaries size, which has achieved considerable binaries size reduction. But conditional compilation has a limitation - it is device dependent, that to say the conditional compilation packages generated in one CPU platform cannot always run on another different CPU platform. We encourage talents to  research a solution to support device agnostic condition compilation(permit slightly binaries size increasing), which can support the conditional compilation packages generated in one CPU platform can run on other all intel CPU platform.
+OpenVINO adopts conditional compilation to optimize package binaries size, which has achieved considerable binarie size reduction. But conditional compilation has a limitation - it is device dependent, that to say the conditional compilation packages generated in one CPU platform cannot always run on another different CPU platform. We encourage talents to research a solution to support device agnostic condition compilation(permit slight binaries size increase), which can support the conditional compilation packages generated in one CPU platform and can run on other Intel CPU platforms.
 
 **Expected outcomes:**
 - Learn conditional compilation and provide more improvement as possible
