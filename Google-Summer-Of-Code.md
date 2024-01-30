@@ -200,7 +200,7 @@ OpenVINO adapters' goal is to provide a lightweight layer of Python code that en
 Python, PyTorch knowledege
 
 **Mentors:**
-Jan Iwaszkiewicz
+Jan Iwaszkiewicz, Anastasia Kuporosova
 
 **Size of project:**
 175 hours
