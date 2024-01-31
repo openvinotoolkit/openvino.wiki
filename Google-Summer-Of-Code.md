@@ -208,6 +208,28 @@ Jan Iwaszkiewicz, Anastasia Kuporosova
 **Difficulty:**
 Medium to hard
 
+### 8. Improve Generative AI workload performance on ARM devices with OpenVINO
+
+**Short description:**
+The goal of this project is to implement set of optimizations inside OpenVINO runtime which target GenAI models (e.g. text-generation, diffusers). Optimizations should include improvements in terms of latency/throughput metrics, faster model compilation time and lower memory consumption.
+
+**Expected outcomes:**
+- Better GenAI workloads adoption in OpenVINO on ARM devices
+- Better compilation and latency/throughput performance on GenAI models
+- Lower memory requirements to run GenAI applications
+
+**Skills required/preferred:**
+**Mac device with M1 / M2 / M3 chip**, C++
+
+**Mentors:**
+Alexandr Voron, Dmitry Gorokhov
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
