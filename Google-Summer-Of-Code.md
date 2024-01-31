@@ -312,7 +312,7 @@ OpenVINO currently supports PyTorch, TensorFlow, ONNX, PDPD models. Mindspore (h
 C/C++, Python
 
 **Mentors:**
-Roman Kazantsev
+Roman Kazantsev, Maxim Vafin, Andrei Kochin
 
 **Size of project:**
 175 hours
