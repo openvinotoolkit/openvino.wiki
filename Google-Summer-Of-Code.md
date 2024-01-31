@@ -298,6 +298,28 @@ Ravi Panchumarthy, Surya Pemmaraju
 **Difficulty:**
 Medium to hard
 
+### 12. POC Mindspore Frontend
+
+**Short description:**
+OpenVINO currently supports PyTorch, TensorFlow, ONNX, PDPD models. Mindspore (https://github.com/mindspore-ai/mindspore) is a new open-source deep-learning framework that collects popularity in papers-with-code trends. The goal is to implement a prototype with basic functionality to support fundamental models (ResNet, BERT) trained with MindSpore and serialized into MINDIR format. The implemented functionality should include logic for parsing MINDIR format, translators for conversion basic MindSpore operations into OpenVINO opset decompositions. The functionality should be relied and inherrit common FE API so that it will be possible to infer MindSpore models using ovc.convert_model and core.read_model APIs. The feature should be extendable in the future by others (OV team and open-source community) to support new MindSpore operations and models.
+
+**Expected outcomes:**
+- showcases with supporting MindSpore models (ResNet, Bert) by OpenVINO
+- merge POC into the master
+- (optional) support models in Pynative mode for dynamic computation
+
+**Skills required/preferred:**
+C/C++, Python
+
+**Mentors:**
+Roman Kazantsev
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Hard
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
