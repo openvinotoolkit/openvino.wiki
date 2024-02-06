@@ -25,7 +25,7 @@
 
 ## Developer documentation
 
-* Inference Engine architecture
+* OpenVINO Architecture
 * [Frontends](https://github.com/openvinotoolkit/openvino/blob/master/src/frontends/README.md)
     * [TensorFlow Frontend](https://github.com/openvinotoolkit/openvino/blob/master/src/frontends/tensorflow/README.md)
     * [PyTorch Frontend](https://github.com/openvinotoolkit/openvino/blob/master/src/frontends/pytorch/README.md)
