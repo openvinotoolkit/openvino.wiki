@@ -26,6 +26,11 @@
 ## Developer documentation
 
 * Inference Engine architecture
+* [Frontends](https://github.com/openvinotoolkit/openvino/blob/master/src/frontends/README.md)
+    * [TensorFlow Frontend](https://github.com/openvinotoolkit/openvino/blob/master/src/frontends/tensorflow/README.md)
+    * [PyTorch Frontend](https://github.com/openvinotoolkit/openvino/blob/master/src/frontends/pytorch/README.md)
+    * [ONNX Frontend](https://github.com/openvinotoolkit/openvino/blob/master/src/frontends/onnx/README.md)
+    * [PaddlePaddle Frontend](https://github.com/openvinotoolkit/openvino/blob/master/src/frontends/paddle/README.md)
 * [CPU plugin](https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/intel_cpu/README.md)
 * [GPU plugin](https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/intel_gpu/README.md)
 * [HETERO plugin architecture](https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/hetero/README.md)
