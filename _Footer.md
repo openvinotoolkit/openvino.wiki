@@ -1,1 +1,1 @@
-© Copyright 2018-2023, OpenVINO team
+© Copyright 2018-2024, OpenVINO team
