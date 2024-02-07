@@ -451,6 +451,49 @@ Samet Akcay, Dick Ameln, Ashwin Vaidya
 **Difficulty:**
 Hard
 
+### 17. Extending OpenVINO's llama.cpp community plugin for configurable GGML inferencing backend
+
+**Short description:**
+We are currently preparing a community plugin for OpenVINO inference that would take specially prepared IR models known to correspond to llama.cpp-supported architectures, parse them for weights and other GGML-required parameters and defer actual inference to the llama.cpp/GGML executors. The initial version of the plugin will only be limited to standard GGML inference without HW-specific acceleration. Since in its current state the llama.cpp/GGML executors already support HW-accelerated inference as well (via CUDA, and more recently, SYCL), the natural extension of this approach would be to make the community plugin accept options pertaining to the actual GGML backend selection. In this fashion a user flow would be enabled that would allow the developers to execute certain IR-format models with llama.cpp/GGML instead of regular OpenVINO plugins, while still using the familiar OpenVINO APIs such as ov::Model and ov::InferRequest, since the dispatching of the loads to the llama.cpp/GGML would be abstracted under the OpenVINO plugin system and the implementation of the future plugin.
+
+**Expected outcomes:**
+The community plugin should provide an API and implementation to enable the selection of the actual GGML backend performing inference. The new functionality should be sufficiently covered by unit tests. The build process of the plugin should be adjusted if necessary, as well as CI checks in the plugin’s Github repository.
+
+**Skills required/preferred:**
+C/C++, GTest, OpenVINO API, Github Actions
+
+**Mentors:**
+Vasily Shamporov, Alexander Kozlov
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+### 18. Benchmarking PyTorch Performance with TorchBench on EC2 Instances
+
+**Short description:**
+The goal of this project is to evaluate and compare the performance of PyTorch's torch.compile OpenVINO backend against the Stock PyTorch using [TorchBench](https://github.com/pytorch/benchmark/tree/main), a collection of open-source benchmarks for evaluating PyTorch performance. The benchmarking will be performed on various EC2 CPU instances using an automated manner, leveraging either the EC2 API or Amazon Sagemaker.  The benchmarking script/methodology should be reproducible, allowing the community to reproduce and customize.
+
+**Expected outcomes:**
+1. A GitHub repo with automated benchmarking scripts for evaluating performance on various EC2 CPU instances. The benchmarking script should include running the TorchBench benchmarks, collecting performance metrics, and comparing the results for the torch.compile OpenVINO backend versus Stock PyTorch.
+2. A comprehensive report containing performance metrics, cost metrics, and test outcomes, highlighting key insights. 
+3. A comparison report of the performance and cost-effectiveness of the OpenVINO backend versus the Stock backend on various EC2 instances which helps in identification of the optimal EC2 instance for running PyTorch workloads with OpenVINO backend.
+
+
+**Skills required/preferred:**
+Python, PyTorch, OpenVINO, Docker, EC2 API or Amazon SageMaker
+
+**Mentors:**
+Ravi Panchumarthy, Surya Pemmaraju
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
