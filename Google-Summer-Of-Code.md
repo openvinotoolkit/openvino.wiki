@@ -736,7 +736,7 @@ Medium
 [jpcbertoldo](https://gist.github.com/jpcbertoldo)
 
 **The result:**
-[Report](https://gist.github.com/jpcbertoldo/12553b7eaa97cfbf3e55bfd7d1cafe88) | [Demo](https://gist.github.com/jpcbertoldo/91c9d5bd83ac9cf6cb42ad872ca40306)
+[Report](https://gist.github.com/jpcbertoldo/12553b7eaa97cfbf3e55bfd7d1cafe88) | [Demo](https://gist.github.com/jpcbertoldo/91c9d5bd83ac9cf6cb42ad872ca40306) | [Paper](https://arxiv.org/abs/2401.01984)
 
 
 ## Contribution guidelines
