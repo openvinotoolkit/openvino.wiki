@@ -14,7 +14,7 @@ We require one pull request sent to our OpenVINO repository from each potential 
 2. Select one of the unassigned tickets ("Contributors Needed" column) and ask for the assignment.
 3. Discuss the solution with the OpenVINO developers.
 4. Implement it according to the [OpenVINO contribution guide](https://github.com/openvinotoolkit/openvino/blob/master/CONTRIBUTING.md) or [Anomalib contribution guide](https://github.com/openvinotoolkit/anomalib/blob/main/CONTRIBUTING.md).
-5. If you encounter any issues talk to our developers on [Discord](https://discord.gg/wPuqAujS).
+5. If you encounter any issues talk to our developers on [Discord](https://discord.com/invite/7pVRxUwdWG).
 5. Create a new pull request with your work.
 6. Wait for the review and eventual merge.
 
