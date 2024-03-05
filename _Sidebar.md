@@ -20,4 +20,4 @@
 * [[Tests|https://github.com/openvinotoolkit/openvino/wiki#tests]]
     * [[How to measure test coverage?|InferenceEngineTestsCoverage]]
     * [[AddressSanitizer and LeakSanitizer|AddressSanitizer-and-LeakSanitizer]]
-    * [[Conformance tests]]
+    * [[Conformance tests|https://github.com/openvinotoolkit/openvino/blob/master/src/tests/functional/plugin/conformance/test_runner/README.md]]
