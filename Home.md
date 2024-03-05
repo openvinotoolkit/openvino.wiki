@@ -44,4 +44,4 @@
 ### Tests
 
 * [How to measure test coverage?](https://github.com/openvinotoolkit/openvino/blob/master/docs/dev/test_coverage.md)
-* [Conformance-tests](https://github.com/openvinotoolkit/openvino/blob/master/src/tests/functional/plugin/conformance/test_runner/README.md)
+* [Conformance tests](https://github.com/openvinotoolkit/openvino/blob/master/src/tests/functional/plugin/conformance/test_runner/README.md)
