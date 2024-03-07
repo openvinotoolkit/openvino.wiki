@@ -494,6 +494,60 @@ Ravi Panchumarthy, Surya Pemmaraju
 **Difficulty:**
 Medium
 
+### 19. OpenVINO Messenger AI-Assistant for an AI PC 
+
+**Short description:**
+People use messengers daily not just for communication, but also for reading news and gathering information on a variety of topics by subscribing to channels. For any popular messenger implement a Desktop AI-Assistant for AI PC, which can read messages from a specified time interval and use Retrieval-augmented Generation (RAG) to enhance the local Language Model (LLM) with this private data, providing useful information such as a daily digest. Users should be able to interact with the OpenVINO Messenger AI Assistant to ask questions related to any discussions extracted from the messenger.  
+
+**Expected outcomes:**
+- A standalone desktop application capable of retrieving messages from popular messaging platforms, such as by using API access. 
+- The project incorporates OpenVINO, utilizing a local Language Model (LLM) and Retrieval-augmented Generation (RAG) technique, running on AI PC integrated GPU. 
+- The application features a user interface that allows interaction with the local LLM to generate valuable output. 
+
+**Skills required/preferred:**
+Python, LLMs, RAG, UI/Qt
+
+**Mentors:**
+Ria Cheruvu, Dmitriy Pastushenkov
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+### 20. Eyes health utilizing OpenVINO and Neural Processing Unit (NPU) on an AI PC 
+
+**Short description:**
+Many people spend a significant portion of their lives setting in front of a PC, which can lead to eye fatigue. However, using a webcam it is possible to monitor and manage the amount of time a user spends in front of a computer screen.   
+
+Implement application uses a webcam to detect the user's gaze, thereby determining the duration of screen time. If the user exceeds a certain limit, the application sends an alert suggesting a break. This feature helps to prevent excessive screen time and promotes healthier computer usage habits. 
+
+The application also includes a user interface that allows users to set intervals for microbreaks.  
+
+In addition, the application provides reports on the amount of time spent looking at the display.  
+
+To optimize energy efficiency and performance, the application is to be designed to utilize the Neural Processing Unit (NPU) on an AI PC. This ensures that the application runs smoothly and efficiently, minimizing its impact on the computer's overall performance. 
+
+**Expected outcomes:**
+- A standalone desktop application, which is capable of detecting the user's gaze using a webcam and estimating the amount of time a user spends in front of a computer screen.  
+- The application also provides a user interface for configuration and reporting. 
+- To use AI responsibly the application must ask a user for consent when tracking eye gaze and confirm, that data is kept locally on the PC. 
+- The application utilizes the Neural Processing Unit (NPU) of an AI PC to perform the inference of the corresponding AI model locally. This eliminates the need for an internet connection, making the application more convenient and accessible. 
+- The application showcases accuracy and power consumption levels, making it suitable for daily usage. 
+
+**Skills required/preferred:**
+Python, Deep Learning, Computer Vision, Add-ons for PC-Applications.  
+
+**Mentors:**
+Dmitriy Pastushenkov, Zhuo Wu
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
