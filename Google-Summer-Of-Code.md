@@ -505,7 +505,7 @@ People use messengers daily not just for communication, but also for reading new
 - The application features a user interface that allows interaction with the local LLM to generate valuable output. 
 
 **Skills required/preferred:**
-Python, LLMs, RAG, UI/Qt
+Python or C++, LLMs, RAG, UI/Qt
 
 **Mentors:**
 Ria Cheruvu, Dmitriy Pastushenkov
