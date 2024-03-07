@@ -519,7 +519,7 @@ Medium
 ### 20. Eyes health utilizing OpenVINO and Neural Processing Unit (NPU) on an AI PC 
 
 **Short description:**
-Many people spend a significant portion of their lives setting in front of a PC, which can lead to eye fatigue. However, using a webcam it is possible to monitor and manage the amount of time a user spends in front of a computer screen.   
+Many people spend a significant portion of their lives sitting in front of a PC, which can lead to eye fatigue. However, using a webcam it is possible to monitor and manage the amount of time a user spends in front of a computer screen.   
 
 Implement application uses a webcam to detect the user's gaze, thereby determining the duration of screen time. If the user exceeds a certain limit, the application sends an alert suggesting a break. This feature helps to prevent excessive screen time and promotes healthier computer usage habits. 
 
@@ -537,7 +537,7 @@ To optimize energy efficiency and performance, the application is to be designed
 - The application showcases accuracy and power consumption levels, making it suitable for daily usage. 
 
 **Skills required/preferred:**
-Python, Deep Learning, Computer Vision, Add-ons for PC-Applications.  
+Python, Deep Learning, Computer Vision 
 
 **Mentors:**
 Dmitriy Pastushenkov, Zhuo Wu
