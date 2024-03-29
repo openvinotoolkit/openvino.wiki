@@ -298,7 +298,7 @@ Ravi Panchumarthy, Surya Pemmaraju
 **Difficulty:**
 Medium to hard
 
-### 12. Prototype for JAX/Flax Models Support (or Mindspore)
+### 12. Prototype for JAX/Flax Models Support (or Keras 3, Mindspore)
 
 **Short description:**
 Flax/JAX is a new solution for training models, that provides much faster training than TensorFlow and PyTorch. So we should expect increase in amount of Flax/Jax models. However, OpenVINO currently supports PyTorch, TensorFlow, ONNX, PDPD models but it lacks of native support for JAX models.
