@@ -323,7 +323,7 @@ Roman Kazantsev, Maxim Vafin, Andrei Kochin
 175 hours
 
 **Difficulty:**
-Hard-
+Hard
 
 ### 13. A general OpenVINO performance benchmarking suite for Vision-LLM models
 
