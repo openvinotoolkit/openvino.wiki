@@ -52,55 +52,6 @@ Proposal examples can be found [here](https://google.github.io/gsocguides/studen
 
 ## Project ideas for 2024
 
-### 1. OpenVINO Extension for Automatic1111 Stable Diffusion WebUI
-
-**Short description:**
-[Automatic1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) is a powerful web user interface based on Gradio library specifically designed for Stable Diffusion. It’s most popular open-source Stable Diffusion WebUI on GitHub with 119K+ stars, which supports a lot of features like text-to-image, image-to-image, inpainting, Lora models, custom models from model hubs like civitai.com and huggingface etc. [OpenVINO support for Automatic1111](https://github.com/openvinotoolkit/stable-diffusion-webui) enables Stable Diffusion run on Intel CPUs and GPUs, this solution is currently supported using a custom script. Implementing OpenVINO through the Automatic1111 extension will provide an easier way to use OpenVINO. This project will also aim to provide support for more AUTOMATIC111 features with OpenVINO.
-Task Description:
-- Develop a built-in extension for Automatic1111 SD WebUI based on the existing OpenVINO custom script leveraging Diffusers library.
-- Support some of the new features like Hires upscalers, new samplers, tiling, face restoration etc. Develop test scripts to evaluate these features.
-- Evaluate with different Stable Diffusion variants (V1.5, V2.1, XL, LCM etc.) on Intel CPUs and GPUs.
-- Optional: Evaluate compatibility with other extensions like ControlNet.
-
-**Expected outcomes:**
-- Raise a PR with all the contributions to the OpenVINO fork and eventually to the mainstream Automatic1111 repo.
-- Documentation with clear description of features in the extension and demo videos.
-- Medium/OpenVINO blogs.
-
-**Skills required/preferred:**
-Python, good understanding of Stable diffusion architectures, experience with Hugging Face and Diffusers libraries, experience with PyTorch (OpenVINO is a plus), Git.
-
-**Mentors:**
-Anna Likholat, Mustafa Cavus
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium to hard
-
-### 2. Inference of Neural model in Node.js environment using OpenVINO
-
-**Short description:**
-There is a new OpenVINO NPM package. You can work with a neural model directly from your Node.js application now. We propose to rework existing samples that use Python API to Node.js API, or even implement new examples using OpenVINO JS API.
-
-**Expected outcomes:**
-- Several reworked samples from documentation
-- Project uses a neural model to solve the task
-- Project uses OpenVINO in Node.js environment
-
-**Skills required/preferred:**
-JavaScript, Node.js, Python
-
-**Mentors:**
-Nikolai Vishniakov, Alicja Miłoszewska
-
-**Size of project:**
-90 hours
-
-**Difficulty:**
-Easy to medium
-
 ### 3. Desktop Chat-Bot application
 
 **Short description:**
@@ -116,27 +67,6 @@ JavaScript, Electron
 
 **Mentors:**
 Nikolai Vishniakov, Alicja Miłoszewska
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Medium
-
-### 4. Add Image-to-Image and Image-to-Text generation with GUI support for OpenVINO GenAI
-
-**Short description:**
-Currently, [openvino.genai](https://github.com/openvinotoolkit/openvino.genai) has C++ image generation pipeline with Stable Diffusion and LCM, but only Text-to-Image is supported. This project would add Image-to-Image generation and Image-to-Text generation support with C++ cross platform GUI.
-
-**Expected outcomes:**
-- Enable Image-to-Image Generation with ControlNet Conditioning(Canny edge or OpenPose), based on the python [OpenVINO notebook](https://github.com/openvinotoolkit/openvino_notebooks/tree/b139f75ef4824064fced7c7784a447f0751c774b/notebooks/235-controlnet-stable-diffusion) and [C++ Text-to-Image pipeline](https://github.com/openvinotoolkit/openvino.genai/tree/master/image_generation). 
-- Enable Image-to-Text generation pipeline, based on the Python [CLIP image classification OpenVINO notebook](https://github.com/openvinotoolkit/openvino_notebooks/tree/b139f75ef4824064fced7c7784a447f0751c774b/notebooks/228-clip-zero-shot-image-classification).
-
-**Skills required/preferred:**
-C++ programming, knowledge of PyTorch and Qt Creator
-
-**Mentors:**
-Su Yang, Fiona Zhao
 
 **Size of project:**
 175 hours
@@ -182,50 +112,6 @@ River Li, Xuejun Zhai
 
 **Size of project:**
 175 hours
-
-**Difficulty:**
-Medium
-
-### 7. OpenVINO adapters - PyTorch adapter
-
-**Short description:**
-OpenVINO adapters' goal is to provide a lightweight layer of Python code that enables easy switching between already used framework (PyTorch) and OpenVINO - targeting inference purposes. The goal is to showcase the potential performance benefits of using OV. The change on the user side should look like `import torch --> import openvino_adapters.torch` and... that's it! (maybe some minor changes like excluding `cuda()` calls:)) The project includes the whole development cycle: creating POC, productization of the solution, adding tests, making an installable package, and creating documentation.
-
-**Expected outcomes:**
-- `openvino_adapters` package that might be the full fledge open-sourced solution
-- Learning OpenVINO and PyTorch frameworks and creating translations between different APIs
-- Creating the first adapter for PyTorch
-
-**Skills required/preferred:**
-Python, PyTorch knowledge
-
-**Mentors:**
-Jan Iwaszkiewicz, Anastasia Kuporosova
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Medium to hard
-
-### 8. Improve Generative AI workload performance on ARM devices with OpenVINO
-
-**Short description:**
-The goal of this project is to implement set of optimizations inside OpenVINO runtime which target GenAI models (e.g. text-generation, diffusers). Optimizations should include improvements in terms of latency/throughput metrics, faster model compilation time and lower memory consumption.
-
-**Expected outcomes:**
-- Better GenAI workloads adoption in OpenVINO on ARM devices
-- Better compilation and latency/throughput performance on GenAI models
-- Lower memory requirements to run GenAI applications
-
-**Skills required/preferred:**
-**Mac device with M1 / M2 / M3 chip is a must**, C++
-
-**Mentors:**
-Alexandr Voron, Dmitry Gorokhov
-
-**Size of project:**
-350 hours
 
 **Difficulty:**
 Medium
@@ -387,38 +273,6 @@ Dick Ameln, Samet Akcay, Ashwin Vaidya
 **Difficulty:**
 Medium to hard depending on the steps the participant works on
 
-### 15. AnomalyGPT: Integrating Vision Language Models (VLMs) in Anomalib for zero- and few-shot anomaly detection 
-
-**Short description:**
-The goal of this project is to integrate the capabilities of Visual Language Models (VLMs) within the anomalib framework. Anomalib is a deep learning library designed for anomaly detection research. VLMs could be used for anomaly detection purposes by prompting the VLM to determine if an image contains an anomaly or not. An advantage of this approach over classical anomaly detection techniques is that a VLM can explain its decision in natural language, which benefits the interpretability of the predictions. 
-
-The first part of the project consists of creating a coupling between Anomalib and OpenAI’s ChatGPT API. The student will use the ChatGPT UI to create a custom GPT that is instructed to detect anomalies in images using ChatGPT’s internal VLM. On the Anomalib side, the student will create a model wrapper that interacts with the GPT through API calls so that the GPT’s predictions can be used within the Anomalib framework. Design choices will need to be made around parsing the responses of the GPT and presenting the predictions to the user. The student will conduct a series of experiments to investigate how the performance of the GPT compares to other Anomalib models on structural and logical anomaly detection datasets such as MVTec AD and MVTec LOCO.  
-
-Optional extensions of the project include replacing the ChatGPT model with a locally deployed open-source VLM such as LLaVa, and implementing a simple UI that allows a discourse-style interaction with the model.  
-
-**Expected outcomes:**
-- Integrate a custom GPT capable of zero-/few-shot anomaly detection into Anomalib using the ChatGPT API. 
-- Design and update the prediction entity of Anomalib to return the predicted description from the model.  
-- Conduct experiments to rate the performance of the GPT on different datasets. 
-
-Optional:
-- Replace the GPT API by utilizing an open-source VLM models such LLaVa. 
-- Design a UI to interact with the model, and show the predictions by utilizing open-source tools such as Huggingface or Gradio. 
-
-**Skills required/preferred:**
-- Proficient in Python and familiar with deep learning frameworks like PyTorch Lightning. 
-- Understanding of anomaly detection principles and experience with anomalib is a plus. 
-- Knowledge of basic machine/deep learning and computer vision would be useful. 
-
-**Mentors:**
-Samet Akcay, Dick Ameln, Ashwin Vaidya 
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium to hard
-
 ### 16. Synthetic Anomaly Generation for Threshold Selection and Model Evaluation in Anomalib 
 
 **Short description:**
@@ -486,7 +340,6 @@ The goal of this project is to evaluate and compare the performance of PyTorch's
 2. A comprehensive report containing performance metrics, cost metrics, and test outcomes, highlighting key insights. 
 3. A comparison report of the performance and cost-effectiveness of the OpenVINO backend versus the Stock backend on various EC2 instances which helps in identification of the optimal EC2 instance for running PyTorch workloads with OpenVINO backend.
 
-
 **Skills required/preferred:**
 Python, PyTorch, OpenVINO, Docker, EC2 API or Amazon SageMaker
 
@@ -517,38 +370,6 @@ Ria Cheruvu, Dmitriy Pastushenkov
 
 **Size of project:**
 350 hours
-
-**Difficulty:**
-Medium
-
-### 20. Eyes health utilizing OpenVINO and Neural Processing Unit (NPU) on an AI PC 
-
-**Short description:**
-Many people spend a significant portion of their lives sitting in front of a PC, which can lead to eye fatigue. However, using a webcam it is possible to monitor and manage the amount of time a user spends in front of a computer screen.   
-
-Implement application uses a webcam to detect the user's gaze, thereby determining the duration of screen time. If the user exceeds a certain limit, the application sends an alert suggesting a break. This feature helps to prevent excessive screen time and promotes healthier computer usage habits. 
-
-The application also includes a user interface that allows users to set intervals for microbreaks.  
-
-In addition, the application provides reports on the amount of time spent looking at the display.  
-
-To optimize energy efficiency and performance, the application is to be designed to utilize the Neural Processing Unit (NPU) on an AI PC. This ensures that the application runs smoothly and efficiently, minimizing its impact on the computer's overall performance. 
-
-**Expected outcomes:**
-- A standalone desktop application, which is capable of detecting the user's gaze using a webcam and estimating the amount of time a user spends in front of a computer screen.  
-- The application also provides a user interface for configuration and reporting. 
-- To use AI responsibly the application must ask a user for consent when tracking eye gaze and confirm, that data is kept locally on the PC. 
-- The application utilizes the Neural Processing Unit (NPU) of an AI PC to perform the inference of the corresponding AI model locally. This eliminates the need for an internet connection, making the application more convenient and accessible. 
-- The application showcases accuracy and power consumption levels, making it suitable for daily usage. 
-
-**Skills required/preferred:**
-Python, Deep Learning, Computer Vision 
-
-**Mentors:**
-Dmitriy Pastushenkov, Zhuo Wu
-
-**Size of project:**
-175 hours
 
 **Difficulty:**
 Medium
@@ -797,6 +618,278 @@ Medium
 **The result:**
 [Report](https://gist.github.com/jpcbertoldo/12553b7eaa97cfbf3e55bfd7d1cafe88) | [Demo](https://gist.github.com/jpcbertoldo/91c9d5bd83ac9cf6cb42ad872ca40306) | [Article](https://medium.com/openvino-toolkit/dont-publish-aupimo-redefining-visual-anomaly-detection-benchmarks-c653ac30e802) | [Paper](https://arxiv.org/abs/2401.01984)
 
+### 9. OpenVINO Extension for Automatic1111 Stable Diffusion WebUI
+
+**Short description:**
+[Automatic1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) is a powerful web user interface based on Gradio library specifically designed for Stable Diffusion. It’s most popular open-source Stable Diffusion WebUI on GitHub with 119K+ stars, which supports a lot of features like text-to-image, image-to-image, inpainting, Lora models, custom models from model hubs like civitai.com and huggingface etc. [OpenVINO support for Automatic1111](https://github.com/openvinotoolkit/stable-diffusion-webui) enables Stable Diffusion run on Intel CPUs and GPUs, this solution is currently supported using a custom script. Implementing OpenVINO through the Automatic1111 extension will provide an easier way to use OpenVINO. This project will also aim to provide support for more AUTOMATIC111 features with OpenVINO.
+Task Description:
+- Develop a built-in extension for Automatic1111 SD WebUI based on the existing OpenVINO custom script leveraging Diffusers library.
+- Support some of the new features like Hires upscalers, new samplers, tiling, face restoration etc. Develop test scripts to evaluate these features.
+- Evaluate with different Stable Diffusion variants (V1.5, V2.1, XL, LCM etc.) on Intel CPUs and GPUs.
+- Optional: Evaluate compatibility with other extensions like ControlNet.
+
+**Expected outcomes:**
+- Raise a PR with all the contributions to the OpenVINO fork and eventually to the mainstream Automatic1111 repo.
+- Documentation with clear description of features in the extension and demo videos.
+- Medium/OpenVINO blogs.
+
+**Skills required/preferred:**
+Python, good understanding of Stable diffusion architectures, experience with Hugging Face and Diffusers libraries, experience with PyTorch (OpenVINO is a plus), Git.
+
+**Mentors:**
+Anna Likholat, Mustafa Cavus
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
+**Year:**
+2024
+
+**Implemented by:**
+[mengbingrock](https://github.com/mengbingrock)
+
+**The result:**
+[Code](https://github.com/mengbingrock/Stable-Diffusion-WebUI-Extention-OpenVINO) | [Report](https://github.com/mengbingrock/Stable-Diffusion-WebUI-Extention-OpenVINO/tree/final_report) | [Article]()
+
+### 10. Inference of Neural model in Node.js environment using OpenVINO
+
+**Short description:**
+There is a new OpenVINO NPM package. You can work with a neural model directly from your Node.js application now. We propose to rework existing samples that use Python API to Node.js API, or even implement new examples using OpenVINO JS API.
+
+**Expected outcomes:**
+- Several reworked samples from documentation
+- Project uses a neural model to solve the task
+- Project uses OpenVINO in Node.js environment
+
+**Skills required/preferred:**
+JavaScript, Node.js, Python
+
+**Mentors:**
+Nikolai Vishniakov, Alicja Miłoszewska
+
+**Size of project:**
+90 hours
+
+**Difficulty:**
+Easy to medium
+
+**Year:**
+2024
+
+**Implemented by:**
+[qxprakash](https://github.com/qxprakash)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/openvino/pull/25191) | [Report](https://gist.github.com/qxprakash/784473df5557342c5fb97a9810c5c5f4) | [Article](https://medium.com/openvino-toolkit/expanding-openvino-in-node-js-my-google-summer-of-code-2024-journey-3ac919ae3449)
+
+### 11. Add Image-to-Image and Image-to-Text generation with GUI support for OpenVINO GenAI
+
+**Short description:**
+Currently, [openvino.genai](https://github.com/openvinotoolkit/openvino.genai) has C++ image generation pipeline with Stable Diffusion and LCM, but only Text-to-Image is supported. This project would add Image-to-Image generation and Image-to-Text generation support with C++ cross platform GUI.
+
+**Expected outcomes:**
+- Enable Image-to-Image Generation with ControlNet Conditioning(Canny edge or OpenPose), based on the python [OpenVINO notebook](https://github.com/openvinotoolkit/openvino_notebooks/tree/b139f75ef4824064fced7c7784a447f0751c774b/notebooks/235-controlnet-stable-diffusion) and [C++ Text-to-Image pipeline](https://github.com/openvinotoolkit/openvino.genai/tree/master/image_generation). 
+- Enable Image-to-Text generation pipeline, based on the Python [CLIP image classification OpenVINO notebook](https://github.com/openvinotoolkit/openvino_notebooks/tree/b139f75ef4824064fced7c7784a447f0751c774b/notebooks/228-clip-zero-shot-image-classification).
+
+**Skills required/preferred:**
+C++ programming, knowledge of PyTorch and Qt Creator
+
+**Mentors:**
+Su Yang, Fiona Zhao
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2024
+
+**Implemented by:**
+[chux0519](https://github.com/chux0519)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/openvino.genai/pull/740) | [Article](https://medium.com/openvino-toolkit/stable-diffusion-controlnet-pipeline-with-openvino-in-c-c7bb306cc78e)
+
+### 12. OpenVINO adapters - PyTorch adapter
+
+**Short description:**
+OpenVINO adapters' goal is to provide a lightweight layer of Python code that enables easy switching between already used framework (PyTorch) and OpenVINO - targeting inference purposes. The goal is to showcase the potential performance benefits of using OV. The change on the user side should look like `import torch --> import openvino_adapters.torch` and... that's it! (maybe some minor changes like excluding `cuda()` calls:)) The project includes the whole development cycle: creating POC, productization of the solution, adding tests, making an installable package, and creating documentation.
+
+**Expected outcomes:**
+- `openvino_adapters` package that might be the full fledge open-sourced solution
+- Learning OpenVINO and PyTorch frameworks and creating translations between different APIs
+- Creating the first adapter for PyTorch
+
+**Skills required/preferred:**
+Python, PyTorch knowledge
+
+**Mentors:**
+Jan Iwaszkiewicz, Przemyslaw Wysocki, Anastasia Kuporosova
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium to hard
+
+**Year:**
+2024
+
+**Implemented by:**
+[LucaTamSapienza](https://github.com/LucaTamSapienza)
+
+**The result:**
+[Code](https://github.com/LucaTamSapienza/torch_adapter) | [Report](https://gist.github.com/LucaTamSapienza/52430fdc387529d5b9a4f8f82192c58b) | [Article](https://medium.com/openvino-toolkit/google-summer-of-code-2024-openvino-adapters-pytorch-adapter-2fa2e1a0ede0)
+
+### 13. Improve Generative AI workload performance on ARM devices with OpenVINO
+
+**Short description:**
+The goal of this project is to implement set of optimizations inside OpenVINO runtime which target GenAI models (e.g. text-generation, diffusers). Optimizations should include improvements in terms of latency/throughput metrics, faster model compilation time and lower memory consumption.
+
+**Expected outcomes:**
+- Better GenAI workloads adoption in OpenVINO on ARM devices
+- Better compilation and latency/throughput performance on GenAI models
+- Lower memory requirements to run GenAI applications
+
+**Skills required/preferred:**
+**Mac device with M1 / M2 / M3 chip is a must**, C++
+
+**Mentors:**
+Alexandr Voron, Dmitry Gorokhov
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2024
+
+**Implemented by:**
+[mory91](https://github.com/mory91)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3Amory91+%5BGSOC%5D) | [Report](https://gist.github.com/mory91/bd528f7751f836e9d6f98e23801b0bdf) | [Article](https://medium.com/openvino-toolkit/improve-openvino-performance-on-generative-ai-workload-on-arm-devices-with-5aee5808e23a)
+
+### 14. AnomalyGPT: Integrating Vision Language Models (VLMs) in Anomalib for zero- and few-shot anomaly detection 
+
+**Short description:**
+The goal of this project is to integrate the capabilities of Visual Language Models (VLMs) within the anomalib framework. Anomalib is a deep learning library designed for anomaly detection research. VLMs could be used for anomaly detection purposes by prompting the VLM to determine if an image contains an anomaly or not. An advantage of this approach over classical anomaly detection techniques is that a VLM can explain its decision in natural language, which benefits the interpretability of the predictions. 
+
+The first part of the project consists of creating a coupling between Anomalib and OpenAI’s ChatGPT API. The student will use the ChatGPT UI to create a custom GPT that is instructed to detect anomalies in images using ChatGPT’s internal VLM. On the Anomalib side, the student will create a model wrapper that interacts with the GPT through API calls so that the GPT’s predictions can be used within the Anomalib framework. Design choices will need to be made around parsing the responses of the GPT and presenting the predictions to the user. The student will conduct a series of experiments to investigate how the performance of the GPT compares to other Anomalib models on structural and logical anomaly detection datasets such as MVTec AD and MVTec LOCO.  
+
+Optional extensions of the project include replacing the ChatGPT model with a locally deployed open-source VLM such as LLaVa, and implementing a simple UI that allows a discourse-style interaction with the model.  
+
+**Expected outcomes:**
+- Integrate a custom GPT capable of zero-/few-shot anomaly detection into Anomalib using the ChatGPT API. 
+- Design and update the prediction entity of Anomalib to return the predicted description from the model.  
+- Conduct experiments to rate the performance of the GPT on different datasets. 
+
+Optional:
+- Replace the GPT API by utilizing an open-source VLM models such LLaVa. 
+- Design a UI to interact with the model, and show the predictions by utilizing open-source tools such as Huggingface or Gradio. 
+
+**Skills required/preferred:**
+- Proficient in Python and familiar with deep learning frameworks like PyTorch Lightning. 
+- Understanding of anomaly detection principles and experience with anomalib is a plus. 
+- Knowledge of basic machine/deep learning and computer vision would be useful. 
+
+**Mentors:**
+Samet Akcay, Dick Ameln, Ashwin Vaidya 
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
+**Year:**
+2024
+
+**Implemented by:**
+[Bepitic](https://github.com/Bepitic)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/anomalib/pull/2190) | [Report](https://bepitic.github.io/gsoc_2024.html) | [Article](https://medium.com/openvino-toolkit/my-google-summer-of-code-experience-on-the-20th-anniversary-39ecd6fe24d1)
+
+### 15. Eyes health utilizing OpenVINO and Neural Processing Unit (NPU) on an AI PC 
+
+**Short description:**
+Many people spend a significant portion of their lives sitting in front of a PC, which can lead to eye fatigue. However, using a webcam it is possible to monitor and manage the amount of time a user spends in front of a computer screen.   
+
+Implement application uses a webcam to detect the user's gaze, thereby determining the duration of screen time. If the user exceeds a certain limit, the application sends an alert suggesting a break. This feature helps to prevent excessive screen time and promotes healthier computer usage habits. 
+
+The application also includes a user interface that allows users to set intervals for microbreaks.  
+
+In addition, the application provides reports on the amount of time spent looking at the display.  
+
+To optimize energy efficiency and performance, the application is to be designed to utilize the Neural Processing Unit (NPU) on an AI PC. This ensures that the application runs smoothly and efficiently, minimizing its impact on the computer's overall performance. 
+
+**Expected outcomes:**
+- A standalone desktop application, which is capable of detecting the user's gaze using a webcam and estimating the amount of time a user spends in front of a computer screen.  
+- The application also provides a user interface for configuration and reporting. 
+- To use AI responsibly the application must ask a user for consent when tracking eye gaze and confirm, that data is kept locally on the PC. 
+- The application utilizes the Neural Processing Unit (NPU) of an AI PC to perform the inference of the corresponding AI model locally. This eliminates the need for an internet connection, making the application more convenient and accessible. 
+- The application showcases accuracy and power consumption levels, making it suitable for daily usage. 
+
+**Skills required/preferred:**
+Python, Deep Learning, Computer Vision 
+
+**Mentors:**
+Dmitriy Pastushenkov, Zhuo Wu
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2024
+
+**Implemented by:**
+[inbasperu](https://github.com/inbasperu)
+
+**The result:**
+[Code](https://github.com/inbasperu/VisionGuard/tree/main) | [Report](https://github.com/inbasperu/VisionGuard/blob/main/docs/GSoC_2024_VisionGuard_Final_Report.md) | [Article](https://medium.com/openvino-toolkit/visionguard-ai-eye-care-for-computer-users-d055a574d8e9)
+
+### 16. Porting and Optimizing OpenVINO for RISC-V Devices with Vector Extension
+
+**Short description:**
+The project aims to enhance the runtime performance of OpenVINO on RISC-V devices to fully leverage their power efficiency for running DL/AI workloads efficiently. [Methodology] This will be achieved through three key optimization strategies: adopting or improving third-party libraries with RISC-V optimized primitives, porting existing x86/ARM optimized kernels to RISC-V ISA, and implementing device-specific transformation passes tailored for RISC-V backend optimizations.
+
+**Expected outcomes:**
+- Adoption of optimized RISC-V kernels from third-party libraries for more operations in OpenVINO. 
+- Porting of critical x86/ARM optimizations to RISC-V ISA. 
+- Implementation of device-specific transformation passes for RISC-V backend requirements. 
+- Demonstrated improvement in OpenVINO runtime performance on RISC-V CPU devices through benchmarking against determined workloads.
+
+**Skills required/preferred:**
+C++, Deep Learning 
+
+**Mentors:**
+Alexandra Sidorova, Dmitry Gorokhov
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium to hard
+
+**Year:**
+2024
+
+**Implemented by:**
+[BHbean](https://github.com/BHbean)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/openvino/pull/25674) | [Article](https://medium.com/openvino-toolkit/my-journey-with-google-summer-of-code-2024-enhancing-openvino-for-risc-v-devices-b69568426aff)
 
 ## Contribution guidelines
 
