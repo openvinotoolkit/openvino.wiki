@@ -652,7 +652,7 @@ Medium to hard
 [mengbingrock](https://github.com/mengbingrock)
 
 **The result:**
-[Code](https://github.com/mengbingrock/Stable-Diffusion-WebUI-Extention-OpenVINO) | [Report](https://github.com/mengbingrock/Stable-Diffusion-WebUI-Extention-OpenVINO/tree/final_report) | [Article]()
+[Code](https://github.com/mengbingrock/Stable-Diffusion-WebUI-Extention-OpenVINO) | [Report](https://github.com/mengbingrock/Stable-Diffusion-WebUI-Extention-OpenVINO/tree/final_report) | [Article](https://medium.com/openvino-toolkit/run-openvino-accelerated-stable-diffusion-webui-ffd5046aa9de)
 
 ### 10. Inference of Neural model in Node.js environment using OpenVINO
 
