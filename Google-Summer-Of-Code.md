@@ -161,33 +161,6 @@ Mustafa Cavus, Yamini Nimmagadda
 **Difficulty:**
 Medium to hard
 
-### 12. Prototype for JAX/Flax Models Support (or Keras 3, Mindspore)
-
-**Short description:**
-Flax/JAX is a new solution for training models, that provides much faster training than TensorFlow and PyTorch. So we should expect increase in amount of Flax/Jax models. However, OpenVINO currently supports PyTorch, TensorFlow, ONNX, PDPD models but it lacks of native support for JAX models.
-Not all JAX models can be exported to TensorFlow SavedModel format. So there exists of a problem for native and direct support for JAX models without
-intermediate format usage. The implemented functionality should include logic for parsing traced JAX objects, translators for conversion basic JAX operations into OpenVINO opset decompositions. The functionality should be relied and inherit common FE API so that it will be possible to convert JAX models using ovc.convert_model. The feature should be extendable in the future by others (OV team and open-source community) to support new JAX operations and models.
-The goal is to implement a prototype with basic functionality to support fundamental models (ResNet, BERT) trained with JAX.
- 
-As alternative choice, you can consider of adding support for Mindspore framework (https://github.com/mindspore-ai/mindspore) and its MIDIR format support. Mindspore  is a new open-source deep-learning framework that collects popularity in papers-with-code trends.
-
-**Expected outcomes:**
-- showcases with supporting Flax/JAX (Mindspore) models (ResNet, Bert) by OpenVINO
-- merge prototype into the master
-- (optional) support models in Pynative mode for dynamic computation
-
-**Skills required/preferred:**
-C/C++, Python
-
-**Mentors:**
-Roman Kazantsev, Maxim Vafin, Andrei Kochin
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Hard
-
 ### 13. A general OpenVINO performance benchmarking suite for Vision-LLM models
 
 **Short description:**
