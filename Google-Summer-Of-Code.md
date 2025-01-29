@@ -94,51 +94,6 @@ Nikolai Vishniakov, Alicja Miłoszewska
 **Difficulty:**
 Medium
 
-### 9. NNCF Quantization Analytics Tool 
-
-**Short description:**
-Quantization, a widely adopted technique for reducing model size and accelerating model inference, often leads to a slight decrease in accuracy compared to the original floating-point model. However, in some cases, quantization can introduce significant performance degradation. Identifying the root cause of these accuracy drops can be a difficult task, and often even more challenging than fixing it. In this project, we will develop an analytic tool for analyzing quantization errors in the quantized models using NNCF. We will provide a user-friendly interface for inspecting quantization errors, calculating statistics and metrics such as MSE, and SQNR to identify the layers with the most significant errors, and visualizing them together with the model in Netron. We will also create a tutorial with recommendations for optimizing the quantization process to improve model accuracy based on collected analytics. 
-
-**Expected outcomes:**
-- Pull request with the implementation of the quantization analytics tool in NNCF.
-- A tutorial with recommendations for optimizing the quantization process to improve model accuracy based on analyzing quantization errors.
-
-**Skills required/preferred:**
-DL basics, understanding of ML model optimization, Python programming
-
-**Mentors:**
-Alexander Suslov, Andrey Churkin
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium
-
-### 10. Accelerating PyTorch Lightning and ComfyUI with torch.compile OpenVINO 
-
-**Short description:**
-The goal of this project to accelerate pytorch-based frameworks like [PyTorch Lightning](https://github.com/Lightning-AI/pytorch-lightning) and [ComfyUI](https://github.com/comfyanonymous/ComfyUI) by leveraging [torch.compile OpenVINO backend](https://docs.openvino.ai/2023.3/pytorch_2_0_torch_compile.html). PyTorch Lightning provides a structured and modular framework for developing deep learning models, particularly tailored for tasks such as image classification, natural language processing, and reinforcement learning. ComfyUI is a popular stable diffusion WebUI framework for image generation workflows. In this project, you will create optimized PyTorch Lightning Modules and ComfyUI Stable diffusion models by utilizing torch.compile OpenVINO backend for inference. Optimized models should demonstrate performance improvements on Intel CPUs and GPUs over native PyTorch execution.
-
-**Expected outcomes:**
-- For PyTorch Lightning, the custom Lightning modules should be created based on existing transfer learning samples with AutoEncoder, Resnet50 and BERT models. These modules should be accelerated using torch.compile OpenVINO backend to improve the inference performance. (Existing examples: https://lightning.ai/docs/pytorch/stable/advanced/transfer_learning.html) 
-- For ComfyUI, the workflows for text to image, image to image, and inpainting should be accelerated with torch.compile OpenVINO backend. (ComfyUI examples: https://comfyanonymous.github.io/ComfyUI_examples/) 
-- The performance improvements over native PyTorch on inference should be demonstrated using Intel CPUs and GPUs. 
-- The accuracy of each implemented module should be confirmed. The output of the inference from each model should be matching with the output of the native PyTorch implementation. 
-- Each implemented module or workflow should support configurations like setting OpenVINO device name and enabling model caching.  
-
-**Skills required/preferred:**
-Python, C++, PyTorch. Good to have: OpenVINO, PyTorch Lightning, Stable Diffusion, torch.compile feature
-
-**Mentors:**
-Mustafa Cavus, Yamini Nimmagadda 
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium to hard
-
 ### 13. A general OpenVINO performance benchmarking suite for Vision-LLM models
 
 **Short description:**
