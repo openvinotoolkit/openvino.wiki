@@ -116,6 +116,30 @@ Nikolai Vishniakov, Alicja Miłoszewska
 **Difficulty:**
 Medium
 
+### 4. Continuous Face-Detection with Automatic Device Switching on AI PCs using OpenVINO AUTO feature
+
+**Short description:**
+AI PCs incorporate multiple devices/inference engines for different machine-learning applications. Based on the performance, latency or power consumption requirements, an application may choose to use either NPU, GPU or a CPU for inference tasks. Usually, an application utilizes a single engine/device for the entire lifetime of the process/inference. The machine learning model being used by the application is compiled only for one device. However, it is important for the application to switch between different inference devices during runtime based on user preference, application behavior, and load/stress on the current device in use.
+Through this project, we want to build a face-detection application that continuously runs on the AI PC while switching between different inference devices during runtime based on user recommendations or evaluating the stress on the current engine. The inference should not end/pause while switching devices and should not lead to BSODs/System Hang/Device Crashes causing other applications to fail.
+
+**Expected outcomes:**
+1. Implement low latency Face-Detection application to run on multiple devices/engines within AI PCs
+2. Utilize OpenVINO AUTO feature to demonstrate runtime switching between devices
+3. Create a GUI to prompt user to change the device during runtime based on user preference
+4. Analyze the device load and recommend user to switch to the most appropriate device to continue inference
+
+**Skills required/preferred:**
+Python or C++, Basic ML knowledge
+
+**Mentors:**
+Shivam Basia, Aishwarye Omer
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Easy
+
 ### 13. A general OpenVINO performance benchmarking suite for Vision-LLM models
 
 **Short description:**
