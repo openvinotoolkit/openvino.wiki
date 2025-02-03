@@ -140,45 +140,6 @@ Shivam Basia, Aishwarye Omer
 **Difficulty:**
 Easy
 
-### 13. A general OpenVINO performance benchmarking suite for Vision-LLM models
-
-**Short description:**
-The goal of this project is to provide a unified suite for OpenVINO Vision-Language model performance benchmarking for both uni-modal and joint-modal tasks. The benchmarking suite should include the following functions:
-1. Be able to load and convert the specific models from Huggingface: both PyTorch and OpenVINO IR models should be supported and probably compressed model as well (INT8) 
-2. Provide an accuracy checker for the model accuracy check
-3. Performance benchmarking scripts that work for unimodal/joint-modal tasks
-
-Resources:
-1. Models: 
-    1. FLAVA: https://huggingface.co/facebook/flava-full
-    2. CLIP: https://huggingface.co/openai/clip-vit-large-patch14
-2. Dataset: 
-    1. VQA: https://huggingface.co/tasks/visual-question-answering
-    2. STS: https://huggingface.co/tasks/sentence-similarity
-    3. Dataset: Public Multimodal Dataset (PMD)
-3. OpenVINO example for the CLIP model: https://docs.openvino.ai/2023.3/notebooks/228-clip-zero-shot-convert-with-output.html
-
-**Expected outcomes:**
-1. A Github repo as the code base
-    1. The repo should including the scripts for the above functionalities and work for at least two of the models, probably CLIP and FLAVA
-    2. Works for at least one task for each of the following modals
-        1. Vision tasks: zero-shot image classification for COCO dataset
-        2. Language tasks: need to identify which one would be the most appropriate, example task such as sentence similarity. Please refer to GLUE benchmark: https://gluebenchmark.com/
-        3. Joint-modal vision and language tasks: need to identify which one would be the most appropriate, for example, visual question answering
-2. A blog that provides an overview and step-by-step demo
-
-**Skills required/preferred:**
-Good understanding of transformer models and vision-LLM models. Has experience working with Huggingface LLM models is preferred. 
-
-**Mentors:**
-Junwen Wu, Helena Kloosterman
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium
-
 ### 14. Add time-series anomaly detection support to Anomalib
 
 **Short description:**
