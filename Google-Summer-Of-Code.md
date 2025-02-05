@@ -140,66 +140,6 @@ Shivam Basia, Aishwarye Omer
 **Difficulty:**
 Easy
 
-### 14. Add time-series anomaly detection support to Anomalib
-
-**Short description:**
-Anomalib currently only contains visual anomaly detection algorithms that operate in the image- and video domain. However, the principles of anomaly detection can be applied to other domains, such as audio, as well. The goal of this project is to add support for anomaly detection in 1D (time-series) data, such as audio signals. The following components would need to be added/modified to achieve time-series anomaly detection support: 
-- Pytorch-Lightning compatible dataset adapters for reading 1D-data 
-- At least 1 fully functional time-series anomaly detection model 
-- Metrics and visualization utilities for qualitative and quantitative evaluation of the model’s performance. 
-
-**Expected outcomes:**
-Time-series data adapters, 1D anomaly detection model, metrics and visualization utilities 
-
-**Skills required/preferred:**
-Basic ML knowledge, Signal processing basics, Python 
-
-**Mentors:**
-Dick Ameln, Samet Akcay, Ashwin Vaidya 
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium to hard depending on the steps the participant works on
-
-### 16. Synthetic Anomaly Generation for Threshold Selection and Model Evaluation in Anomalib 
-
-**Short description:**
-Anomalib is a Python library designed to facilitate visual anomaly detection research, where the task is to identify anomalous, or abnormal images in a dataset. While Anomalib’s models only need normal images during training, some examples of anomalous images are still needed in the validation and testing stages for threshold selection and model evaluation. In real-world use-cases however, anomalous samples may not be available at training time, preventing accurate computation of these metrics. 
-
-The purpose of this project is to create a synthetic anomaly generation module within  
-Anomalib that will allow researchers to generate a wide variety of synthetic anomalies for the purpose of selecting appropriate thresholds and evaluating anomaly detection models. 
-
-The project will involve the development of algorithms that can introduce anomalies into normal datasets in a controllable and scalable manner. These synthetic anomalies may range from simple, like noise injection, to complex, like generating contextually out-of-place objects using advanced generative models such as diffusion models. 
-
-Technical details:
-- Develop algorithms for generating different types of synthetic anomalies. 
-- Implement a user-friendly API within anomalib for generating and injecting synthetic anomalies into datasets. 
-- Ensure the module can be used with existing and future models within the Anomalib framework. 
-
-**Expected outcomes:**
-- A synthetic anomaly generation module fully integrated into the anomalib library. 
-- A guide and examples on using the synthetic anomaly generation module. 
-- A benchmarking report showcasing the effectiveness of different types of synthetic anomalies. 
-
-Optional Outcomes:
-- A potential research paper that introduces the module and its application in anomaly detection research. 
-
-**Skills required/preferred:**
-- Proficiency in Python and experience with deep learning libraries such as PyTorch Lightning. 
-- Solid understanding of machine/deep learning and basic understanding of generative models. 
-- Understanding of anomaly detection principles and experience with anomalib is a plus. 
-
-**Mentors:**
-Samet Akcay, Dick Ameln, Ashwin Vaidya 
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Hard
-
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
