@@ -94,7 +94,7 @@ Ria Cheruvu, Dmitriy Pastushenkov
 **Difficulty:**
 Medium
 
-### 3. Desktop Chat-Bot application
+### 3. Desktop Chat-Bot Application
 
 **Short description:**
 Neural Language Model can work locally without the internet. You will write your own Chatbot desktop cross-platform application using OpenVINO and Electron (or analogs). The Chatbot may be general or crafted to your needs (subject to the NLP model).
@@ -140,7 +140,7 @@ Shivam Basia, Aishwarye Omer
 **Difficulty:**
 Easy
 
-### OpenVINO AI PC Model training kit
+### OpenVINO AI PC Model Training Kit
 
 **Short description:**
 TBC
