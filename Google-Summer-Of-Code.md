@@ -140,6 +140,26 @@ Shivam Basia, Aishwarye Omer
 **Difficulty:**
 Easy
 
+### OpenVINO AI PC Model training kit
+
+**Short description:**
+TBC
+
+**Expected outcomes:**
+TBC
+
+**Skills required/preferred:**
+Python or C++, DL Model Training
+
+**Mentors:**
+Shivam Basia, Aishwarye Omer
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
