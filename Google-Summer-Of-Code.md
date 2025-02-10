@@ -271,10 +271,10 @@ Vision Language Models (VLMs) are foundational AI models capable of understandin
 
 **Expected outcomes:**
 * A survey of existing Fine-tuning methods for VLMs for object detection and hierarchical classification. 
-* Benchmarking of various fine-tuning approaches, including LoRA, QLoRA, and targeted layers training into the Openvino Training extensions (OTX)
-* Integrated dataset formats into OpenVino's Datumaro repo for seamless VLM dataset management. 
-* Optimized inference pipeline leveraging OpenVINO. 
-* XAI support for VLMs within the OpenVINO ecosystem to the OpenVino XAI Toolkit 
+* Benchmarking of various fine-tuning approaches, including LoRA, QLoRA, and targeted layers training into the [OpenVINO Training extensions (OTX)](https://github.com/openvinotoolkit/training_extensions)
+* Integrated dataset formats into [OpenVINO's Datumaro](https://github.com/openvinotoolkit/datumaro) repo for seamless VLM dataset management. 
+* Optimized inference pipeline leveraging [OpenVINO](https://github.com/openvinotoolkit/openvino). 
+* XAI support for VLMs within the OpenVINO ecosystem to the [OpenVINO XAI Toolkit](https://github.com/openvinotoolkit/openvino_xai)
 
 **Skills required/preferred:**
 * Python programming with experience in deep learning (pytorch and lightning) 
