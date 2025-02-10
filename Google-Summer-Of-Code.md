@@ -204,10 +204,10 @@ This project aims to enhance Anomalib by implementing state-of-the-art anomaly d
 Ashwin Vaidya, Dick Ameln, Samet Akcay
 
 **Size of project:**
-Medium to Hard
+350 hours
 
 **Difficulty:**
-350 hours
+Medium to hard
 
 ### 8. Refining Zero-Shot Object Segmentation by Combining Vision Foundation Models
 
@@ -322,6 +322,48 @@ Rajesh Gangireddy, Samet Akcay
 **Difficulty:**
 Medium
 
+### 12. Enable popular Keras hub GenAI/LLM pipelines for the OpenVINO backend in Keras 3 workflow and optimize
+
+**Short description:**
+Need to implement missed operations support in Keras 3 for the OpenVINO backend in order to run the required GenAI/LLM pipelines. Optimize enabled pipelines to reach the best performance metrics for them and outreach other backends (PyTorch, TensorFlow, JAX)
+
+**Expected outcomes:**
+Since Keras 3.8 release, we introduce prelimiary version of the OpenVINO backend for Keras 3 workflows. 
+The goal of this project is to select the most 2-3 popular GenAI/LLM pipelines from Keras Hub, enable and optimize them for OpenVINO backend.
+Some required operations can be missed so you need to implement missed operations support in Keras 3 for the OpenVINO backend in order to run the required GenAI/LLM pipelines. Optimize enabled pipelines to reach the best performance metrics for them and outreach other backends (PyTorch, TensorFlow, JAX).
+
+**Skills required/preferred:**
+well familiar with AI frameworks and tensor operations, approaches for GenAI/LLMs optimization like KV-cache, Lora adapters
+
+**Mentors:**
+Roman Kazantsev, Maxim Vafin, Anastasia Popova, Andrei Kochin
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium to hard
+
+### 12. Implement XLA plugin to run OpenVINO applications on any XLA supported devices (NVIDIA GPUs, FPGA, TPUs)
+
+**Short description:**
+Need to implement new OpenVINO plugin for which openvino.compile will convert OpenVINO IR into XLA representation (using HLO or MLIR dialect) and inference request will run the compiled blob on any XLA backend (GPUs, FPGA, TPUs). This feature will allow to infer models on CUDA GPUs, TPUs, FPGA devices using OpenVINO API.
+
+**Expected outcomes:**
+It should be new OpenVINO plugin with "XLA" name that is able to infer basic CNN and transformer models on NVidia GPUs, Google TPUs, etc.
+
+**Skills required/preferred:**
+well familiar with AI frameworks and tensor operations, understanding and experience with HLO/MLIR dialect, XLA C++ API.
+
+**Mentors:**
+Roman Kazantsev, Maxim Vafin, Anastasia Popova, Andrei Kochin
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
@@ -329,7 +371,7 @@ The projects below have already been implemented and are here just for reference
 ### 1. Train a DL model for synthetic data generation for model optimization
 
 **Short description:**
-In most cases, DL model optimization requires the presence of real data that the user should provide for the optimization method (e.g. quantization or pruning). However, it was noticed that such methods can perform quite well on synthetic data which are not even relevant to the use case. In this task, we will create a synthetic GAN or VAE-based DL model that is capable of generating synthetic images based on the text hints provided by the user. This data will be used to evaluate the 8-bit post-training quantization method on a wide range of Computer Vision models.
+In most cases, DL model optimization requires the presence of real data that the user should provide for the optimization method (e.g. quantization or pruning). However, it was noticed that such methods can perform quite well on synthetic data that are not even relevant to the use case. In this task, we will create a synthetic GAN or VAE-based DL model that is capable of generating synthetic images based on the text hints provided by the user. This data will be used to evaluate the 8-bit post-training quantization method on a wide range of Computer Vision models.
 
 **Expected outcomes:**
 DL model that generates synthetic data based on the text input.
