@@ -287,7 +287,7 @@ Vision Language Models (VLMs) are foundational AI models capable of understandin
 Rajesh Gangireddy, Laurens Hogeweg, Samet Akcay
 
 **Size of project:**
-
+350 hours
 
 **Difficulty:**
 Medium
