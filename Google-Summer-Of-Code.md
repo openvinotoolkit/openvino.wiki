@@ -140,7 +140,7 @@ Shivam Basia, Aishwarye Omer
 **Difficulty:**
 Easy
 
-### OpenVINO AI PC Model Training Kit
+### 5. OpenVINO AI PC Model Training Kit
 
 **Short description:**
 TBC
@@ -156,6 +156,26 @@ Shivam Basia, Aishwarye Omer
 
 **Size of project:**
 350 hours
+
+**Difficulty:**
+Medium
+
+### 6. Improve OpenVINO training extensions classification component by introducing DinoV2 architecture with DoRA
+
+**Short description:**
+OpenVINO training extensions (OTX) provide a diverse set of image classification models, but they lack manually refined solutions. Most of the models in OTX are imported from timm or torchvision as is. Also, currently, OTX finetunes all weights of the imported models, which is sub-optimal on a small number of datasets. This project aims to add into OTX a fast-to-train and accurate classification model (or a family of models) aiming to cover fine-tuning on a small or medium dataset scenario. The idea is to pick a compact transformer architecture and explore the accuracy/training time trade-off when utilizing DoRA and linear classification head fine-tuning. DinoV2 is an example of a transformer model to try in that scenario, but the scope is not necessarily limited to it (one can consider VLM image decoders, like SmolVLM and others).
+
+**Expected outcomes:**
+The training pipeline assumes that applying DoRA and linear fine-tuning is added to OTX and surpasses traditional whole-model fine-tuning on small/medium datasets.
+
+**Skills required/preferred:**
+ML basics, Python
+
+**Mentors:**
+Vladislav Sovrasov, Kirill Prokofiev
+
+**Size of project:**
+175 hours
 
 **Difficulty:**
 Medium
