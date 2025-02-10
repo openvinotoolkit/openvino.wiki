@@ -180,6 +180,148 @@ Vladislav Sovrasov, Kirill Prokofiev
 **Difficulty:**
 Medium
 
+### 7. Enhancing Anomalib with SOTA Anomaly Detection Benchmarks, Models and Evaluation Metrics
+
+**Short description:**
+This project aims to enhance Anomalib by implementing state-of-the-art anomaly detection models from both one-class and multi-class learning paradigms such as GLASS, GLAD and Dinomaly, while expanding the framework's benchmark capabilities across different domains. The work includes integrating recent advances in anomaly detection literature from various learning approaches, adding new benchmark datasets from industrial and medical domains, and implementing comprehensive evaluation metrics (e.g., mIoU-max, averaged mAD). These enhancements will make Anomalib a more comprehensive framework for real-world anomaly detection applications across different domains and use cases.
+
+**Expected outcomes:**
+* Implementation of SOTA anomaly detection models such as GLASS, GLAD and Dinomaly
+* Integration of new benchmark datasets from industrial and medical domains
+* Implementation of new evaluation metrics such as mIoU-max, averaged mAD
+* Comprehensive documentation and examples
+* Benchmark results and performance comparisons
+* Optimization for deployment readiness
+
+**Skills required/preferred:**
+* Strong Python programming skills
+* Experience with PyTorch, PyTorch Lightning and Anomalib (optional) frameworks
+* Understanding of anomaly detection principles and SOTA methods
+* Experience with testing and benchmarking ML models
+* Good software engineering practices
+
+**Mentors:**
+Ashwin Vaidya, Dick Ameln, Samet Akcay
+
+**Size of project:**
+Medium to Hard
+
+**Difficulty:**
+350 hours
+
+### 8. Refining Zero-Shot Object Segmentation by Combining Vision Foundation Models
+
+**Short description:**
+Visual Prompting is an advanced computer vision technique that enables object identification in images using reference examples, eliminating the need for labeled training data (zero-shot learning). This approach leverages powerful foundational models such as DINOv2 for feature extraction and Segment Anything Model (SAM) for precise object segmentation.
+The process involves matching object features across images to locate instances of the target object in unseen data. SAM is then used to generate segmentation masks. However, these masks often contain false positives or incomplete segmentations. To improve accuracy, filtering and merging techniques must be applied. Existing solutions are often dataset-specific, limiting their generalizability.
+The goal of this project is to develop a more effective and generalizable approach for refining segmentation masks across diverse datasets. The student will experiment with existing methods, evaluate different refinement strategies, and explore novel techniques to improve segmentation robustness.
+
+**Expected outcomes:**
+* A robust pipeline for refining object masks that generalize across datasets.
+* A benchmarking framework to evaluate different segmentation refinement strategies.
+* Potential integration with existing open-source vision repositories.
+
+**Skills required/preferred:**
+* Proficiency in Python and experience with deep learning frameworks like PyTorch.
+* Strong understanding of deep learning, computer vision, and self-supervised learning.
+* Familiarity with foundational vision models like DINOv2, SAM, and CLIP (optional but beneficial).
+
+**Mentors:**
+Daan Krol, Klaas Dijkstra, Samet Akcay
+
+**Size of project:**
+350 hours (175 hours possible)  
+
+**Difficulty:**
+Medium
+
+### 9. Interactive Multimodal Data Explorer: Leveraging Foundation Models for Dataset Exploration and Cleaning with Datumaro
+
+**Short description:**
+Large language-vision models and other multimodal models (CLIP, LLaVa, PaLM, GPT-4V) generate embeddings for their included modalities which are aligned during training. These embeddings have proven valuable for downstream tasks like detection and classification. This project aims to enhance Datumaro - an efficient dataset management library - by building interactive visualization tools for exploring these joint embeddings. Users will be able to navigate (pan, zoom, filter) the embedding space to gain insights into dataset structure and relationships between modalities. The project will leverage either modern web frameworks (React/Vue.js) or ML-specific frameworks (Streamlit/Gradio) to create an intuitive interface for data exploration, with additional functionality for basic annotation operations to identify and tag noisy or corrupt data. The Datumaro toolkit will handle core dataset operations while OTX will be used for feature computation.
+
+**Expected outcomes:**
+* Interactive web application integrated with Datumaro for dataset visualization and management 
+* Real-time exploration of joint embedding spaces through 3D visualization 
+* Integration with foundation models for embedding generation 
+* Basic annotation interface for data cleaning and tagging 
+* Documentation and example workflows within the Datumaro ecosystem
+
+**Skills required/preferred:**
+* Python programming with experience in ML/DL concepts 
+* Web development skills (React/Vue.js OR Streamlit/Gradio OR HTML/Javascript/D3)
+* Experience with data visualization libraries (D3.js, Plotly, etc.) 
+* Understanding of embedding spaces and dimensional reduction
+* Familiarity with dataset management concepts
+* Interest in learning Datumaro's architecture and capabilities
+
+**Mentors:**
+Laurens Hogeweg, Samet Akcay
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+### 10. Fine-tuning Vision Language Models (VLMs) for Object Detection and Hierarchical Classification using the OpenVINO Ecosystem
+
+**Short description:**
+Vision Language Models (VLMs) are foundational AI models capable of understanding and processing both visual and textual data. This project aims to fine-tune VLMs for object detection and hierarchical classification tasks, leveraging Intel Geti and the OpenVINO ecosystem. The project will explore different training methods, inference optimizations, dataset integrations, and if time permits, Explainable AI (XAI) enhancements. By enabling fine-tuning of VLMs on specific domains, this project will improve their adaptability and provide a structured approach to training VLMs with optimized memory usage and accuracy trade-offs. It will also contribute to dataset integration into Datumaro, making it easier for researchers to use public datasets, enhance OpenVINO inference optimizations for faster and more efficient VLM deployments, and extend XAI support for VLMs, improving transparency and interpretability.
+
+**Expected outcomes:**
+* A survey of existing Fine-tuning methods for VLMs for object detection and hierarchical classification. 
+* Benchmarking of various fine-tuning approaches, including LoRA, QLoRA, and targeted layers training into the Openvino Training extensions (OTX)
+* Integrated dataset formats into OpenVino's Datumaro repo for seamless VLM dataset management. 
+* Optimized inference pipeline leveraging OpenVINO. 
+* XAI support for VLMs within the OpenVINO ecosystem to the OpenVino XAI Toolkit 
+
+**Skills required/preferred:**
+* Python programming with experience in deep learning (pytorch and lightning) 
+* Experience with object detection and hierarchical classification.
+* Experience with Vision Language Models is preferred
+* Familiarity with quantization techniques 
+* Interest in learning and contributing to Datumaro, OTX, XAI and OpenVINO capabilities
+
+**Mentors:**
+Rajesh Gangireddy, Laurens Hogeweg, Samet Akcay
+
+**Size of project:**
+
+
+**Difficulty:**
+Medium
+
+### 11. Leveraging Large Foundation Models (LFMs) for Automated Annotation and Edge-Deployable Model Training with Human-In-Loop 
+
+**Short description:**
+The annotation process for large-scale datasets, particularly for tasks such as classification, object detection, and segmentation, is time-consuming and labor-intensive. Large Foundation Models (LFMs) offer powerful capabilities in generating annotations automatically, significantly reducing human effort. However, these models are often too large and computationally expensive for real-time edge deployment. This project aims to develop a framework that leverages LFMs for annotation while progressively distilling their knowledge into smaller, edge-deployable models. The system will also incorporate uncertainty estimation and active learning to ensure high-quality labels with minimal human intervention.
+
+Example flow: The first step involves leveraging LFMs to generate initial annotations for large datasets for a specific task (classification, object detection, or segmentation). To enhance reliability, predictions from LFMs can be combined with additional weak supervision sources or human in loop. Active learning techniques will be incorporated to prioritize uncertain or highly informative samples for human verification, ensuring efficient use of annotation effort. The system will track human corrections and use them to improve future annotation reliability by iteratively refining the uncertainty estimation models. Additionally, as the annotation loop progresses, the smaller model will be fine-tuned on corrected annotations, gradually improving its accuracy with minimal human intervention. Over time, the smaller model can take over the annotation process, reducing dependency on expensive LFMs while maintaining high-quality labels.
+
+**Expected outcomes:**
+* A scalable framework that automates annotation using LFMs while minimizing human effort.
+* A HITL framework where uncertain annotations are flagged for human verification. A simple UI can be useful for this, however, for experimentation, the annotations can also be corrected using ground truth (No UI required).
+* A robust uncertainty estimation and active learning pipeline to improve annotation quality.
+* Training pipelines for edge-deployable models in an active learning environment. 
+* A benchmarking study comparing manual annotation, LFM-only annotation, and the proposed AL-HITL approach in terms of accuracy, annotation speed, and human effort reduction.
+* Open-source repo, including example scripts (and possibly datasets) annotated using the system.
+
+**Skills required/preferred:**
+* Experience with deep learning frameworks such as PyTorch and Transformers.
+* Familiarity with Large Foundation Models (LFMs) and Active Learning techniques.
+* Understanding of uncertainty estimation in AI models
+* (Optional) Experience in developing simple web-based UI applications for interactive dataset annotation (e.g., using Gradio or Streamlit), leveraging existing work where applicable.
+
+**Mentors:**
+Rajesh Gangireddy, Samet Akcay
+
+**Size of project:**
+350 Hours
+
+**Difficulty:**
+Medium
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
