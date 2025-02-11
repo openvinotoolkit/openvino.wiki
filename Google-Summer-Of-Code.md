@@ -364,6 +364,33 @@ Roman Kazantsev, Maxim Vafin, Anastasia Popova, Andrei Kochin
 **Difficulty:**
 Hard
 
+### 14. Accelerating Inference of NNCF-Compressed LLMs with Triton
+
+**Short description:**
+Large Language Models (LLMs) require significant computational resources: memory, compute and power for efficient inference. The Neural Network Compression Framework (NNCF) enables model optimization via quantization and weight compression techniques, reducing memory and compute requirements. However, inference these compressed models efficiently across CPU, GPU and other hardware demands optimized execution kernels. Triton can solve this because it allows writing a kernel once and achieving portable and efficient execution on multiple different hardware platforms. This project aims to accelerate the inference performance of NNCF-compressed LLMs by leveraging "low-bit matmul" Triton kernels and providing capability to customize kernels for researching new compression algorithms. In this project, available open-source implementations of "low-bit matmul" Triton kernels such as: GemLite, Tinygemm, Marlin, Triton AutoGPTQ, etc., will be considered. Taking into account of the open-source implementations, the "low-bit matmul" Triton kernels will be implemented to support NNCF weight compression types: INT8, INT4, NF4, FP4 and dynamic INT8 group quantization. It will also be necessary to implement torch.compile compatibility, as one of the solutions is to use custom_op for calling the kernels.
+
+**Expected outcomes:**
+- Efficient inference of NNCF-compressed LLMs using Triton.
+- Performance benchmarks demonstrating acceleration improvements.
+- Pull request with the implementation of "low-bit matmul" Triton kernels in NNCF.
+
+**Skills required/preferred:**
+- Python
+- Understanding LLMs
+- Understanding model optimization techniques (NNCF)
+- Experience in writing Triton or CUDA (Optional) kernels
+- Experience with PyTorch, torch.compile
+- Performance Profiling
+
+**Mentors:**
+Alexander Suslov, Alexander Dokuchaev
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
