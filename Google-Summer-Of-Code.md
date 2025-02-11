@@ -103,12 +103,13 @@ Neural Language Model can work locally without the internet. You will write your
 - Desktop Chat-Bot application works without the internet
 - Project uses an NLP model
 - Project uses OpenVINO in Electron environment
+- Medium/OpenVINO blogs
 
 **Skills required/preferred:**
-JavaScript, Electron
+JavaScript, Electron, OpenVINO GenAI, Natural Language Processing
 
 **Mentors:**
-Nikolai Vishniakov, Alicja Miłoszewska
+Alicja Miłoszewska, Kirill Suvorov
 
 **Size of project:**
 175 hours
@@ -390,6 +391,33 @@ Alexander Suslov, Alexander Dokuchaev
 
 **Difficulty:**
 Medium to hard
+
+### 15. OpenVINO GenAI provider for LangChain
+
+**Short description:**
+LangChain is a framework for developing applications powered by language models. This project aims to create an OpenVINO GenAI extension for LangChain, enabling users to use OpenVINO as a backend for running language models. The contributor will need to learn how to develop extensions for LangChain and understand the OpenVINO GenAI API. 
+
+The project involves binding these components together to allow seamless integration of OpenVINO with LangChain, providing users with optimized performance for language model inference, as well as clear documentation for the exposed API. The final package should be published on PyPI under langchain-openvino.
+
+Useful links:
+- LangChain integrations documentation: [Contribute Integrations | 🦜️🔗 LangChain](https://python.langchain.com/docs/contributing/how_to/integrations/)
+- Expanding LangChain: [How-to guides | 🦜️🔗 LangChain](https://python.langchain.com/docs/how_to/#custom)
+- Already available providers for reference: [Providers | 🦜️🔗 LangChain](https://python.langchain.com/docs/integrations/providers/)
+
+**Expected outcomes:**
+A fully functional OpenVINO GenAI extension for LangChain, allowing users to run language models using OpenVINO as the backend, available for install with python -m pip install langchain-openvino.
+
+**Skills required/preferred:**
+Python, LLMs
+
+**Mentors:**
+Przemyslaw Wysocki, Anastasia Kuporosova
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
 
 ## Projects already implemented
 
