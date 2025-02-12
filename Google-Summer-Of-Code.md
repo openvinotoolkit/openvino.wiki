@@ -144,10 +144,21 @@ Easy
 ### 5. OpenVINO AI PC Model Training Kit
 
 **Short description:**
-TBC
+A lot of students/developers still use their laptops or free resources(Google Collabs/ Kaggle compute) for various Kaggle competitions, and other hackathons to train their ML model with a specific dataset. Building scalable training extensions for OpenVINO is the best way to pull developers to the OpenVINO framework. However, as AI PCs are rapidly evolving, developers do not need to invest in expensive resources to train their models; AI PCs' capabilities should be sufficient for the use case. Also, there are a lot of use cases where companies tend to predict their financial goals through time-series forecasting or tree-based models trained on their private datasets. Enabling training on their local AI PC will open doors for this many use cases.
+
+Similar to popular toolkits like CUDA, the OpenVINO stack can be utilized to enable training on the Intel XPUs by optimizing implementations of the operations commonly used in training machine learning models (tree-based and graph-based regressors/classifiers) and extend capabilities in deep learning models, such as convolutions, matrix multiplications, and other tensor operations.
+
+Currently, a pre-trained model(mostly trained on a GPU) gets converted to OpenVINO IR files through OpenVINO Converter(OVC) and then quantized using NNCF. Then inferencing gets implemented with that quantized file model which takes a significant amount of time and code implementation if we want to move an existing application using that model.
+
+So, we want to create an OpenVINO training wrapper on top of PyTorch/TensorFlow/sci-kit-learn to directly use the OpenVINO as a backend to optimize the training through more efficient hardware. The model will be trained using AI PC XPU. Therefore, with minimum code changes and less training time, the application can be moved to use the OpenVINO framework thereby reducing latency and increasing throughput.
 
 **Expected outcomes:**
-TBC
+After the project is finished, what would be delivered by the contributor e.g. 
+
+* OpenVINO training wrapper on top of Pytorch/ Tensorflow/sci-kit
+* Enable support for better hyperparameter tuning while training on AI PC through OpenVINO
+* A model trained with AI PC using the wrapper and OpenVINO as a backend framework
+* Enable inference with the above model using the OpenVINO benchmark app on an AI PC
 
 **Skills required/preferred:**
 Python or C++, DL Model Training
