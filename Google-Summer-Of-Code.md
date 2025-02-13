@@ -430,6 +430,26 @@ Przemyslaw Wysocki, Anastasia Kuporosova
 **Difficulty:**
 Medium
 
+### 16. Traffic Intersection Monitoring System with OpenVINO
+
+**Short description:**
+The Traffic Intersection Monitoring System leverages object detection algorithms to identify vehicles, bicycles, and pedestrians in real-time. This system provides statistics on traffic and pedestrian flow at intersections and can trigger alarms for traffic violations such as running red lights. The project involves implementing object detection algorithms with OpenVINO, developing post-processing algorithms for traffic violation detection, and creating a GUI using Qt.
+
+**Expected outcomes:**
+A fully functional traffic intersection monitoring system.
+
+**Skills required/preferred:**
+Python, C++, QT, Computer Vision
+
+**Mentors:**
+Dan Qiu, Yiwei Lee
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
