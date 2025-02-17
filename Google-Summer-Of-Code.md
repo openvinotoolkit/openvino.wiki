@@ -50,6 +50,8 @@ Your application should consist of the following parts:
 
 Proposal examples can be found [here](https://google.github.io/gsocguides/student/proposal-example-1) and [here](https://google.github.io/gsocguides/student/proposal-example-2). Please get in touch with us early to discuss your application with the mentor.
 
+The proposal must be uploaded to the GSoC website during the GSoC contributor application period (according to the dates in [timeline](https://developers.google.com/open-source/gsoc/timeline)).
+
 ## Project ideas for 2025
 
 ### 1. Gesture Control with OpenVINO
