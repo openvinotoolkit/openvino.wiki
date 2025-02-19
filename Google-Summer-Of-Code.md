@@ -418,7 +418,7 @@ Useful links:
 - Already available providers for reference: [Providers | 🦜️🔗 LangChain](https://python.langchain.com/docs/integrations/providers/)
 
 **Expected outcomes:**
-A fully functional OpenVINO GenAI extension for LangChain, allowing users to run language models using OpenVINO as the backend, available for install with python -m pip install langchain-openvino.
+A fully functional OpenVINO GenAI extension for LangChain, allowing users to run language models using OpenVINO as the backend. It should also be delivered in form of a Python wheel.
 
 **Skills required/preferred:**
 Python, LLMs
