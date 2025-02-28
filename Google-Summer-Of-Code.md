@@ -54,11 +54,11 @@ The proposal must be uploaded to the GSoC website during the GSoC contributor ap
 
 ## Project ideas for 2025
 
-All project ideas for 2025 can be found [here](Project ideas for 2025).
+All project ideas for 2025 can be found [[here|Project ideas for 2025]].
 
 ## Projects already implemented (2022-2024)
 
-Projects implemented in the past can be found [here](OpenVINO at Google Summer Of Code in the past)
+Projects implemented in the past can be found [[here|OpenVINO at Google Summer Of Code in the past]].
 
 ## Contribution guidelines
 
