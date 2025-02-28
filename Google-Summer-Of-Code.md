@@ -452,6 +452,104 @@ Dan Qiu, Yiwei Lee
 **Difficulty:**
 Medium
 
+### 17. Optimized Serving endpoint for classic machine learning model training and inference
+
+**Short description:**
+Classic machine learning algorithms play an important role in AI applications. The goal of this project is to create a serving endpoint inside of the OpenVINO Model Server that would perform machine learning model training based on the data sets and algorithm type received in the request. The training would be performed inside a [custom python script](https://github.com/openvinotoolkit/model_server/blob/main/docs/python_support/reference.md) employing scikit-learn with [onedal](https://github.com/uxlfoundation/scikit-learn-intelex) performance optimization. The response of the training request would be the model in onnx format. 
+
+Such a training model would be stored in a versioned structure of models and exported for inference also using the OpenVINO Model Server. ONNX models are supported. 
+
+The advantages of the project would be: 
+- Delegation of the training and inference for ML models and make the client application simpler and to protect the model 
+- Performance acceleration on CPU and option to delegate execution to Intel GPU
+
+**Expected outcomes:**
+Serving endpoint for training ML models. Inference serving deployment of trained ML models. Examples how to use and evaluate the endpoints.
+
+**Skills required/preferred:**
+Python, scikit-learn, classical machine learning algorithms 
+
+**Mentors:**
+Dariusz Trawinski, Milosz Zeglarski
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+### 18. Multimodal embeddings based on OVMS 
+
+**Short description:**
+Multimodal embeddings model can also compare semantically text with other information types like image, video, audio. They play an important role in AI applications with searching, sorting, classification and many more functions. 
+
+The idea of this project is to simplify and optimized calculating the embeddings for various data types by exposing dedicated REST API endpoints in the OpenVINO Model Server. The proposal is to combine the benefits of [transformers library for data preprocessing](https://huggingface.co/docs/transformers/en/main_classes/processors) with OpenVINO Runtime for inference execution. In the scope would be creating a[ Mediapipe graph](https://github.com/openvinotoolkit/model_server/blob/main/docs/mediapipe.md) with the following nodes: 
+- [Python based](https://github.com/openvinotoolkit/model_server/blob/main/docs/python_support/reference.md) preprocessing steps to transform arbitrary type of data like images, audio, and video to the formats accepted by the AI Models 
+- Inference execution with the model exported from HuggingFace hub 
+
+Such an endpoint would combine the flexibility of accepting multiple data formats with execution efficiency. 
+
+As part of demonstrating this functionality would be creating a sample application for searching images based on the user prompt. That would include populating the vector db with embeddings calculated for the images in the local folder and a retrieval operation that compares image embeddings with text embeddings (already supported in OpenVINO Model Server)
+
+**Expected outcomes:**
+Image, Audio, and Video embeddings serving endpoints implemented in OpenVINO Model Server as a graph with python preprocessing and OpenVINO inference execution. An application performing image search based on user prompt.
+
+**Skills required/preferred:**
+Python, langchain, transformers
+
+**Mentors:**
+Dariusz Trawinski, Damian Kalinowski
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+### 19. Object tracking in MP with OpenVINO inference 
+
+**Short description:**
+Tracking the objects in a video stream is an important use case. It combines an object detection model with a tracking algorithm that analyzes a whole sequence of images. The current state-of-the-art algorithm is [ByteTrack](https://arxiv.org/abs/2110.06864). 
+
+The goal of the project is to implement [the ByteTrack algorithm](https://github.com/ifzhang/ByteTrack) as a MediaPipe graph that could delegate inference execution to the OpenVINO inference calculator. This graph could be deployed in the OpenVINO Model Server and deployed for serving. A sample application adopting KServer API would send the stream of images and would get the information about the tracked objects in the stream.
+
+**Expected outcomes:**
+MediaPipe graphs with the calculator implementation for ByteTrack algorithm with yolo models.
+
+**Skills required/preferred:**
+ C++ (for writing calculator), Python(for writing client)  MediaPipe
+
+**Mentors:**
+Dariusz Trawinski, Damian Kalinowski
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+### 20. Demonstrating integration of open-webui with OpenVINO Model Server 
+
+**Short description:**
+[Open-WebUI](https://github.com/open-webui/open-webui) is a very popular component that provides a user interface to generative models. It supports use cases related to text generation, RAG, image generation, and many more. It also supports integration with remote execution servings compatible with standard APIs like OpenAI for chat completions and image generation.  
+
+The goal of this project is the integrate open-webui with [OpenVINO Model Server](https://github.com/openvinotoolkit/model_server). It would include instructions for deploying the serving with a set of models and configuring open-webui to delegate generation to the serving endpoints.
+
+**Expected outcomes:**
+Receipt for deploying open-web with an instance of OpenVINO Model Server including chat, RAG and image generation. Reporting usability experience and gaps analysis.
+
+**Skills required/preferred:**
+Python, LLMs
+
+**Mentors:**
+Dariusz Trawinski, Milosz Zeglarski
+
+**Size of project:**
+90 hours
+
+**Difficulty:**
+Medium
+
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
