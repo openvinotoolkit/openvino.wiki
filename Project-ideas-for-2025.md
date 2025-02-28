@@ -494,4 +494,4 @@ Dariusz Trawinski, Milosz Zeglarski
 90 hours
 
 **Difficulty:**
-Easy to Medium
+Easy to medium
