@@ -1,5 +1,3 @@
-# OpenVINO at Google Summer Of Code (2022-2024)
-
 ## Projects already implemented
 
 The projects below have already been implemented and are here just for reference. **Don't select any project below for your application.**
