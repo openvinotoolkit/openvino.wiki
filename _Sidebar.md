@@ -3,6 +3,7 @@
     * [[Getting started|GettingStarted]]
     * [[Contribute|Contribute]]
         * [[Google Summer of Code|Google Summer of Code]]
+            * [[Projects already implemented|Projects already implemented]]
 * [[How to build|https://github.com/openvinotoolkit/openvino/wiki#how-to-build]]
     * [[Building for different OSes|BuildingCode]]
     * [[Building documentation|BuildingDocumentation]]
