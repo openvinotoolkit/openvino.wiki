@@ -1,4 +1,4 @@
-# OpenVINO at Google Summer Of Code so far
+# OpenVINO at Google Summer Of Code (2022-2024)
 
 ## Projects already implemented
 
