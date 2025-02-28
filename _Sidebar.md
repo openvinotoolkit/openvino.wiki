@@ -3,6 +3,7 @@
     * [[Getting started|GettingStarted]]
     * [[Contribute|Contribute]]
         * [[Google Summer of Code|Google Summer of Code]]
+            * [[Project ideas for 2025|Project ideas for 2025]]
             * [[Projects already implemented (2022-2024)|OpenVINO at Google Summer Of Code in the past]]
 * [[How to build|https://github.com/openvinotoolkit/openvino/wiki#how-to-build]]
     * [[Building for different OSes|BuildingCode]]
