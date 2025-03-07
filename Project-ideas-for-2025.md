@@ -496,7 +496,7 @@ Dariusz Trawinski, Milosz Zeglarski
 **Difficulty:**
 Easy to medium
 
-# 21. Improving OpenVINO Test Drive RAG 
+### 21. Improving OpenVINO Test Drive RAG 
 
 **Short description:**
 OpenVINO Test Drive allows users to quickly and easily test a variety of GenAI models like image generation, whisper and text generation.
