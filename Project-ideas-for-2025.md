@@ -495,3 +495,27 @@ Dariusz Trawinski, Milosz Zeglarski
 
 **Difficulty:**
 Easy to medium
+
+# 21. Improving OpenVINO Test Drive RAG 
+
+**Short description:**
+OpenVINO Test Drive allows users to quickly and easily test a variety of GenAI models like image generation, whisper and text generation.
+Although text generation models do a good job of answering questions, they often lack crucial domain-specific knowledge.
+RAG (retrieval-augmented generation) aims to solve this issue by allowing the user to supply this knowledge to the model. 
+OpenVINO Test Drive has a basic RAG implementation. However, the quality of the output can be greatly improved by preprocessing documents.
+This project will explore and develop a more sophisticated RAG implementation to be implemented into the OpenVINO Test Drive.
+
+**Expected outcomes:**
+Implementation of a more sophisticated RAG into OpenVINO Test Drive.
+
+**Skills required/preferred:**
+Dart, Flutter, Langchain, OpenVINO
+
+**Mentors:**
+Ronald Hecker, Arend Jan Kramer
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
