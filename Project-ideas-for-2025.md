@@ -34,7 +34,7 @@ People use messengers daily not just for communication, but also for reading new
 Python or C++, LLMs, RAG, UI/Qt
 
 **Mentors:**
-Ria Cheruvu, Dmitriy Pastushenkov
+Dmitriy Pastushenkov, Ethan Yang
 
 **Size of project:**
 350 hours
