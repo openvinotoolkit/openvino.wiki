@@ -50,7 +50,7 @@ Your application should consist of the following parts:
 
 Proposal examples can be found [here](https://google.github.io/gsocguides/student/proposal-example-1) and [here](https://google.github.io/gsocguides/student/proposal-example-2). Please get in touch with us early to discuss your application with the mentor.
 
-The proposal must be uploaded to the GSoC website during the GSoC contributor application period (according to the dates in [timeline](https://developers.google.com/open-source/gsoc/timeline)).
+The proposal must be uploaded to the GSoC website **during the GSoC contributor application period** (according to the dates in [timeline](https://developers.google.com/open-source/gsoc/timeline)) and **have the same name as the project** (that will prevent your submission from being missed).
 
 ## Project ideas for 2025
 
