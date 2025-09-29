@@ -1,4 +1,4 @@
-Below you can find all project ideas for the current year.
+# The ideas below are from 2025 and haven't been verified yet. Please wait for the official idea list for 2026.
 
 ### 1. Gesture Control with OpenVINO
 
