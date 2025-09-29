@@ -514,3 +514,63 @@ Medium to hard
 
 **The result:**
 [Code](https://github.com/openvinotoolkit/openvino/pull/25674) | [Article](https://medium.com/openvino-toolkit/my-journey-with-google-summer-of-code-2024-enhancing-openvino-for-risc-v-devices-b69568426aff)
+
+### 17. Gesture Control with OpenVINO
+
+**Short description:**
+The MediaPipe Gesture Recognizer task lets you recognize hand gestures in real-time and provides the recognized hand gesture results along with the landmarks of the detected hands. You can use this task to recognize specific hand gestures from a user and invoke application features that correspond to those gestures. This project asks you to port MediaPipe Gesture Recognizer to OpenVINO and create a local gesture control system on a monitor. You can also customize the models in this pipeline according to task requirements.
+
+**Expected outcomes:**
+A gesture control system over the monitor
+
+**Skills required/preferred:**
+Python, C++, Computer Vision
+
+**Mentors:**
+Ethan Yang, Zhuo Wu
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[vijaykr458](https://github.com/vijaykr458)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/openvino_build_deploy/pull/393) | [Article](https://medium.com/openvino-toolkit/building-a-gesture-control-system-with-openvino-my-google-summer-of-code-2025-journey-d82866026887)
+
+### 18. OpenVINO Messenger AI-Assistant for an AI PC 
+
+**Short description:**
+People use messengers daily not just for communication, but also for reading news and gathering information on a variety of topics by subscribing to channels. For any popular messenger implement a Desktop AI-Assistant for AI PC, which can read messages from a specified time interval and use Retrieval-augmented Generation (RAG) to enhance the local Language Model (LLM) with this private data, providing useful information such as a daily digest. Users should be able to interact with the OpenVINO Messenger AI Assistant to ask questions related to any discussions extracted from the messenger.  
+
+**Expected outcomes:**
+- A standalone desktop application capable of retrieving messages from popular messaging platforms, such as by using API access. 
+- The project incorporates OpenVINO, utilizing a local Language Model (LLM) and Retrieval-augmented Generation (RAG) technique, running on AI PC integrated GPU. 
+- The application features a user interface that allows interaction with the local LLM to generate valuable output. 
+
+**Skills required/preferred:**
+Python or C++, LLMs, RAG, UI/Qt
+
+**Mentors:**
+Dmitriy Pastushenkov, Ethan Yang
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[siddhant-0707](https://github.com/siddhant-0707)
+
+**The result:**
+[Code](https://github.com/siddhant-0707/openvino_messenger_assistant) | [Article](https://medium.com/openvino-toolkit/building-openvino-messenger-ai-assistant-for-ai-pc-30b29ed4f8b2)
