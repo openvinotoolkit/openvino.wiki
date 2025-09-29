@@ -573,7 +573,7 @@ Medium
 [siddhant-0707](https://github.com/siddhant-0707)
 
 **The result:**
-[Code](https://github.com/siddhant-0707/openvino_messenger_assistant) | [Article](https://medium.com/openvino-toolkit/building-openvino-messenger-ai-assistant-for-ai-pc-30b29ed4f8b2)
+[Code](https://github.com/siddhant-0707/openvino_messenger_assistant) | [Report](https://github.com/siddhant-0707/openvino_messenger_assistant/blob/main/docs/FINAL_REPORT.md) [Article](https://medium.com/openvino-toolkit/building-openvino-messenger-ai-assistant-for-ai-pc-30b29ed4f8b2)
 
 ### 19. OpenVINO AI PC Model Training Kit
 
@@ -748,43 +748,7 @@ Medium to hard
 [Mohamed-Ashraf273](https://github.com/Mohamed-Ashraf273)
 
 **The result:**
-[Code](https://github.com/keras-team/keras-hub/pull/2350) | [Article](https://medium.com/openvino-toolkit/gsoc-2025-enabling-genai-models-gemma-mistral-gpt-2-in-keras-hub-using-openvinos-backend-cc84c828e53e)
-
-### 23. OpenVINO GenAI provider for LangChain
-
-**Short description:**
-LangChain is a framework for developing applications powered by language models. This project aims to create an OpenVINO GenAI extension for LangChain, enabling users to use OpenVINO as a backend for running language models. The contributor will need to learn how to develop extensions for LangChain and understand the OpenVINO GenAI API. 
-
-The project involves binding these components together to allow seamless integration of OpenVINO with LangChain, providing users with optimized performance for language model inference, as well as clear documentation for the exposed API. The final package should be published on PyPI under langchain-openvino.
-
-Useful links:
-- LangChain integrations documentation: [Contribute Integrations | 🦜️🔗 LangChain](https://python.langchain.com/docs/contributing/how_to/integrations/)
-- Expanding LangChain: [How-to guides | 🦜️🔗 LangChain](https://python.langchain.com/docs/how_to/#custom)
-- Already available providers for reference: [Providers | 🦜️🔗 LangChain](https://python.langchain.com/docs/integrations/providers/)
-
-**Expected outcomes:**
-A fully functional OpenVINO GenAI extension for LangChain, allowing users to run language models using OpenVINO as the backend. It should also be delivered in form of a Python wheel.
-
-**Skills required/preferred:**
-Python, LLMs
-
-**Mentors:**
-Przemyslaw Wysocki, Anastasia Kuporosova
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Medium
-
-**Year:**
-2025
-
-**Implemented by:**
-[11happy](https://github.com/11happy)
-
-**The result:**
-[Code](https://github.com/11happy/langchain-openvino) | [Article](https://medium.com/openvino-toolkit/my-journey-into-google-summer-of-code-from-compiler-curiosity-to-gsoc-contributor-00f333eb28e0)
+[Code](https://github.com/keras-team/keras-hub/pull/2350) | [Report](https://gist.github.com/Mohamed-Ashraf273/b30b687ce9966035bf39961cc313c49e) | [Article](https://medium.com/openvino-toolkit/gsoc-2025-enabling-genai-models-gemma-mistral-gpt-2-in-keras-hub-using-openvinos-backend-cc84c828e53e)
 
 ### 24. Traffic Intersection Monitoring System with OpenVINO
 
@@ -917,3 +881,39 @@ Easy to medium
 
 **The result:**
 [Code](https://github.com/openvinotoolkit/model_server/pull/3631) | [Article](https://medium.com/openvino-toolkit/google-summer-of-code-demonstrating-integration-of-open-webui-with-openvino-model-server-2b7b11a7a5b8)
+
+### 28. OpenVINO GenAI provider for LangChain
+
+**Short description:**
+LangChain is a framework for developing applications powered by language models. This project aims to create an OpenVINO GenAI extension for LangChain, enabling users to use OpenVINO as a backend for running language models. The contributor will need to learn how to develop extensions for LangChain and understand the OpenVINO GenAI API. 
+
+The project involves binding these components together to allow seamless integration of OpenVINO with LangChain, providing users with optimized performance for language model inference, as well as clear documentation for the exposed API. The final package should be published on PyPI under langchain-openvino.
+
+Useful links:
+- LangChain integrations documentation: [Contribute Integrations | 🦜️🔗 LangChain](https://python.langchain.com/docs/contributing/how_to/integrations/)
+- Expanding LangChain: [How-to guides | 🦜️🔗 LangChain](https://python.langchain.com/docs/how_to/#custom)
+- Already available providers for reference: [Providers | 🦜️🔗 LangChain](https://python.langchain.com/docs/integrations/providers/)
+
+**Expected outcomes:**
+A fully functional OpenVINO GenAI extension for LangChain, allowing users to run language models using OpenVINO as the backend. It should also be delivered in form of a Python wheel.
+
+**Skills required/preferred:**
+Python, LLMs
+
+**Mentors:**
+Przemyslaw Wysocki, Anastasia Kuporosova
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[11happy](https://github.com/11happy)
+
+**The result:**
+[Code](https://github.com/11happy/langchain-openvino) | [Article](https://medium.com/openvino-toolkit/my-journey-into-google-summer-of-code-from-compiler-curiosity-to-gsoc-contributor-00f333eb28e0)
