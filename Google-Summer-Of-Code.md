@@ -52,11 +52,11 @@ Proposal examples can be found [here](https://google.github.io/gsocguides/studen
 
 The proposal must be uploaded to the GSoC website **during the GSoC contributor application period** (according to the dates in [timeline](https://developers.google.com/open-source/gsoc/timeline)) and **have the same name as the project** (that will prevent your submission from being missed).
 
-## Project ideas for 2025
+## Project ideas for 2026
 
-All project ideas for 2025 can be found [[here|Project ideas for 2025]].
+All project ideas for 2026 can be found [[here|Project ideas for 2026]].
 
-## Projects already implemented (2022-2024)
+## Projects already implemented (2022-2025)
 
 Projects implemented in the past can be found [[here|OpenVINO at Google Summer Of Code in the past]].
 
