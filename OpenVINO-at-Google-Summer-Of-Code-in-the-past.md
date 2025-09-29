@@ -574,3 +574,346 @@ Medium
 
 **The result:**
 [Code](https://github.com/siddhant-0707/openvino_messenger_assistant) | [Article](https://medium.com/openvino-toolkit/building-openvino-messenger-ai-assistant-for-ai-pc-30b29ed4f8b2)
+
+### 19. OpenVINO AI PC Model Training Kit
+
+**Short description:**
+A lot of students/developers still use their laptops or free resources(Google Collabs/ Kaggle compute) for various Kaggle competitions, and other hackathons to train their ML model with a specific dataset. Building scalable training extensions for OpenVINO is the best way to pull developers to the OpenVINO framework. However, as AI PCs are rapidly evolving, developers do not need to invest in expensive resources to train their models; AI PCs' capabilities should be sufficient for the use case. Also, there are a lot of use cases where companies tend to predict their financial goals through time-series forecasting or tree-based models trained on their private datasets. Enabling training on their local AI PC will open doors for this many use cases.
+
+Similar to popular toolkits like CUDA, the OpenVINO stack can be utilized to enable training on the Intel XPUs by optimizing implementations of the operations commonly used in training machine learning models (tree-based and graph-based regressors/classifiers) and extend capabilities in deep learning models, such as convolutions, matrix multiplications, and other tensor operations.
+
+Currently, a pre-trained model(mostly trained on a GPU) gets converted to OpenVINO IR files through OpenVINO Converter(OVC) and then quantized using NNCF. Then inferencing gets implemented with that quantized file model which takes a significant amount of time and code implementation if we want to move an existing application using that model.
+
+So, we want to create an OpenVINO training wrapper on top of PyTorch/TensorFlow/sci-kit-learn to directly use the OpenVINO as a backend to optimize the training through more efficient hardware. The model will be trained using AI PC XPU. Therefore, with minimum code changes and less training time, the application can be moved to use the OpenVINO framework thereby reducing latency and increasing throughput.
+
+**Expected outcomes:**
+After the project is finished, what would be delivered by the contributor e.g. 
+
+* OpenVINO training wrapper on top of Pytorch/ Tensorflow/sci-kit
+* Enable support for better hyperparameter tuning while training on AI PC through OpenVINO
+* A model trained with AI PC using the wrapper and OpenVINO as a backend framework
+* Enable inference with the above model using the OpenVINO benchmark app on an AI PC
+
+**Skills required/preferred:**
+Python or C++, DL Model Training
+
+**Mentors:**
+Shivam Basia, Aishwarye Omer
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[leoheim](https://github.com/leoheim)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/openvino_contrib/pull/989) | [Article](https://medium.com/openvino-toolkit/my-google-summer-of-code-journey-with-openvino-ai-pc-model-training-kit-7dd5a9b436b0)
+
+### 20. Improve OpenVINO training extensions classification component by introducing DinoV2 architecture with DoRA
+
+**Short description:**
+OpenVINO training extensions (OTX) provide a diverse set of image classification models, but they lack manually refined solutions. Most of the models in OTX are imported from timm or torchvision as is. Also, currently, OTX finetunes all weights of the imported models, which is sub-optimal on a small number of datasets. This project aims to add into OTX a fast-to-train and accurate classification model (or a family of models) aiming to cover fine-tuning on a small or medium dataset scenario. The idea is to pick a compact transformer architecture and explore the accuracy/training time trade-off when utilizing DoRA and linear classification head fine-tuning. DinoV2 is an example of a transformer model to try in that scenario, but the scope is not necessarily limited to it (one can consider VLM image decoders, like SmolVLM and others).
+
+**Expected outcomes:**
+The training pipeline assumes that applying DoRA and linear fine-tuning is added to OTX and surpasses traditional whole-model fine-tuning on small/medium datasets.
+
+**Skills required/preferred:**
+ML basics, Python
+
+**Mentors:**
+Vladislav Sovrasov, Kirill Prokofiev
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[gyuilLim](https://github.com/gyuilLim)
+
+**The result:**
+[Code](https://github.com/gyuilLim/GSoC_2025) | [Article](https://medium.com/openvino-toolkit/google-summer-of-code-2025-improve-otx-classification-via-peft-and-transformer-backbone-7736cbdaaf81)
+
+### 21. Enhancing Anomalib with SOTA Anomaly Detection Benchmarks, Models and Evaluation Metrics
+
+**Short description:**
+This project aims to enhance Anomalib by implementing state-of-the-art anomaly detection models from both one-class and multi-class learning paradigms such as GLASS, GLAD and Dinomaly, while expanding the framework's benchmark capabilities across different domains. The work includes integrating recent advances in anomaly detection literature from various learning approaches, adding new benchmark datasets from industrial and medical domains, and implementing comprehensive evaluation metrics (e.g., mIoU-max, averaged mAD). These enhancements will make Anomalib a more comprehensive framework for real-world anomaly detection applications across different domains and use cases.
+
+**Expected outcomes:**
+* Implementation of SOTA anomaly detection models such as GLASS, GLAD and Dinomaly
+* Integration of new benchmark datasets from industrial and medical domains
+* Implementation of new evaluation metrics such as mIoU-max, averaged mAD
+* Comprehensive documentation and examples
+* Benchmark results and performance comparisons
+* Optimization for deployment readiness
+
+**Skills required/preferred:**
+* Strong Python programming skills
+* Experience with PyTorch, PyTorch Lightning and Anomalib (optional) frameworks
+* Understanding of anomaly detection principles and SOTA methods
+* Experience with testing and benchmarking ML models
+* Good software engineering practices
+
+**Mentors:**
+Ashwin Vaidya, Dick Ameln, Samet Akcay
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
+**Year:**
+2025
+
+**Implemented by:**
+[code-dev05](https://github.com/code-dev05)
+
+**The result:**
+[Code](https://github.com/open-edge-platform/anomalib/pull/2629) | [Article](https://medium.com/openvino-toolkit/my-journey-through-gsoc-2025-9c20cb101ad1)
+
+### 22. Fine-tuning Vision Language Models (VLMs) for Object Detection and Hierarchical Classification using the OpenVINO Ecosystem
+
+**Short description:**
+Vision Language Models (VLMs) are foundational AI models capable of understanding and processing both visual and textual data. This project aims to fine-tune VLMs for object detection and hierarchical classification tasks, leveraging Intel Geti and the OpenVINO ecosystem. The project will explore different training methods, inference optimizations, dataset integrations, and if time permits, Explainable AI (XAI) enhancements. By enabling fine-tuning of VLMs on specific domains, this project will improve their adaptability and provide a structured approach to training VLMs with optimized memory usage and accuracy trade-offs. It will also contribute to dataset integration into Datumaro, making it easier for researchers to use public datasets, enhance OpenVINO inference optimizations for faster and more efficient VLM deployments, and extend XAI support for VLMs, improving transparency and interpretability.
+
+**Expected outcomes:**
+* A survey of existing Fine-tuning methods for VLMs for object detection and hierarchical classification. 
+* Benchmarking of various fine-tuning approaches, including LoRA, QLoRA, and targeted layers training into the [OpenVINO Training extensions (OTX)](https://github.com/openvinotoolkit/training_extensions)
+* Integrated dataset formats into [OpenVINO's Datumaro](https://github.com/openvinotoolkit/datumaro) repo for seamless VLM dataset management. 
+* Optimized inference pipeline leveraging [OpenVINO](https://github.com/openvinotoolkit/openvino). 
+* XAI support for VLMs within the OpenVINO ecosystem to the [OpenVINO XAI Toolkit](https://github.com/openvinotoolkit/openvino_xai)
+
+**Skills required/preferred:**
+* Python programming with experience in deep learning (pytorch and lightning) 
+* Experience with object detection and hierarchical classification.
+* Experience with Vision Language Models is preferred
+* Familiarity with quantization techniques 
+* Interest in learning and contributing to Datumaro, OTX, XAI and OpenVINO capabilities
+
+**Mentors:**
+Rajesh Gangireddy, Laurens Hogeweg, Samet Akcay
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+Jiayu Li
+
+**The result:**
+[Article](https://medium.com/openvino-toolkit/my-gsoc-2025-journey-with-openvino-fine-tuning-vision-language-models-for-hierarchical-ca1fb5ab24c0)
+
+### 23. Enable popular Keras hub GenAI/LLM pipelines for the OpenVINO backend in Keras 3 workflow and optimize
+
+**Short description:**
+Need to implement missed operations support in Keras 3 for the OpenVINO backend in order to run the required GenAI/LLM pipelines. Optimize enabled pipelines to reach the best performance metrics for them and outreach other backends (PyTorch, TensorFlow, JAX)
+
+**Expected outcomes:**
+Since Keras 3.8 release, we introduce prelimiary version of the OpenVINO backend for Keras 3 workflows. 
+The goal of this project is to select the most 2-3 popular GenAI/LLM pipelines from Keras Hub, enable and optimize them for OpenVINO backend.
+Some required operations can be missed so you need to implement missed operations support in Keras 3 for the OpenVINO backend in order to run the required GenAI/LLM pipelines. Optimize enabled pipelines to reach the best performance metrics for them and outreach other backends (PyTorch, TensorFlow, JAX).
+
+**Skills required/preferred:**
+well familiar with AI frameworks and tensor operations, approaches for GenAI/LLMs optimization like KV-cache, Lora adapters
+
+**Mentors:**
+Roman Kazantsev, Maxim Vafin, Anastasia Popova
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium to hard
+
+**Year:**
+2025
+
+**Implemented by:**
+[Mohamed-Ashraf273](https://github.com/Mohamed-Ashraf273)
+
+**The result:**
+[Code](https://github.com/keras-team/keras-hub/pull/2350) | [Article](https://medium.com/openvino-toolkit/gsoc-2025-enabling-genai-models-gemma-mistral-gpt-2-in-keras-hub-using-openvinos-backend-cc84c828e53e)
+
+### 23. OpenVINO GenAI provider for LangChain
+
+**Short description:**
+LangChain is a framework for developing applications powered by language models. This project aims to create an OpenVINO GenAI extension for LangChain, enabling users to use OpenVINO as a backend for running language models. The contributor will need to learn how to develop extensions for LangChain and understand the OpenVINO GenAI API. 
+
+The project involves binding these components together to allow seamless integration of OpenVINO with LangChain, providing users with optimized performance for language model inference, as well as clear documentation for the exposed API. The final package should be published on PyPI under langchain-openvino.
+
+Useful links:
+- LangChain integrations documentation: [Contribute Integrations | 🦜️🔗 LangChain](https://python.langchain.com/docs/contributing/how_to/integrations/)
+- Expanding LangChain: [How-to guides | 🦜️🔗 LangChain](https://python.langchain.com/docs/how_to/#custom)
+- Already available providers for reference: [Providers | 🦜️🔗 LangChain](https://python.langchain.com/docs/integrations/providers/)
+
+**Expected outcomes:**
+A fully functional OpenVINO GenAI extension for LangChain, allowing users to run language models using OpenVINO as the backend. It should also be delivered in form of a Python wheel.
+
+**Skills required/preferred:**
+Python, LLMs
+
+**Mentors:**
+Przemyslaw Wysocki, Anastasia Kuporosova
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[11happy](https://github.com/11happy)
+
+**The result:**
+[Code](https://github.com/11happy/langchain-openvino) | [Article](https://medium.com/openvino-toolkit/my-journey-into-google-summer-of-code-from-compiler-curiosity-to-gsoc-contributor-00f333eb28e0)
+
+### 24. Traffic Intersection Monitoring System with OpenVINO
+
+**Short description:**
+The Traffic Intersection Monitoring System leverages object detection algorithms to identify vehicles, bicycles, and pedestrians in real-time. This system provides statistics on traffic and pedestrian flow at intersections and can trigger alarms for traffic violations such as running red lights. The project involves implementing object detection algorithms with OpenVINO, developing post-processing algorithms for traffic violation detection, and creating a GUI using Qt.
+
+**Expected outcomes:**
+A fully functional traffic intersection monitoring system.
+
+**Skills required/preferred:**
+Python, C++, QT, Computer Vision
+
+**Mentors:**
+Dan Qiu, Yiwei Lee, Hassnaa Moustafa, Zhuo Wu
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[JatinSachdeva2004](https://github.com/JatinSachdeva2004)
+
+**The result:**
+[Code](https://github.com/JatinSachdeva2004/GSoC-Traffic_Intersection_Monitoring) | [Article](https://medium.com/openvino-toolkit/traffic-intersection-monitoring-system-with-openvino-42415b0d7957)
+
+### 25. Optimized Serving endpoint for classic machine learning model training and inference
+
+**Short description:**
+Classic machine learning algorithms play an important role in AI applications. The goal of this project is to create a serving endpoint inside of the OpenVINO Model Server that would perform machine learning model training based on the data sets and algorithm type received in the request. The training would be performed inside a [custom python script](https://github.com/openvinotoolkit/model_server/blob/main/docs/python_support/reference.md) employing scikit-learn with [onedal](https://github.com/uxlfoundation/scikit-learn-intelex) performance optimization. The response of the training request would be the model in onnx format. 
+
+Such a training model would be stored in a versioned structure of models and exported for inference also using the OpenVINO Model Server. ONNX models are supported. 
+
+The advantages of the project would be: 
+- Delegation of the training and inference for ML models and make the client application simpler and to protect the model 
+- Performance acceleration on CPU and option to delegate execution to Intel GPU
+
+**Expected outcomes:**
+Serving endpoint for training ML models. Inference serving deployment of trained ML models. Examples how to use and evaluate the endpoints.
+
+**Skills required/preferred:**
+Python, scikit-learn, classical machine learning algorithms 
+
+**Mentors:**
+Dariusz Trawinski, Milosz Zeglarski
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[darksapien23151](https://github.com/darksapien23151)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/model_server/pull/3377) | [Article](https://medium.com/openvino-toolkit/optimized-serving-endpoint-for-training-and-inference-of-classical-machine-learning-models-gsoc-60d779fd7fb6)
+
+### 26. Multimodal embeddings based on OVMS 
+
+**Short description:**
+Multimodal embeddings model can also compare semantically text with other information types like image, video, audio. They play an important role in AI applications with searching, sorting, classification and many more functions. 
+
+The idea of this project is to simplify and optimized calculating the embeddings for various data types by exposing dedicated REST API endpoints in the OpenVINO Model Server. The proposal is to combine the benefits of [transformers library for data preprocessing](https://huggingface.co/docs/transformers/en/main_classes/processors) with OpenVINO Runtime for inference execution. In the scope would be creating a[ Mediapipe graph](https://github.com/openvinotoolkit/model_server/blob/main/docs/mediapipe.md) with the following nodes: 
+- [Python based](https://github.com/openvinotoolkit/model_server/blob/main/docs/python_support/reference.md) preprocessing steps to transform arbitrary type of data like images, audio, and video to the formats accepted by the AI Models 
+- Inference execution with the model exported from HuggingFace hub 
+
+Such an endpoint would combine the flexibility of accepting multiple data formats with execution efficiency. 
+
+As part of demonstrating this functionality would be creating a sample application for searching images based on the user prompt. That would include populating the vector db with embeddings calculated for the images in the local folder and a retrieval operation that compares image embeddings with text embeddings (already supported in OpenVINO Model Server)
+
+**Expected outcomes:**
+Image, Audio, and Video embeddings serving endpoints implemented in OpenVINO Model Server as a graph with python preprocessing and OpenVINO inference execution. An application performing image search based on user prompt.
+
+**Skills required/preferred:**
+Python, langchain, transformers
+
+**Mentors:**
+Dariusz Trawinski, Damian Kalinowski
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[Raghavyadav17](https://github.com/Raghavyadav17)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/model_server/pull/3429) | [Report](https://docs.google.com/document/d/1zs_vrytz_sf9iZirqM09FAuq5SUWGbONDNeJqTlQvbc/edit?tab=t.0) | [Article](https://medium.com/openvino-toolkit/multimodal-embeddings-based-on-ovms-c691ba2ed458)
+
+### 27. Demonstrating integration of open-webui with OpenVINO Model Server 
+
+**Short description:**
+[Open-WebUI](https://github.com/open-webui/open-webui) is a very popular component that provides a user interface to generative models. It supports use cases related to text generation, RAG, image generation, and many more. It also supports integration with remote execution servings compatible with standard APIs like OpenAI for chat completions and image generation.  
+
+The goal of this project is the integrate open-webui with [OpenVINO Model Server](https://github.com/openvinotoolkit/model_server). It would include instructions for deploying the serving with a set of models and configuring open-webui to delegate generation to the serving endpoints.
+
+**Expected outcomes:**
+Receipt for deploying open-web with an instance of OpenVINO Model Server including chat, RAG and image generation. Reporting usability experience and gaps analysis.
+
+**Skills required/preferred:**
+Python, LLMs
+
+**Mentors:**
+Dariusz Trawinski, Milosz Zeglarski
+
+**Size of project:**
+90 hours
+
+**Difficulty:**
+Easy to medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[Huanli-Gong](https://github.com/Huanli-Gong)
+
+**The result:**
+[Code](https://github.com/openvinotoolkit/model_server/pull/3631) | [Article](https://medium.com/openvino-toolkit/google-summer-of-code-demonstrating-integration-of-open-webui-with-openvino-model-server-2b7b11a7a5b8)
