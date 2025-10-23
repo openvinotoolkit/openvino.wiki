@@ -880,7 +880,7 @@ Easy to medium
 [Huanli-Gong](https://github.com/Huanli-Gong)
 
 **The result:**
-[Code](https://github.com/openvinotoolkit/model_server/pull/3631) | [Article](https://medium.com/openvino-toolkit/google-summer-of-code-demonstrating-integration-of-open-webui-with-openvino-model-server-2b7b11a7a5b8)
+[Code](https://github.com/openvinotoolkit/model_server/blob/d8b34a6993634b44970417bcffa242d945c54739/demos/integration_with_OpenWebUI/README.md) | [Article](https://medium.com/openvino-toolkit/google-summer-of-code-demonstrating-integration-of-open-webui-with-openvino-model-server-2b7b11a7a5b8)
 
 ### 28. OpenVINO GenAI provider for LangChain
 
