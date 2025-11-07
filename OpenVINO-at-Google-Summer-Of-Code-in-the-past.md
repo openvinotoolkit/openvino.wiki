@@ -917,3 +917,80 @@ Medium
 
 **The result:**
 [Code](https://github.com/11happy/langchain-openvino) | [Article](https://medium.com/openvino-toolkit/my-journey-into-google-summer-of-code-from-compiler-curiosity-to-gsoc-contributor-00f333eb28e0)
+
+### 29. Interactive Multimodal Data Explorer: Leveraging Foundation Models for Dataset Exploration and Cleaning with Datumaro
+
+**Short description:**
+Large language-vision models and other multimodal models (CLIP, LLaVa, PaLM, GPT-4V) generate embeddings for their included modalities which are aligned during training. These embeddings have proven valuable for downstream tasks like detection and classification. This project aims to enhance Datumaro - an efficient dataset management library - by building interactive visualization tools for exploring these joint embeddings. Users will be able to navigate (pan, zoom, filter) the embedding space to gain insights into dataset structure and relationships between modalities. The project will leverage either modern web frameworks (React/Vue.js) or ML-specific frameworks (Streamlit/Gradio) to create an intuitive interface for data exploration, with additional functionality for basic annotation operations to identify and tag noisy or corrupt data. The Datumaro toolkit will handle core dataset operations while OTX will be used for feature computation.
+
+**Expected outcomes:**
+* Interactive web application integrated with Datumaro for dataset visualization and management 
+* Real-time exploration of joint embedding spaces through 3D visualization 
+* Integration with foundation models for embedding generation 
+* Basic annotation interface for data cleaning and tagging 
+* Documentation and example workflows within the Datumaro ecosystem
+
+**Skills required/preferred:**
+* Python programming with experience in ML/DL concepts 
+* Web development skills (React/Vue.js OR Streamlit/Gradio OR HTML/Javascript/D3)
+* Experience with data visualization libraries (D3.js, Plotly, etc.) 
+* Understanding of embedding spaces and dimensional reduction
+* Familiarity with dataset management concepts
+* Interest in learning Datumaro's architecture and capabilities
+
+**Mentors:**
+Laurens Hogeweg, Samet Akcay
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[geeky33](https://github.com/geeky33)
+
+**The result:**
+[Code](https://github.com/geeky33/mmee2025) | [Article](https://medium.com/openvino-toolkit/bridging-vision-and-language-my-gsoc-2025-journey-building-the-multimodal-embedding-explorer-a24e6b2e8a34)
+
+### 30. Leveraging Large Foundation Models (LFMs) for Automated Annotation and Edge-Deployable Model Training with Human-In-Loop 
+
+**Short description:**
+The annotation process for large-scale datasets, particularly for tasks such as classification, object detection, and segmentation, is time-consuming and labor-intensive. Large Foundation Models (LFMs) offer powerful capabilities in generating annotations automatically, significantly reducing human effort. However, these models are often too large and computationally expensive for real-time edge deployment. This project aims to develop a framework that leverages LFMs for annotation while progressively distilling their knowledge into smaller, edge-deployable models. The system will also incorporate uncertainty estimation and active learning to ensure high-quality labels with minimal human intervention.
+
+Example flow: The first step involves leveraging LFMs to generate initial annotations for large datasets for a specific task (classification, object detection, or segmentation). To enhance reliability, predictions from LFMs can be combined with additional weak supervision sources or human in loop. Active learning techniques will be incorporated to prioritize uncertain or highly informative samples for human verification, ensuring efficient use of annotation effort. The system will track human corrections and use them to improve future annotation reliability by iteratively refining the uncertainty estimation models. Additionally, as the annotation loop progresses, the smaller model will be fine-tuned on corrected annotations, gradually improving its accuracy with minimal human intervention. Over time, the smaller model can take over the annotation process, reducing dependency on expensive LFMs while maintaining high-quality labels.
+
+**Expected outcomes:**
+* A scalable framework that automates annotation using LFMs while minimizing human effort.
+* A HITL framework where uncertain annotations are flagged for human verification. A simple UI can be useful for this, however, for experimentation, the annotations can also be corrected using ground truth (No UI required).
+* A robust uncertainty estimation and active learning pipeline to improve annotation quality.
+* Training pipelines for edge-deployable models in an active learning environment. 
+* A benchmarking study comparing manual annotation, LFM-only annotation, and the proposed AL-HITL approach in terms of accuracy, annotation speed, and human effort reduction.
+* Open-source repo, including example scripts (and possibly datasets) annotated using the system.
+
+**Skills required/preferred:**
+* Experience with deep learning frameworks such as PyTorch and Transformers.
+* Familiarity with Large Foundation Models (LFMs) and Active Learning techniques.
+* Understanding of uncertainty estimation in AI models
+* (Optional) Experience in developing simple web-based UI applications for interactive dataset annotation (e.g., using Gradio or Streamlit), leveraging existing work where applicable.
+
+**Mentors:**
+Rajesh Gangireddy, Samet Akcay
+
+**Size of project:**
+350 Hours
+
+**Difficulty:**
+Medium
+
+**Year:**
+2025
+
+**Implemented by:**
+[wx-yuzu](https://github.com/wx-yuzu)
+
+**The result:**
+[Code](https://github.com/wx-yuzu/google-summer-of-code-2025) | [Article]()
