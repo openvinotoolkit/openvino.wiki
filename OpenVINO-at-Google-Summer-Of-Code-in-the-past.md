@@ -717,7 +717,7 @@ Medium
 Jiayu Li
 
 **The result:**
-[Article](https://medium.com/openvino-toolkit/my-gsoc-2025-journey-with-openvino-fine-tuning-vision-language-models-for-hierarchical-ca1fb5ab24c0)
+[Article](https://medium.com/openvino-toolkit/my-gsoc-2025-journey-with-openvino-fine-tuning-vision-language-models-for-hierarchical-ca1fb5ab24c0) | [Paper](https://arxiv.org/pdf/2512.21529)
 
 ### 23. Enable popular Keras hub GenAI/LLM pipelines for the OpenVINO backend in Keras 3 workflow and optimize
 
@@ -993,4 +993,4 @@ Medium
 [wx-yuzu](https://github.com/wx-yuzu)
 
 **The result:**
-[Code](https://github.com/wx-yuzu/google-summer-of-code-2025) | [Article]()
+[Code](https://github.com/wx-yuzu/google-summer-of-code-2025) | [Article](https://medium.com/openvino-toolkit/training-edge-deployable-models-via-collaborative-annotation-with-humans-and-large-foundation-b3d2bec112d3)
