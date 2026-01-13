@@ -93,33 +93,6 @@ Roman Kazantsev, Maxim Vafin, Anastasia Popova, Andrei Kochin
 **Difficulty:**
 Hard
 
-### 14. Accelerating Inference of NNCF-Compressed LLMs with Triton
-
-**Short description:**
-Large Language Models (LLMs) require significant computational resources: memory, compute and power for efficient inference. The Neural Network Compression Framework (NNCF) enables model optimization via quantization and weight compression techniques, reducing memory and compute requirements. However, inference these compressed models efficiently across CPU, GPU and other hardware demands optimized execution kernels. Triton can solve this because it allows writing a kernel once and achieving portable and efficient execution on multiple different hardware platforms. This project aims to accelerate the inference performance of NNCF-compressed LLMs by leveraging "low-bit matmul" Triton kernels and providing capability to customize kernels for researching new compression algorithms. In this project, available open-source implementations of "low-bit matmul" Triton kernels such as: GemLite, Tinygemm, Marlin, Triton AutoGPTQ, etc., will be considered. Taking into account of the open-source implementations, the "low-bit matmul" Triton kernels will be implemented to support NNCF weight compression types: INT8, INT4, NF4, FP4 and dynamic INT8 group quantization. It will also be necessary to implement torch.compile compatibility, as one of the solutions is to use custom_op for calling the kernels.
-
-**Expected outcomes:**
-- Efficient inference of NNCF-compressed LLMs using Triton.
-- Performance benchmarks demonstrating acceleration improvements.
-- Pull request with the implementation of "low-bit matmul" Triton kernels in NNCF.
-
-**Skills required/preferred:**
-- Python
-- Understanding LLMs
-- Understanding model optimization techniques (NNCF)
-- Experience in writing Triton or CUDA (Optional) kernels
-- Experience with PyTorch, torch.compile
-- Performance Profiling
-
-**Mentors:**
-Alexander Suslov, Alexander Dokuchaev
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Medium to hard
-
 ### 19. Object tracking in MP with OpenVINO inference 
 
 **Short description:**
@@ -135,30 +108,6 @@ MediaPipe graphs with the calculator implementation for ByteTrack algorithm with
 
 **Mentors:**
 Dariusz Trawinski, Damian Kalinowski
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Medium
-
-### 21. Improving OpenVINO Test Drive RAG 
-
-**Short description:**
-OpenVINO Test Drive allows users to quickly and easily test a variety of GenAI models like image generation, whisper and text generation.
-Although text generation models do a good job of answering questions, they often lack crucial domain-specific knowledge.
-RAG (retrieval-augmented generation) aims to solve this issue by allowing the user to supply this knowledge to the model. 
-OpenVINO Test Drive has a basic RAG implementation. However, the quality of the output can be greatly improved by preprocessing documents.
-This project will explore and develop a more sophisticated RAG implementation to be implemented into the OpenVINO Test Drive.
-
-**Expected outcomes:**
-Implementation of a more sophisticated RAG into OpenVINO Test Drive.
-
-**Skills required/preferred:**
-Dart, Flutter, Langchain, OpenVINO
-
-**Mentors:**
-Ronald Hecker, Arend Jan Kramer
 
 **Size of project:**
 175 hours
