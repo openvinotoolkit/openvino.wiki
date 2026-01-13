@@ -47,32 +47,6 @@ Shivam Basia, Aishwarye Omer
 **Difficulty:**
 Easy
 
-### 8. Refining Zero-Shot Object Segmentation by Combining Vision Foundation Models
-
-**Short description:**
-Visual Prompting is an advanced computer vision technique that enables object identification in images using reference examples, eliminating the need for labeled training data (zero-shot learning). This approach leverages powerful foundational models such as DINOv2 for feature extraction and Segment Anything Model (SAM) for precise object segmentation.
-The process involves matching object features across images to locate instances of the target object in unseen data. SAM is then used to generate segmentation masks. However, these masks often contain false positives or incomplete segmentations. To improve accuracy, filtering and merging techniques must be applied. Existing solutions are often dataset-specific, limiting their generalizability.
-The goal of this project is to develop a more effective and generalizable approach for refining segmentation masks across diverse datasets. The student will experiment with existing methods, evaluate different refinement strategies, and explore novel techniques to improve segmentation robustness.
-
-**Expected outcomes:**
-* A robust pipeline for refining object masks that generalize across datasets.
-* A benchmarking framework to evaluate different segmentation refinement strategies.
-* Potential integration with existing open-source vision repositories.
-
-**Skills required/preferred:**
-* Proficiency in Python and experience with deep learning frameworks like PyTorch.
-* Strong understanding of deep learning, computer vision, and self-supervised learning.
-* Familiarity with foundational vision models like DINOv2, SAM, and CLIP (optional but beneficial).
-
-**Mentors:**
-Daan Krol, Klaas Dijkstra, Samet Akcay
-
-**Size of project:**
-350 hours (175 hours possible)  
-
-**Difficulty:**
-Medium
-
 ### 13. Implement XLA plugin to run OpenVINO applications on any XLA supported devices (NVIDIA GPUs, FPGA, TPUs)
 
 **Short description:**
