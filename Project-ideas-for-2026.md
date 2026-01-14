@@ -1,6 +1,26 @@
-# The ideas below are from 2025 and haven't been verified yet. Please wait for the official idea list for 2026.
+### 1. Build a GUI Agent with local LLM/VLM and OpenVINO
 
-### 3. Desktop Chat-Bot Application
+**Short description:**
+You will be required to build an agent application with a graphical user interface as input. It should be able to automatically operate your computer screen or the UI interface of a specific application based on user instructions, and accomplish complex logical goals. In this pipeline, at least one model must be deployed locally using OpenVINO. During this project, you will get free access to AIPC cloud. You can refer to the following projects for ramp up.
+* https://github.com/bytedance/UI-TARS-desktop
+* https://github.com/X-PLUG/MobileAgent
+
+**Expected outcomes:**
+a desktop application that provides a native GUI Agent based on local models
+
+**Skills required/preferred:**
+Python, OpenVINO, Prompt engineering , Agentic workflow
+
+**Mentors:**
+Ethan Yang
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard
+
+### X. Desktop Chat-Bot Application
 
 **Short description:**
 Neural Language Model can work locally without the internet. You will write your own Chatbot desktop cross-platform application using OpenVINO and Electron (or analogs). The Chatbot may be general or crafted to your needs (subject to the NLP model).
@@ -23,7 +43,7 @@ Alicja Miłoszewska, Kirill Suvorov
 **Difficulty:**
 Medium
 
-### 4. Continuous Face-Detection with Automatic Device Switching on AI PCs using OpenVINO AUTO feature
+### X. Continuous Face-Detection with Automatic Device Switching on AI PCs using OpenVINO AUTO feature
 
 **Short description:**
 AI PCs incorporate multiple devices/inference engines for different machine-learning applications. Based on the performance, latency or power consumption requirements, an application may choose to use either NPU, GPU or a CPU for inference tasks. Usually, an application utilizes a single engine/device for the entire lifetime of the process/inference. The machine learning model being used by the application is compiled only for one device. However, it is important for the application to switch between different inference devices during runtime based on user preference, application behavior, and load/stress on the current device in use.
@@ -47,7 +67,7 @@ Shivam Basia, Aishwarye Omer
 **Difficulty:**
 Easy
 
-### 13. Implement XLA plugin to run OpenVINO applications on any XLA supported devices (NVIDIA GPUs, FPGA, TPUs)
+### X. Implement XLA plugin to run OpenVINO applications on any XLA supported devices (NVIDIA GPUs, FPGA, TPUs)
 
 **Short description:**
 Need to implement new OpenVINO plugin for which openvino.compile will convert OpenVINO IR into XLA representation (using HLO or MLIR dialect) and inference request will run the compiled blob on any XLA backend (GPUs, FPGA, TPUs). This feature will allow to infer models on CUDA GPUs, TPUs, FPGA devices using OpenVINO API.
@@ -67,7 +87,7 @@ Roman Kazantsev, Maxim Vafin, Anastasia Popova, Andrei Kochin
 **Difficulty:**
 Hard
 
-### 19. Object tracking in MP with OpenVINO inference 
+### X. Object tracking in MP with OpenVINO inference 
 
 **Short description:**
 Tracking the objects in a video stream is an important use case. It combines an object detection model with a tracking algorithm that analyzes a whole sequence of images. The current state-of-the-art algorithm is [ByteTrack](https://arxiv.org/abs/2110.06864). 
