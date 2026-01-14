@@ -10,10 +10,10 @@ Please subscribe [this discussion](https://github.com/openvinotoolkit/openvino/d
 
 We require one pull request sent to our OpenVINO repository from each potential GSoC contributor before accepting participation for GSoC. We would like to see if you know how to code, use git and GitHub, and your coding style. To fulfill this requirement, please:
 
-1. Visit the [OpenVINO Good First Issues board](https://github.com/orgs/openvinotoolkit/projects/3) or [Anomalib Good First Issues](https://github.com/openvinotoolkit/anomalib/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+First+Issue%22).
+1. Visit the [OpenVINO Good First Issues board](https://github.com/orgs/openvinotoolkit/projects/3).
 2. Select one of the unassigned tickets ("Contributors Needed" column) and ask for the assignment.
 3. Discuss the solution with the OpenVINO developers.
-4. Implement it according to the [OpenVINO contribution guide](https://github.com/openvinotoolkit/openvino/blob/master/CONTRIBUTING.md) or [Anomalib contribution guide](https://github.com/openvinotoolkit/anomalib/blob/main/CONTRIBUTING.md).
+4. Implement it according to the [OpenVINO contribution guide](https://github.com/openvinotoolkit/openvino/blob/master/CONTRIBUTING.md).
 5. If you encounter any issues talk to our developers on [Discord](https://discord.com/invite/7pVRxUwdWG).
 5. Create a new pull request with your work.
 6. Wait for the review and eventual merge.
