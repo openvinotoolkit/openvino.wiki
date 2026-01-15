@@ -12,7 +12,7 @@ a desktop application that provides a native GUI Agent based on local models
 Python, OpenVINO, Prompt engineering , Agentic workflow
 
 **Mentors:**
-[Ethan Yang](@openvino-dev-samples), [Zhuo Wu](@zhuo-yoyowz)
+[Ethan Yang](https://github.com/openvino-dev-samples), [Zhuo Wu](https://github.com/zhuo-yoyowz)
 
 **Size of project:**
 350 hours
