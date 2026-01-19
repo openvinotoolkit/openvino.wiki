@@ -20,29 +20,6 @@ Python, OpenVINO, Prompt engineering , Agentic workflow
 **Difficulty:**
 Hard
 
-### X. Desktop Chat-Bot Application
-
-**Short description:**
-Neural Language Model can work locally without the internet. You will write your own Chatbot desktop cross-platform application using OpenVINO and Electron (or analogs). The Chatbot may be general or crafted to your needs (subject to the NLP model).
-
-**Expected outcomes:**
-- Desktop Chat-Bot application works without the internet
-- Project uses an NLP model
-- Project uses OpenVINO in Electron environment
-- Medium/OpenVINO blogs
-
-**Skills required/preferred:**
-JavaScript, Electron, OpenVINO GenAI, Natural Language Processing
-
-**Mentors:**
-Alicja Miłoszewska, Kirill Suvorov
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Medium
-
 ### X. Continuous Face-Detection with Automatic Device Switching on AI PCs using OpenVINO AUTO feature
 
 **Short description:**
