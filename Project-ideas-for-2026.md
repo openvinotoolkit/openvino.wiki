@@ -33,56 +33,11 @@ This project aims to develop a desktop AI localized personal knowledge base sear
 * Deployment on Intel AIPC, with flexible switching between GPU/NPU hardware based on task load.
 * The application will have a user interface allowing users to interact with the local LLM, perform fuzzy searches using multimodal information, and generate valuable output.
 
-
 **Skills required/preferred:**
 Python or C++, OpenVINO, OpenCV, ollama, llama.cpp, LLMs, RAG, OCR, UI
 
 **Mentors:**
 [Hongbo Zhao](https://github.com/zhaohb), [Kunda Xu](https://github.com/18582088138)
-
-**Size of project:**
-350 hours
-
-**Difficulty:**
-Hard
-
-### X. Continuous Face-Detection with Automatic Device Switching on AI PCs using OpenVINO AUTO feature
-
-**Short description:**
-AI PCs incorporate multiple devices/inference engines for different machine-learning applications. Based on the performance, latency or power consumption requirements, an application may choose to use either NPU, GPU or a CPU for inference tasks. Usually, an application utilizes a single engine/device for the entire lifetime of the process/inference. The machine learning model being used by the application is compiled only for one device. However, it is important for the application to switch between different inference devices during runtime based on user preference, application behavior, and load/stress on the current device in use.
-Through this project, we want to build a face-detection application that continuously runs on the AI PC while switching between different inference devices during runtime based on user recommendations or evaluating the stress on the current engine. The inference should not end/pause while switching devices and should not lead to BSODs/System Hang/Device Crashes causing other applications to fail.
-
-**Expected outcomes:**
-1. Implement low latency Face-Detection application to run on multiple devices/engines within AI PCs
-2. Utilize OpenVINO AUTO feature to demonstrate runtime switching between devices
-3. Create a GUI to prompt user to change the device during runtime based on user preference
-4. Analyze the device load and recommend user to switch to the most appropriate device to continue inference
-
-**Skills required/preferred:**
-Python or C++, Basic ML knowledge
-
-**Mentors:**
-Shivam Basia, Aishwarye Omer
-
-**Size of project:**
-175 hours
-
-**Difficulty:**
-Easy
-
-### X. Implement XLA plugin to run OpenVINO applications on any XLA supported devices (NVIDIA GPUs, FPGA, TPUs)
-
-**Short description:**
-Need to implement new OpenVINO plugin for which openvino.compile will convert OpenVINO IR into XLA representation (using HLO or MLIR dialect) and inference request will run the compiled blob on any XLA backend (GPUs, FPGA, TPUs). This feature will allow to infer models on CUDA GPUs, TPUs, FPGA devices using OpenVINO API.
-
-**Expected outcomes:**
-It should be new OpenVINO plugin with "XLA" name that is able to infer basic CNN and transformer models on NVidia GPUs, Google TPUs, etc.
-
-**Skills required/preferred:**
-well familiar with AI frameworks and tensor operations, understanding and experience with HLO/MLIR dialect, XLA C++ API.
-
-**Mentors:**
-Roman Kazantsev, Maxim Vafin, Anastasia Popova, Andrei Kochin
 
 **Size of project:**
 350 hours
