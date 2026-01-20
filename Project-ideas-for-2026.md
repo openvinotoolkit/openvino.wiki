@@ -20,6 +20,32 @@ Python, OpenVINO, Prompt engineering , Agentic workflow
 **Difficulty:**
 Hard
 
+### 2. OpenVINO Deep Search AI Assistant on Multimodal Personal Database for AIPC
+
+**Short description:**
+Deep Search, as one of the core functions of a personal AI assistant, significantly enhances the user experience by providing information extraction capabilities for various file types (such as Word, PowerPoint, PDF, images, and videos) and supporting multi-dimensional information queries.
+The localized personal knowledge base not only improves the accuracy and relevance of answers but also protects data security and provides personalized search results based on the user's private data.
+This project aims to develop a desktop AI localized personal knowledge base search assistant for AI PCs. By building a multimodal personal database and using Retrieval Augmented Generation (RAG) technology, this project leverages this private multimodal data to enhance local large language models (LLMs). Users can interact with the OpenVINO instant messaging AI assistant, ask questions, and perform fuzzy searches using multimodal data.
+
+**Expected outcomes:**
+* A standalone desktop application capable of building a personal knowledge base from multimodal data (word, images, videos) in specified directories, and supporting information retrieval and summarization via API/application.
+* Localized deployment using OpenVINO, building a localized multimodal personal knowledge base using local multimodal LLMs and Retrieval Augmented Generation (RAG) technology.
+* Deployment on Intel AIPC, with flexible switching between GPU/NPU hardware based on task load.
+* The application will have a user interface allowing users to interact with the local LLM, perform fuzzy searches using multimodal information, and generate valuable output.
+
+
+**Skills required/preferred:**
+Python or C++, OpenVINO, OpenCV, ollama, llama.cpp, LLMs, RAG, OCR, UI
+
+**Mentors:**
+[Hongbo Zhao](https://github.com/zhaohb), [Kunda Xu](https://github.com/18582088138)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard
+
 ### X. Continuous Face-Detection with Automatic Device Switching on AI PCs using OpenVINO AUTO feature
 
 **Short description:**
