@@ -6,7 +6,7 @@ OpenVINO Toolkit has been [a mentoring organization](https://www.youtube.com/wat
 
 Please subscribe [this discussion](https://github.com/openvinotoolkit/openvino/discussions/28439) and check it regularly for important announcements. 
 
-## Prerequisite tasks
+## Prerequisite task
 
 We require one pull request sent to our OpenVINO repository from each potential GSoC contributor before accepting participation for GSoC. We would like to see if you know how to code, use git and GitHub, and your coding style. To fulfill this requirement, please:
 
