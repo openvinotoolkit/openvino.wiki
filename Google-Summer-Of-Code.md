@@ -89,6 +89,8 @@ Core Rules
   * AI may be used only for research, learning, understanding, and test exploration.
   * AI must not be the primary problem-solving or code-generating mechanism.
 
+**Please note the final decision of accepting code written with the help of AI is up to project mentor.**
+
 ## Contact us
 
 1. Open OpenVINO [discussions tab](https://github.com/openvinotoolkit/openvino/discussions)
