@@ -6,7 +6,7 @@ OpenVINO Toolkit has been [a mentoring organization](https://www.youtube.com/wat
 
 Please subscribe [this discussion](https://github.com/openvinotoolkit/openvino/discussions/28439) and check it regularly for important announcements. 
 
-## Prerequisite task
+## Prerequisite tasks
 
 We require one pull request sent to our OpenVINO repository from each potential GSoC contributor before accepting participation for GSoC. We would like to see if you know how to code, use git and GitHub, and your coding style. To fulfill this requirement, please:
 
@@ -27,6 +27,7 @@ If you're unfamiliar with git and GitHub, check out this [blog](https://medium.c
 **Purely AI-generated applications are not allowed and will result in disqualification. Applicants must author their submissions themselves and be able to fully explain all content. AI tools may only be used to check grammar, punctuation, or slightly improve language style; they must not generate ideas, write sections of the application, or replace the applicant’s own reasoning. Submissions that appear to be primarily AI-generated will be rejected. The guiding principle is that AI may assist in polishing your application, but it cannot replace your thinking, creativity, or voice.**
 
 Your application should consist of the following parts:
+
 1. About you
     1. Your full name
     2. Your university/current enrollment
@@ -91,7 +92,7 @@ Core Rules
     * AI may be used only for research, learning, understanding, and test exploration.
     * AI must not be the primary problem-solving or code-generating mechanism.
 
-**Please note the final decision of accepting code written with the help of AI is up to project mentor.**
+**Please note the final decision of accepting code written with the help of AI is up to the project mentor.**
 
 ## Contact us
 
@@ -99,5 +100,6 @@ Core Rules
 2. Start [a new discussion](https://github.com/openvinotoolkit/openvino/discussions/new/choose) by pushing the green button (if you cannot see the button, it means you're not logged in)
 3. Select a "Google Summer of Code" category and add the "gsoc" label
 4. Ask your question (please be aware everything you post there is publicly available)
+5. Tag the mentor to whom you address your question (the mentors are specified for all project ideas)
 
 Please get in touch with us early to discuss your application with the mentor. Mentors will do their best to reply to all contributors, but due to a large contributor interest this year, they may not be able to respond to all inquiries
