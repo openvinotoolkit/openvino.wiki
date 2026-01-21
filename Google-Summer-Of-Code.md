@@ -71,23 +71,23 @@ Core Rules
 
 1. Ownership and Understanding
 
-  * Contributors must fully understand and be able to explain all submitted changes.
+    * Contributors must fully understand and be able to explain all submitted changes.
 
 2. No Raw AI Output
 
-  * All AI-assisted content must be reviewed, modified, and owned by the contributor.
-  * Non-conforming, unnecessary, or low-quality code must be rewritten or removed.
+    * All AI-assisted content must be reviewed, modified, and owned by the contributor.
+    * Non-conforming, unnecessary, or low-quality code must be rewritten or removed.
 
 3. Build and Test Requirements
 
-  * All changes must compile.
-  * Appropriate tests must be added and must pass.
-  * Untested or unbuilt code is not acceptable.
+    * All changes must compile.
+    * Appropriate tests must be added and must pass.
+    * Untested or unbuilt code is not acceptable.
 
 4. AI Is an Assistant, Not an Author
 
-  * AI may be used only for research, learning, understanding, and test exploration.
-  * AI must not be the primary problem-solving or code-generating mechanism.
+    * AI may be used only for research, learning, understanding, and test exploration.
+    * AI must not be the primary problem-solving or code-generating mechanism.
 
 **Please note the final decision of accepting code written with the help of AI is up to project mentor.**
 
