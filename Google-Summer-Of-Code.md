@@ -24,14 +24,16 @@ If you're unfamiliar with git and GitHub, check out this [blog](https://medium.c
 
 ## Application Template
 
+**Purely AI-generated applications are not allowed and will result in disqualification. Applicants must author their submissions themselves and be able to fully explain all content. AI tools may only be used to check grammar, punctuation, or slightly improve language style; they must not generate ideas, write sections of the application, or replace the applicant’s own reasoning. Submissions that appear to be primarily AI-generated will be rejected. The guiding principle is that AI may assist in polishing your application, but it cannot replace your thinking, creativity, or voice.**
+
 Your application should consist of the following parts:
 1. About you
     1. Your full name
     2. Your university/current enrollment
-    3. The timezone you live in
+    3. The timezone you live/work in
     4. Short bio
     5. Your experience in programming (especially C++ and Python)
-    6. Your experience in ML and DL
+    6. Your experience in technologies required for the project
 2. About the project
     1. What is your choice?
     2. Why did you choose this specific idea?
@@ -45,12 +47,12 @@ Your application should consist of the following parts:
     4. How could you apply it to your professional development?
     5. Describe any other career development plan you have for the summer in addition to GSoC.
     6. Why should we pick you?
-4. Tasks
+4. Prerequisites
     1. Link to your pull request (for the prerequisite task – the top part of this document), even if it is already merged or closed
 
 Proposal examples can be found [here](https://google.github.io/gsocguides/student/proposal-example-1) and [here](https://google.github.io/gsocguides/student/proposal-example-2). Please get in touch with us early to discuss your application with the mentor.
 
-The proposal must be uploaded to the GSoC website **during the GSoC contributor application period** (according to the dates in [timeline](https://developers.google.com/open-source/gsoc/timeline)) and **have the same name as the project** (that will prevent your submission from being missed).
+The proposal must be uploaded to the GSoC website **during the GSoC contributor application period** (according to the dates in [timeline](https://developers.google.com/open-source/gsoc/timeline)) and **have the same name as the project name** (that will prevent your submission from being missed).
 
 ## Project ideas for 2026
 
@@ -69,22 +71,22 @@ Contribution guidelines can be found [here](https://github.com/openvinotoolkit/o
 This policy defines acceptable use of AI tools in GSoC contributions to ensure code quality, accountability, and learning outcomes.
 Core Rules
 
-1. Ownership and Understanding
+1. Ownership and understanding
 
     * Contributors must fully understand and be able to explain all submitted changes.
 
-2. No Raw AI Output
+2. No raw AI output
 
     * All AI-assisted content must be reviewed, modified, and owned by the contributor.
     * Non-conforming, unnecessary, or low-quality code must be rewritten or removed.
 
-3. Build and Test Requirements
+3. Build and test requirements
 
     * All changes must compile.
     * Appropriate tests must be added and must pass.
     * Untested or unbuilt code is not acceptable.
 
-4. AI Is an Assistant, Not an Author
+4. AI is an assistant, not an author
 
     * AI may be used only for research, learning, understanding, and test exploration.
     * AI must not be the primary problem-solving or code-generating mechanism.
