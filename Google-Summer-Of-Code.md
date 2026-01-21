@@ -4,7 +4,7 @@ OpenVINO Toolkit has been [a mentoring organization](https://www.youtube.com/wat
 
 ## Announcements
 
-Please subscribe [this discussion](https://github.com/openvinotoolkit/openvino/discussions/28439) and check it regularly for important announcements. 
+Please subscribe [this discussion](https://github.com/openvinotoolkit/openvino/discussions/33737) and check it regularly for important announcements. 
 
 ## Prerequisite task
 
