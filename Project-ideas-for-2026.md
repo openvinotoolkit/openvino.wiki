@@ -45,7 +45,7 @@ Python or C++, OpenVINO, OpenCV, ollama, llama.cpp, LLMs, RAG, OCR, UI
 **Difficulty:**
 Hard
 
-### X. Object tracking in MP with OpenVINO inference 
+### 3. Object tracking in MP with OpenVINO inference 
 
 **Short description:**
 Tracking the objects in a video stream is an important use case. It combines an object detection model with a tracking algorithm that analyzes a whole sequence of images. The current state-of-the-art algorithm is [ByteTrack](https://arxiv.org/abs/2110.06864). 
@@ -59,7 +59,7 @@ MediaPipe graphs with the calculator implementation for ByteTrack algorithm with
  C++ (for writing calculator), Python(for writing client)  MediaPipe
 
 **Mentors:**
-Dariusz Trawinski, Damian Kalinowski
+[Adrian Tobiszewski](https://github.com/atobiszei), [Dariusz Trawinski](https://github.com/dtrawins)
 
 **Size of project:**
 175 hours
