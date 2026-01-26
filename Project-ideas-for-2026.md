@@ -66,3 +66,27 @@ MediaPipe graphs with the calculator implementation for ByteTrack algorithm with
 
 **Difficulty:**
 Medium
+
+### 4. OpenVINO GenAI: Add Image-to-Video Support to LTX Video Generation Pipeline
+
+**Short description:**
+OpenVINO GenAI is a library of popular Generative AI pipelines, optimized execution methods, and samples built on top of the high-performance OpenVINO Runtime, focused on efficient deployment and easy integration. Currently, OpenVINO GenAI provides a text-to-video generation pipeline based on the LTX model - a diffusion-based video generator that creates videos from a text prompt via iterative denoising in latent space. This project extends the LTX pipeline with image-to-video (I2V) generation, enabling users to create short videos conditioned on an input image combined with a text prompt, running on Intel CPU and GPU. Adding image conditioning provides a strong visual anchor, improving control over composition and style. The project output includes C++ and Python API updates, runnable samples, validation tool updates (OpenVINO GenAI WWB and LLM Benchmarking), and basic tests to validate functionality.
+
+**Expected outcomes:**
+Pull-request implementing image-to-video support in the OpenVINO GenAI API including:
+`. Pipeline Architecture: Extension of the Text2VideoPipeline class to support image-to-video execution paths with minimal memory overhead.
+2. API Parity: Full C++ and Python API support for image conditioning inputs.
+3. Infrastructure: Updates to OpenVINO GenAI benchmarking tools to measure I2V throughput and latency.
+4. Reproducibility: A comprehensive test suite ensuring output consistency between Python and C++ implementations.
+
+**Skills required/preferred:**
+ C++, Python, good understanding of Stable diffusion architectures, experience with Hugging Face and Diffusers libraries, experience with PyTorch (OpenVINO is a plus), Git.
+
+**Mentors:**
+Anna Likholat, Stanislav Gonorovskii
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
