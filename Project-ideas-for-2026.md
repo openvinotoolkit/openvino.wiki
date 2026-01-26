@@ -90,3 +90,26 @@ Pull-request implementing image-to-video support in the OpenVINO GenAI API inclu
 
 **Difficulty:**
 Medium
+
+### 5. Optimize Quantized Model Inference Performance on ARM Devices with OpenVINO
+
+**Short description:**
+The goal of this project is to design and implement a set of optimizations in the OpenVINO runtime focused on improving inference performance of quantized neural network models on ARM-based devices. The work will target commonly used quantization schemes and model types, with an emphasis on reducing inference latency, increasing throughput, improving compilation time, and minimizing memory footprint. Special attention will be given to efficiently leveraging ARM-specific features such as NEON and ARM Compute Library integrations.
+
+**Expected outcomes:**
+* Improved adoption of quantized models in OpenVINO on ARM platforms
+* Reduced inference latency and increased throughput for quantized workloads
+* Faster model compilation and initialization times
+* Lower memory consumption for deploying quantized models on resource-constrained ARM devices
+
+**Skills required/preferred:**
+C++, Mac device with ARM chip is a must-have
+
+**Mentors:**
+[Aleksandr Voron](https://github.com/alvoron), [Vladislav Golubev](https://github.com/v-Golubev)
+
+**Size of project:**
+350 hors
+
+**Difficulty:**
+Medium
