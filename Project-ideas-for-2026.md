@@ -83,7 +83,7 @@ Pull-request implementing image-to-video support in the OpenVINO GenAI API inclu
  C++, Python, good understanding of Stable diffusion architectures, experience with Hugging Face and Diffusers libraries, experience with PyTorch (OpenVINO is a plus), Git.
 
 **Mentors:**
-Anna Likholat, Stanislav Gonorovskii
+[Anna Likholat](https://github.com/likholat), [Stanislav Gonorovskii](https://github.com/sgonorov)
 
 **Size of project:**
 350 hours
