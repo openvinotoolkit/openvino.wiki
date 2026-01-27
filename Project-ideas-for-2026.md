@@ -128,7 +128,42 @@ OpenVINO is a critical toolkit for optimizing and deploying AI models on Intel h
 Python, OpenVINO, LLMs, SFT/GRPO/RAG, experience with PyTorch
 
 **Mentors:**
-[Tao Zhou](tao1.zhou@intel.com)
+[Tao Zhou](https://github.com/7taozhou7)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard
+
+### 7. Run Clawdbot End-to-End with Local Models (LLM + RAG + Safe Tooling)
+
+**Short description:**
+Clawdbot is a personal AI assistant designed to run on your own infrastructure while interacting through the chat surfaces you already use (e.g., WhatsApp/Telegram/Slack/Discord/Signal/iMessage/Teams/WebChat), with the Gateway acting as the long-lived local control plane.
+This project proposes an entirely local model stack for Clawdbot: replace hosted LLM dependencies with on-device inference (a local LLM server and local embeddings), add a local RAG knowledge base exposed via Clawdbot “skills”, and ship a hardened configuration for real-world messaging inputs with sandboxed tool execution. The result is a privacy-preserving, low-latency Clawdbot deployment in which sensitive prompts, tool calls, and retrievals remain local.
+
+* https://github.com/clawdbot/clawdbot
+
+**Expected outcomes:**
+* Clawdbot running with a local LLM provider (no hosted inference required), configured via models. providers with a local baseUrl, plus an optional failover strategy.
+* Local RAG capability delivered as Clawdbot skills, with a clear precedence/override model and reproducible ingestion.
+* Hardened operational profile for real messaging surfaces: 
+> * secure DM posture;
+> * sandboxed risky contexts/tools
+> * prompt-injection regression tests aligned with Clawdbot’s own warning that local/smaller models can increase risk.
+* Deployment kit: reference configs, scripts, and a runbook matching Clawdbot’s gateway architecture and operational constraints.
+
+
+**Skills required/preferred:**
+* Node.js/TypeScript (Clawdbot runtime + gateway integration)
+* LLM serving (OpenAI-compatible endpoints; optionally LM Studio/vLLM/LiteLLM patterns)
+* RAG engineering (chunking, embeddings, vector DB, evaluation)
+* Security engineering for agentic systems (sandboxing, tool policy, prompt injection mitigation)
+* DevOps: system services, containerization, observability
+
+
+**Mentors:**
+[Quan Yin](https://github.com/yinquan251)
 
 **Size of project:**
 350 hours
