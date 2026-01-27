@@ -113,3 +113,25 @@ C++, Mac device with ARM chip is a must-have
 
 **Difficulty:**
 Medium
+
+### 6. Develop an OpenVINO-Domain Specialized Coder Model with SFT/GRPO/RAG
+
+**Short description:**
+OpenVINO is a critical toolkit for optimizing and deploying AI models on Intel hardware, but developing high-quality OpenVINO-related code (e.g., model inference, quantization, deployment tuning) requires deep domain expertise. This project aims to train a specialized coder model for the OpenVINO ecosystem using Supervised Fine-Tuning (SFT), GRPO, and Retrieval Augmented Generation (RAG) technologies. The model will be optimized for OpenVINO-specific scenarios: generating executable OpenVINO code, debugging deployment issues, providing performance optimization suggestions, and designing solutions for common development challenges. By integrating RAG with a curated OpenVINO knowledge base, the model will retrieve accurate domain knowledge in real time, while SFT/GRPO will refine its ability to produce high-relevance, correct OpenVINO code. The final model will be deployed locally via OpenVINO Runtime to ensure low latency on Intel CPU/GPU/NPU.
+* https://huggingface.co/learn/cookbook/fine_tuning_code_llm_on_single_gpu
+
+**Expected outcomes:**
+* A specialized OpenVINO-domain coder model trained with SFT/GRPO/RAG, capable of generating accurate, executable OpenVINO code (e.g., inference pipeline construction, quantized model optimization, OpenVINO Runtime integration), debugging code errors, and providing targeted performance tuning suggestions for OpenVINO deployments.
+* A localized deployment pipeline for the coder model based on OpenVINO Runtime, optimized for Intel AIPC/PC hardware (CPU/GPU/NPU) to achieve low latency (<100ms per code generation request) and high throughput
+
+**Skills required/preferred:**
+Python, OpenVINO, LLMs, SFT/GRPO/RAG, experience with PyTorch
+
+**Mentors:**
+[Tao Zhou](tao1.zhou@intel.com)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard
