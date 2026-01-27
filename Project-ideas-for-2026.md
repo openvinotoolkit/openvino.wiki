@@ -186,7 +186,7 @@ AI PCs incorporate multiple devices/inference engines for different machine-lear
 Python or C++, Basic ML knowledge
 
 **Mentors:**
-[Shivam Basia](https://github.com/SHIVAMBASIA), Aishwarye Omer
+[Shivam Basia](https://github.com/sbasia), [Aishwarye Omer](https://github.com/omeraish)
 
 **Size of project:**
 175 hours
