@@ -2,6 +2,8 @@ Spend your summer doing something exciting and valuable for the open-source comm
 
 OpenVINO Toolkit has been [a mentoring organization](https://www.youtube.com/watch?v=XEYysqPhX3s) since 2022!
 
+Take a look at our other organization ([Open Edge Platform](https://github.com/open-edge-platform/edge-ai-resources/wiki/Google-Summer-of-Code)) for more exciting projects - it was spun off from the OpenVINO Toolkit in 2026.
+
 ## Announcements
 
 Please subscribe [this discussion](https://github.com/openvinotoolkit/openvino/discussions/33737) and check it regularly for important announcements. 
