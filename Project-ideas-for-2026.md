@@ -148,9 +148,9 @@ This project proposes an entirely local model stack for Clawdbot: replace hosted
 * Clawdbot running with a local LLM provider (no hosted inference required), configured via models. providers with a local baseUrl, plus an optional failover strategy.
 * Local RAG capability delivered as Clawdbot skills, with a clear precedence/override model and reproducible ingestion.
 * Hardened operational profile for real messaging surfaces: 
-> * secure DM posture;
-> * sandboxed risky contexts/tools
-> * prompt-injection regression tests aligned with Clawdbot’s own warning that local/smaller models can increase risk.
+    * secure DM posture;
+    * sandboxed risky contexts/tools
+    * prompt-injection regression tests aligned with Clawdbot’s own warning that local/smaller models can increase risk.
 * Deployment kit: reference configs, scripts, and a runbook matching Clawdbot’s gateway architecture and operational constraints.
 
 
