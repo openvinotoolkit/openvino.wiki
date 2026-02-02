@@ -193,3 +193,25 @@ Python or C++, Basic ML knowledge
 
 **Difficulty:**
 Easy
+
+### 9. Demonstrating integration of openhands with OpenVINO Model Server
+
+**Short description:**
+OpenHands is a popular component that provides a local GUI for AI coding agents. It supports integration with servings compatible with OpenAI api.
+ 
+The goal of this project is the integrate OpenHands with OpenVINO Model Server. It would include instructions for deploying the serving with a set of models and configuring OpenHands to delegate tasks to the serving endpoints.
+
+**Expected outcomes:**
+Receipt for deploying OpenHands with an instance of OpenVINO Model Server. Reporting usability experience and gaps analysis.
+
+**Skills required/preferred:**
+Python, LLMs
+
+**Mentors:**
+[Michal Kulakowski](https://github.com/michalkulakowski), [Milosz Zeglarski](https://github.com/mzegla)
+
+**Size of project:**
+90 hours
+
+**Difficulty:**
+Easy to medium
