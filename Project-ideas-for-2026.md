@@ -235,3 +235,35 @@ Strong in C/C++, GPU programming, GPU kernel, exposure to GPU profiling tools, A
 
 **Difficulty:**
 Hard
+
+### 11. Create Interactive OpenVINO Jupyter Notebooks for Trending AI Models
+
+**Short description:**
+This project involves developing comprehensive Jupyter notebooks that showcase how to deploy and optimize trending AI models using OpenVINO toolkit. The contributor will research and identify the most popular and emerging models in computer vision, natural language processing, and multimodal AI, then create step-by-step tutorials demonstrating model conversion, optimization, and inference with OpenVINO. Each notebook will include practical examples, performance benchmarking, and comparison between different hardware targets (CPU, GPU, NPU). The notebooks will serve as educational resources for the OpenVINO community, helping developers quickly adopt new model architectures and understand optimization techniques.  
+
+**Expected outcomes:**
+* At least one comprehensive Jupyter notebook covering trending models
+* Each notebook includes model conversion from popular frameworks (PyTorch, TensorFlow, ONNX) to OpenVINO IR format. 
+* Each notebook includes a rebuilt model pipeline based on OpenVINO runtime. 
+* Performance optimization examples including quantization, model compression, and hardware-specific optimizations. 
+* Interactive visualizations and demos showcasing model capabilities. 
+* Benchmarking results across different Intel hardware (CPU, integrated GPU, discrete GPU, NPU where applicable) 
+* Documentation and best practices guide for model deployment patterns 
+
+**Skills required/preferred:**
+* Python programming and Jupyter notebook development 
+* Experience with popular ML frameworks (PyTorch, TensorFlow, Hugging Face) 
+* Basic understanding of computer vision and/or NLP concepts 
+* Familiarity with model optimization techniques (quantization, pruning) 
+* OpenVINO toolkit experience (preferred but not required) 
+* Technical writing and documentation skills 
+* Git/GitHub workflow knowledge 
+
+**Mentors:**
+[Aleksandr Mokrov](https://github.com/aleksandr-mokrov), [Ethan Yang](https://github.com/openvino-dev-samples)
+
+**Size of project:**
+175 hours
+
+**Difficulty:**
+Medium 
