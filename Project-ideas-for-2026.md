@@ -267,3 +267,52 @@ This project involves developing comprehensive Jupyter notebooks that showcas
 
 **Difficulty:**
 Medium 
+
+### 12. Automated Agent System for Adding New Model Support to Optimum-Intel
+
+**Short description:**
+The Optimum-Intel provides high performance inference and export pipeline for Hugging Face Pytorch models using OpenVINO backend. Adding support for new models currently requires significant manual effort: understanding model architecture, writing model-specific patching, tests and documentation.
+This project proposes the development of an autonomous agent system that automatically generates high-quality code to add support for new Hugging Face models into the Optimum-Intel repository. The system will analyze model config, generate model patching, create appropriate tests and generate a tiny variation of the model with reduced parameters based on the model config.
+The project aims to speed up the development process, automate the most repetitive parts and reduce manual effort when adding support for models to Optimum-Intel. 
+
+**Expected outcomes:**
+* Multi-Agent system that analyzes a given model by Hugging Face ID, generates the code for the model support, tests, documentation, and (optionally) runs local validation and generates a tiny model based on the model config with reduced parameters for use in tests.
+* The result of the agent system workflow is a code patch and a folder containing a tiny model.
+
+
+**Skills required/preferred:**
+OpenVINO, Python, PyTest, LangGraph or similar agent orchestration framework, Docker (optionally).
+
+**Mentors:**
+Pnevskaia Anastasiia, Kazantsev Roman
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard 
+
+### 13. No-Code AI Workflow Automation with n8n and OpenVINO Model Server for GPU/NPU
+
+**Short description:**
+This project integrates n8n (no-code workflow automation platform) with OpenVINO Model Server to enable visual creation of AI-powered workflows that leverage Intel GPU and NPU hardware acceleration. The focus is on building a concrete "Smart Document Processing Pipeline" as the primary demonstration: a workflow that monitors local folders for incoming documents (PDFs, images, scanned forms), uses OpenVINO Model Server with document understanding models  running on NPU for efficient text/table extraction, routes data through an LLM on GPU for classification and entity extraction, and stores results locally with notifications. The system showcases OpenVINO AUTO plugin for intelligent device switching—document analysis on NPU (power efficient), heavy LLM processing on GPU (performance), with CPU fallback when devices are busy. Additional workflow templates may include customer service chatbots with multimodal inputs, or automated content generation pipelines.
+
+**Expected outcomes:**
+* A production-ready custom n8n node that connects to OpenVINO Model Server endpoints with support for GPU/NPU device selection
+* Podman Compose deployment package bundling n8n, OpenVINO Model Server, and supporting services
+* Implementation of the "Smart Document Processing Pipeline" demonstrating: folder monitoring, document understanding on NPU, LLM processing on GPU, local storage, and notifications
+* OpenVINO AUTO plugin integration for intelligent runtime device switching based on system load and performance requirements
+* At least 2-3 additional pre-built workflow templates (e.g., conversational AI with RAG, or multimodal customer service)
+* Comprehensive documentation including tutorials, workflow design patterns, and installation guide for AI PCs
+
+**Skills required/preferred:**
+Node.js/TypeScript, Python, OpenVINO, Podman, REST/gRPC APIs, basic ML/AI knowledge
+
+**Mentors:**
+Praveen Kundurthy
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium
