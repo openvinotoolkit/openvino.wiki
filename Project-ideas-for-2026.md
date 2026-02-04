@@ -284,7 +284,7 @@ The project aims to speed up the development process, automate the most repetiti
 OpenVINO, Python, PyTest, LangGraph or similar agent orchestration framework, Docker (optionally).
 
 **Mentors:**
-Pnevskaia Anastasiia, Kazantsev Roman
+[Anastasiia Pnevskaia](https://github.com/popovaan) , [Roman Kazantsev](https://github.com/rkazants)
 
 **Size of project:**
 350 hours
