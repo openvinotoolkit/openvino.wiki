@@ -309,9 +309,9 @@ This project integrates n8n (no-code workflow automation platform) with OpenVINO
 Node.js/TypeScript, Python, OpenVINO, Podman, REST/gRPC APIs, basic ML/AI knowledge
 
 **Mentors:**
-[Praveen Kundurthy](https://github.com/praveenkk123), Max Domeika
+[Praveen Kundurthy](https://github.com/praveenkk123), [Max Domeika](https://github.com/mjdomeik)
 
-**Size of project:**
+**Size of project:** 
 350 hours
 
 **Difficulty:**
