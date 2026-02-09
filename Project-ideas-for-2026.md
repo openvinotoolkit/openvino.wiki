@@ -45,7 +45,7 @@ Python or C++, OpenVINO, OpenCV, ollama, llama.cpp, LLMs, RAG, OCR, UI
 **Difficulty:**
 Hard
 
-### 3. Object tracking in MP with OpenVINO inference 
+### 3. Object Tracking in MP with OpenVINO Inference 
 
 **Short description:**
 Tracking the objects in a video stream is an important use case. It combines an object detection model with a tracking algorithm that analyzes a whole sequence of images. The current state-of-the-art algorithm is [ByteTrack](https://arxiv.org/abs/2110.06864). 
@@ -53,7 +53,7 @@ Tracking the objects in a video stream is an important use case. It combines an 
 The goal of the project is to implement [the ByteTrack algorithm](https://github.com/ifzhang/ByteTrack) as a MediaPipe graph that could delegate inference execution to the OpenVINO inference calculator. This graph could be deployed in the OpenVINO Model Server and deployed for serving. A sample application adopting KServer API would send the stream of images and would get the information about the tracked objects in the stream.
 
 **Expected outcomes:**
-MediaPipe graphs with the calculator implementation for ByteTrack algorithm with yolo models.
+MediaPipe graphs with the calculator implementation for ByteTrack algorithm with YOLO models.
 
 **Skills required/preferred:**
  C++ (for writing calculator), Python(for writing client)  MediaPipe
@@ -109,7 +109,7 @@ C++, Mac device with ARM chip is a must-have
 [Aleksandr Voron](https://github.com/alvoron), [Vladislav Golubev](https://github.com/v-Golubev)
 
 **Size of project:**
-350 hors
+350 hours
 
 **Difficulty:**
 Medium
@@ -153,14 +153,12 @@ This project proposes an entirely local model stack for Clawdbot: replace hosted
     * prompt-injection regression tests aligned with Clawdbot’s own warning that local/smaller models can increase risk.
 * Deployment kit: reference configs, scripts, and a runbook matching Clawdbot’s gateway architecture and operational constraints.
 
-
 **Skills required/preferred:**
 * Node.js/TypeScript (Clawdbot runtime + gateway integration)
 * LLM serving (OpenAI-compatible endpoints; optionally LM Studio/vLLM/LiteLLM patterns)
 * RAG engineering (chunking, embeddings, vector DB, evaluation)
 * Security engineering for agentic systems (sandboxing, tool policy, prompt injection mitigation)
 * DevOps: system services, containerization, observability
-
 
 **Mentors:**
 [Quan Yin](https://github.com/yinquan251),[Tao Zhou](https://github.com/7taozhou7)
