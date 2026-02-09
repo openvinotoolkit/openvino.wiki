@@ -316,3 +316,44 @@ Node.js/TypeScript, Python, OpenVINO, Podman, REST/gRPC APIs, basic ML/AI knowle
 
 **Difficulty:**
 Medium
+
+### 14. AIPlayerInsight: Next-Gen Multi-Sport Analytics Platform
+
+**Short description:**
+AIPlayerInsight is a post-match analysis system that turns ordinary game footage into rich player telemetry and tactical insights. Using computer vision and local AI, the platform automatically tracks players and the ball, stores motion data in a time-series database, and lets coaches ask natural language questions like "Show me every time #11 hits > 20 mph in the fourth quarter." The goal is to make elite-level analytics accessible without expensive proprietary tracking hardware, while giving students hands-on experience building a full-stack, AI-powered sports product.
+
+**Expected outcomes:**
+* 10x faster analysis by reducing time from whistle to data availability.
+* Surface hidden performance metrics like player fatigue (speed decay), off-ball separation, and defensive coverage patterns.
+* Lower cost by using standard HD/4K cameras instead of proprietary tracking hardware.
+* A working pipeline that ingests video, runs detection and tracking, and produces structured spatiotemporal data.
+* A queryable analytics layer that answers natural language questions and returns charts or visual overlays.
+* A polished demo that students can showcase as real-world AI + data engineering experience.
+
+**Skills required/preferred:**
+> Required:
+> * Python for backend pipelines and data processing.
+> * OpenVINO for model optimization on Intel hardware.
+> * YOLOv11 and TrackNet for detection and ball tracking.
+> * StrongSORT for multi-object tracking and ID persistence.
+
+> Preferred:
+> * React for the tactical dashboard.
+> * TimescaleDB/PostgreSQL for spatiotemporal schema design.
+> * Local LLM serving (Ollama, Hugging Face) and Text-to-SQL prompt engineering.
+> * Intel Arc GPU AV1/HEVC video handling.
+
+> What students will learn:
+> * Building end-to-end AI systems from raw video to structured data.
+> * Designing data models for high-frequency spatial data.
+> * Optimizing inference for real hardware constraints.
+> * Shipping a user-facing product with real analytics value.
+
+**Mentors:**
+[Ben Odomy](https://github.com/benodom)
+
+**Size of project:** 
+350 hours
+
+**Difficulty:**
+Hard (ambitious but very rewarding for students who want real-world AI and systems experience)
