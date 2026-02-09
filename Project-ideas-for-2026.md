@@ -479,3 +479,4 @@ Freddy Chiu, [Ravi Panchumarthy](https://github.com/ravi9)
 350 hours
 
 **Difficulty:**
+Medium to hard
