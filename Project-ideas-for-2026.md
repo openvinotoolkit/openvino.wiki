@@ -400,7 +400,7 @@ The goal of this project is to benchmark and analyze Vulkan backend performance 
 Python, C++, PyTorch, TensorFlow. Good to have: OpenVINO, Executorch, LiteRT, Vulkan SDK 
 
 **Mentors:**
-[Surya Siddharth Pemmaraju](https://github.com/suryasidd), Anisha Dattatraya Kulkarni
+[Surya Siddharth Pemmaraju](https://github.com/suryasidd), [Anisha Dattatraya Kulkarni](https://github.com/anikulk)
 
 **Size of project:**
 350 hours
