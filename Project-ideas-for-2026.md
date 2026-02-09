@@ -358,3 +358,126 @@ Preferred:
 
 **Difficulty:**
 Hard (ambitious but very rewarding for students who want real-world AI and systems experience)
+
+### 15. GGUF Reader in OpenVINO for direct GGUF Execution
+
+**Short description:**
+Currently, [OpenVINO GenAI’s GGUF reader](https://medium.com/openvino-toolkit/load-run-and-accelerate-openvino-genai-introduces-direct-gguf-preview-support-for-llms-f647f612cdc9) manually reconstructs model architectures by parsing metadata and building the OpenVINO model layer-by-layer. This project will add/replace the current static graph generation approach in OpenVINO GenAI with an alternative mechanism that traverses the GGML computation graph and dynamically translates it into an OpenVINO model by leveraging llama.cpp APIs and the [existing OpenVINO backend implementation in llama.cpp](https://github.com/ggml-org/llama.cpp/pull/15307). The student will utilize the GgmlOvDecoder and ov::frontend::ggml::FrontEnd logic, which translates GGML computation graphs directly into OpenVINO IR, allowing for dynamic graph conversion rather than static architecture reconstruction.  This new GGUF Reader will act as a generic reader, automatically supporting a wider range of architectures supported by GGML without requiring manual C++ implementation for every new topology. The project involves integrating the translation logic with GenAI’s read_model pipeline, and ensuring feature parity with the existing backend execution (including quantization support and NPU specificities).
+
+**Expected outcomes:**
+1. GGUF-Reader-v2: A functional GGUFReaderV2 class in OpenVINO GenAI that utilizes the llama.cpp libraries and graph translation logic in OpenVINO backend in llama.cpp to load GGUF files.
+    1. Generate GGML Computation Graph: Update OpenVINO GenAI GGUF reader to generate GGML computation graph by using llama.cpp APIs and relevant source code components.
+    2. Model Translation: Utilize existing GgmlOVDecoder and ov::frontend::ggml::FrontEnd implementations to translate GGML computation graph into an OpenVINO model.
+2. Integration: Seamless integration into the read_model API, allowing users to load GGUF models via the new GGUF-Reader-v2 mechanism.
+3. Test Suite: A set of regression tests comparing the output of the new GGUF-Reader-v2 against the existing reader and the original llama.cpp backend to ensure accuracy.
+4. Documentation: comprehensive documentation on the architecture of the new GGUF-Reader-v2 and instructions for adding support for new GGML operations.
+
+**Skills required/preferred:**
+C++, llama.cpp (GGUF/GGML), OpenVINO
+
+**Mentors:**
+[Mustafa Cavus](https://github.com/cavusmustafa), [Ravi Panchumarthy](https://github.com/ravi9)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Hard
+
+### 16. Optimizing OpenVINO GPU Performance across Executorch and LiteRT frameworks through Vulkan Backend Comparative Analysis
+
+**Short description:**
+The goal of this project is to benchmark and analyze Vulkan backend performance on Intel GPUs across multiple AI inference frameworks ([Executorch](https://github.com/pytorch/executorch) and [LiteRT](https://github.com/google-ai-edge/LiteRT)), identify performance gaps compared to OpenVINO GPU backend, and provide actionable optimization recommendations to enhance OpenVINO's GPU performance. Currently, ExecuTorch and LiteRT’s Vulkan backend focuses only on Android with no benchmarking on Intel AI PCs. This project will establish comprehensive performance baselines for Vulkan backend on Intel hardware, conduct comparative analysis against OpenVINO GPU execution and deliver specific optimizations strategies for improving OpenVINO GPU backend based on insights from Vulkan’s performance across computer vision and LLM workloads.
+
+**Expected outcomes:**
+* Ability to execute models using Vulkan backend on Intel AI PCs.
+* Establish baseline performance of Vulkan backend on various workloads. 
+* Perform comparative performance analysis of Vulkan backend and OpenVINO backend on Intel integrated and discrete GPUs.
+* Identify any performance gaps between Vulkan backend and OpenVINO backend.
+* Propose and implement solutions to bridge the gap between Vulkan and OpenVINO backends.
+* Validate the solutions with proper test cases. 
+* Enable fallback to Vulkan GPU backend when OpenVINO GPU backend has any missing operators. 
+
+**Skills required/preferred:**
+Python, C++, PyTorch, TensorFlow. Good to have: OpenVINO, Executorch, LiteRT, Vulkan SDK 
+
+**Mentors:**
+[Surya Siddharth Pemmaraju](https://github.com/suryasidd), Anisha Dattatraya Kulkarni
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
+### 17. Validation and Optimization of llama-server Configurations for the Llama.cpp OpenVINO Backend
+
+**Short description:**
+[Llama.cpp](https://github.com/ggml-org/llama.cpp) is an open-source C++ project that lets you run large language models locally on your own machine. [Llama-server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) is a server application built on top of llama.cpp that exposes the model through an HTTP API, making it easy to use from other programs or services. The [OpenVINO](https://github.com/openvinotoolkit/openvino) backend in [llama.cpp](https://github.com/ggml-org/llama.cpp) allows llama.cpp to run models using Intel’s [OpenVINO](https://github.com/openvinotoolkit/openvino) runtime, which provides optimized inference on Intel hardware (CPUs, GPUs, NPUs).
+While the Llama.cpp OpenVINO backend enables efficient inference on Intel CPUs and accelerators, not all llama.cpp-server configurations are fully supported or function correctly when OpenVINO is enabled. These gaps limit usability, and deployment flexibility with llama-server using OpenVINO backend. This project aims to systematically examine the available configuration options of llama.cpp-server, identify incompatibilities or failures when using the OpenVINO backend, and implement robust solutions to close those gaps.
+
+**Expected outcomes:**
+* Perform a configuration coverage analysis to document all supported llama.cpp-server runtime and build-time options.
+* Classify configurations by functionality (e.g., model loading, batching, KV cache, threading, streaming, parallelism).
+* Test each configuration against the OpenVINO backend and identify configurations that fail at runtime or produce incorrect results.
+* Determine whether issues originate from backend feature gaps, model graph constraints, memory layout or tensor shape assumptions, KV cache or scheduling logic, API mismatches between llama.cpp and OpenVINO.
+* Propose and implement fixes for unsupported or broken configurations. Ensure solutions are consistent with llama.cpp design principles and OpenVINO best practices.
+* Validate fixes with functional and performance tests. Clearly document supported, unsupported, and conditionally supported configurations.
+
+**Skills required/preferred:**
+C++. Good to have: OpenVINO Toolkit, Llama.cpp, LLM architectures and inference pipelines
+
+**Mentors:**
+[Mustafa Cavus](https://github.com/cavusmustafa), [Zijun Yu](https://github.com/wine99)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
+### 18. Agentic Toolkit for AI PC with OpenVINO
+
+**Short description:**
+Modern Intel AI PCs open the possibility of running highly capable agents fully on device. This extends accessibility of agents to end users where connectivity, privacy, costs, and latency may be of concern. This project’s goal is to provide an easy-to-use Toolkit to bootstrap application developers build their agents to run locally on Intel AI PC, taking full advantage of platform compute devices (CPU, GPU, NPU). This Toolkit provides APIs for agent creation and management, enable tool use, model query/management, model serving, local data context management, and agent session management. Toolkit must be integrated with at least one popular editor (e.g. VSCode) and support C/C++ and Python.
+
+**Expected outcomes:**
+* Provides ability to query/use existing agentic frameworks where OpenVINO backend is integrated (e.g. LangChain, LlamaIndex, etc)
+* Use OpenVINO libraries or OpenVINO-integrated libraries/frameworks – OpenVINO model server, OpenVINO GenAI, ORT/WinML OpenVINO EP, etc.
+* Sample agent(s) created with Toolkit must run in AI PC. E.g. agent for local data query and summarization with tool use extension.
+* Sample agent(s) created with Toolkit to interact with off-device agents through A2A, showcasing agent app extensions and integration of cloud edge experiences
+
+**Skills required/preferred:**
+Python, Bash/PowerShell scripting, familiarity with REST APIs, familiarity with Agentic systems
+
+**Mentors:**
+Freddy Chiu, [Ravi Panchumarthy](https://github.com/ravi9)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
+Medium to hard
+
+### 19. OpenVINO Model Server: One-Command Installer & Developer Friendly CLI
+
+**Short description:**
+[OpenVINO Model Server (OVMS) ](https://github.com/openvinotoolkit/model_server)is a high-performance inference serving solution widely used for deploying optimized deep learning models across CPU, GPU, and NPU. OVMS already provides powerful backend capabilities: HuggingFace model pulling, OpenAI-compatible APIs with streaming, runtime config management, and model add/remove/list. However, bare-metal installation requires multiple manual steps. This project adds a one-command bootstrap installer that automates installation across Ubuntu, RHEL, and Windows, and a Python CLI wrapper built on top of the existing OVMS binary and its CLI flags that unifies model interaction into “ovms run <model>” - downloading the model, starting the server, and opening an interactive terminal chat session. Additionally, it should provide ovms models subcommands for discovering and managing models, and an ovms init wizard for first-time users.
+
+**Expected outcomes:**
+One-Command Installer (install-ovms.sh / install-ovms.ps1): Bootstrap script that detects OS/architecture, downloads the correct OVMS package, extracts it, installs dependencies, configures environment variables persistently, and verifies with a health check. Supports Ubuntu, RHEL, and Windows.
+ovms run <model>: Single command that spawns the existing OVMS binary, polls readiness via /v2/health/ready, and starts a streaming chat REPL against /v3/chat/completions with slash commands (/help, /set system, /clear, /exit). 
+ovms models list|pull|search|info|rm: Formatted model management CLI built on top of existing --list_models and --pull CLI flags, adding HuggingFace Hub search for model discovery.
+ovms init: Interactive first-run wizard for task selection, model choice, and device detection.
+Tests & documentation: Unit/integration tests for Linux and Windows, updated quick-start guide, installer packaged for hosting, CLI packaged as pip install ovms-cli.
+
+**Skills required/preferred:**
+Python, Bash/PowerShell scripting, familiarity with REST APIs and SSE streaming, C++ (for understanding OVMS internals), familiarity with LLM serving concepts, HuggingFace ecosystem.
+
+**Mentors:**
+Freddy Chiu, [Ravi Panchumarthy](https://github.com/ravi9)
+
+**Size of project:**
+350 hours
+
+**Difficulty:**
