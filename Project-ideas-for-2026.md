@@ -449,7 +449,7 @@ Modern Intel AI PCs open the possibility of running highly capable agents fully 
 Python, Bash/PowerShell scripting, familiarity with REST APIs, familiarity with Agentic systems
 
 **Mentors:**
-Freddy Chiu, [Ravi Panchumarthy](https://github.com/ravi9)
+[Freddy Chiu](https://github.com/freddychiu), [Ravi Panchumarthy](https://github.com/ravi9)
 
 **Size of project:**
 350 hours
@@ -473,7 +473,7 @@ Tests & documentation: Unit/integration tests for Linux and Windows, updated qui
 Python, Bash/PowerShell scripting, familiarity with REST APIs and SSE streaming, C++ (for understanding OVMS internals), familiarity with LLM serving concepts, HuggingFace ecosystem.
 
 **Mentors:**
-Freddy Chiu, [Ravi Panchumarthy](https://github.com/ravi9)
+[Freddy Chiu](https://github.com/freddychiu), [Ravi Panchumarthy](https://github.com/ravi9)
 
 **Size of project:**
 350 hours
