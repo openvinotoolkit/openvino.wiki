@@ -128,7 +128,7 @@ OpenVINO is a critical toolkit for optimizing and deploying AI models on Intel h
 Python, OpenVINO, LLMs, SFT/GRPO/RAG, experience with PyTorch
 
 **Mentors:**
-[Tao Zhou](https://github.com/7taozhou7),[Quan Yin](https://github.com/yinquan251)
+[Tao Zhou](https://github.com/7taozhou7), [Quan Yin](https://github.com/yinquan251)
 
 **Size of project:**
 350 hours
@@ -161,7 +161,7 @@ This project proposes an entirely local model stack for Clawdbot: replace hosted
 * DevOps: system services, containerization, observability
 
 **Mentors:**
-[Quan Yin](https://github.com/yinquan251),[Tao Zhou](https://github.com/7taozhou7)
+[Quan Yin](https://github.com/yinquan251), [Tao Zhou](https://github.com/7taozhou7)
 
 **Size of project:**
 350 hours
