@@ -24,7 +24,7 @@ If you choose to follow the specified approach:
 5. Create a new pull request with your work.
 6. Wait for the review and eventual merge.
 
-Please note that completing a prerequisite task is **mandatory** for consideration. However, we reserve the right to review and merge only selected pull requests. Whether your PR is merged or closed will not affect your chances of being accepted for GSoC. As we expect a large number of submissions, reviews may take some time. Thank you for your patience.
+Please note that completing a prerequisite task is **mandatory** for consideration. However, we reserve the right to review and merge only selected pull requests. **Anyway, please don't open more PRs than 2 at the same time!** Whether your PRs are merged or closed will not affect your chances of being accepted for GSoC. As we expect a large number of submissions, reviews may take some time. Thank you for your patience.
 
 If you're unfamiliar with git and GitHub, check out this [blog](https://medium.com/openvino-toolkit/how-to-contribute-to-an-ai-open-source-project-c741f48e009e). The blog is about contributing to OpenVINO core project, but the workflow is the same for all projects.
 
