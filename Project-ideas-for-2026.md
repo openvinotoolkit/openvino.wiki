@@ -94,7 +94,8 @@ Medium
 ### 5. Optimize Quantized Model Inference Performance on ARM Devices with OpenVINO
 
 **Short description:**
-The goal of this project is to design and implement a set of optimizations in the OpenVINO runtime focused on improving inference performance of quantized neural network models on ARM-based devices. The work will target commonly used quantization schemes and model types, with an emphasis on reducing inference latency, increasing throughput, improving compilation time, and minimizing memory footprint. Special attention will be given to efficiently leveraging ARM-specific features such as NEON and ARM Compute Library integrations.
+The goal of this project is to design and implement a set of optimizations in the OpenVINO runtime focused on improving inference performance of quantized neural network models on ARM-based devices. The work will target commonly used quantization schemes and model types, with an emphasis on reducing inference latency, increasing throughput, improving compilation time, and minimizing memory footprint. Special attention will be given to efficiently leveraging ARM-specific features such as NEON and ARM Compute Library integrations.  
+Detailed instructions are available here: https://github.com/alvoron/gsoc-2026-openvino
 
 **Expected outcomes:**
 * Improved adoption of quantized models in OpenVINO on ARM platforms
