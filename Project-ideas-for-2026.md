@@ -826,7 +826,7 @@ This project aims to bring intelligent features to our Robotics Framework data c
 * Frameworks: Familiarity with leRobot or other imitation learning frameworks.
 
 **Mentors:**
-[Arend Jan Kramer](https://github.com/ArendJanKramer), [Vladislav Sovrasov](https://github.com/sovrasov), [Samet Akcay](https://github.com/samet-akcay)
+[Vladislav Sovrasov](https://github.com/sovrasov), [Arend Jan Kramer](https://github.com/ArendJanKramer), [Samet Akcay](https://github.com/samet-akcay)
 
 **Size of project:**
 350 hours
